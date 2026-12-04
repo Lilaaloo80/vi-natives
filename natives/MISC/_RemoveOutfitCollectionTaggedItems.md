@@ -38,7 +38,7 @@ List the kits left in a collection after clearing the tagged items
 ```lua
 local collection = RequestOutfitCollection()
 RemoveOutfitCollectionTaggedItems(collection, true)
-local elements = NativeBuffer(16)
+local elements = NativeBuffer(32)
 GetElementsOfOutfit(collection, elements, 1)
 local count, first, size = Memory.ReadScriptArray(elements:ReadInt64(0))
 local kits = {}
