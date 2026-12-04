@@ -6,15 +6,24 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x71047516D733B7C2
-BOOL _IS_PED_WEARING_ITEM_WITH_TAG(Ped p0, int p1, int p2);
+BOOL _IS_PED_WEARING_ITEM_WITH_TAG(Ped ped, int category, int tag);
 ```
 
+Returns true if an item the ped is wearing carries the given tag under the given tag category; scripts always pass the category 'pedappearance'.
+
+### Behaviour
+The native returns false when the ped is invalid or when the category or the tag is 0. Otherwise it looks up the ped's appearance and walks the definitions of the worn items, binary-searching the category in each definition's sorted tag table and scanning its list of tag values, then following parent definitions. It only reads.
+
+### Usage
+Game scripts pass the hash of 'pedappearance' as the category and a tag hash as the value, for example 'scuba_gear', 'swimwear', 'swimsuit', 'suit' or 'skirt_long', or hash-only tags used to detect heels, helmets or disguises. Several dozen such tags were tried on the player character in a tank top and shorts and all returned false, as did a swapped category and tag and a tag of 0.
+
 ## Parameters
-* **p0**:
-* **p1**:
-* **p2**:
+* **ped**: The ped whose worn items are checked.
+* **category**: Hash of the tag category; scripts pass 'pedappearance'.
+* **tag**: Hash of the tag to look for among the worn items.
 
 ## Return value
+True if a worn item has the tag.
 
 ## Research
 ```json
