@@ -36,7 +36,7 @@ Build a temporary outfit and count its items
 ```lua
 local collection = RequestOutfitCollection()
 InsertOutfitCollectionItem(collection, 0xDAF6AC13 | (0xCA9532A << 32))
-local elements = NativeBuffer(16)
+local elements = NativeBuffer(32)
 GetElementsOfOutfit(collection, elements, 1)
 local count = Memory.ReadScriptArray(elements:ReadInt64(0))
 print(('Collection 0x%X holds %d item'):format(collection, count))
