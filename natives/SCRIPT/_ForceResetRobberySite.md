@@ -1,6 +1,6 @@
 ---
 ns: SCRIPT
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _FORCE_RESET_ROBBERY_SITE
 
@@ -22,8 +22,6 @@ void _FORCE_RESET_ROBBERY_SITE(Hash p0, BOOL p1, BOOL p2, BOOL p3);
  "calls": 67,
  "arg_cells": 4,
  "return_cells": 0,
- "estimate": "SCRIPT::_FORCE_RESET_ROBBERY_SITE",
- "estimate_confidence": "low",
- "estimate_evidence": "14446d430: hash 0 resets every active entry of the robbery site list DAT_14ab767f0; else finds the site in table DAT_14ab76980 and resets it (doors, area at +0x1a0 radius +0x1d0) under three bools; used by robbery/shop programs"
+ "evidence": "Site hash 0 resets every loaded robbery site (list 0x14ab767f0); else finds the site in table 0x14ab76980 and resets doors and optionally its area (+0x1a0, radius +0x1d0). Sorts before _GET_ENTITY_FIX.."
 }
 ```

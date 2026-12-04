@@ -47,8 +47,6 @@ end
  "calls": 12,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "MISC::_GET_KIT_ENTRIES_FOR_MODEL",
- "estimate_confidence": "low",
- "estimate_evidence": "model -> script array of class 0x5997E5F56D5B68C6 built in the thread type table; always called with GET_ENTITY_MODEL(PLAYER_PED_ID). Noun guessed."
+ "evidence": "LOW: model -> script array (class 0x5997E5F56D5B68C6) of {hash, hash, flag} copied from the model's outfit/kit table that _REQUEST_OUTFIT_FROM_MODEL uses; called with GET_ENTITY_MODEL(PLAYER_PED_ID). Between _GET_KIT_CATEGORY and _GET_KIT_PROPERTY_VALUES."
 }
 ```

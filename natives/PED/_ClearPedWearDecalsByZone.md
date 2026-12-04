@@ -42,8 +42,6 @@ ClearPedWearDecalsByZone(ped, 17)
  "calls": 8,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "PED::_CLEAR_PED_WEAR_DECALS_BY_ZONE",
- "estimate_confidence": "low",
- "estimate_evidence": "(ped, zone): same decal clear as 0x778E with 'ALL' and type mask 1; grooming/outfit scripts call it per zone (5, 8, 17)"
+ "evidence": "LOW: same decal clear as _CLEAR_PED_OVERLAY_DAMAGE_BY_ZONE ('All', -1.0) but type mask 1 instead of 4; grooming/outfit scripts call it per zone (5, 8, 17) beside the overlay clear. Sorts _CLEAR_PED_WALK_STYLE < x < CLEAR_PED_WETNESS."
 }
 ```

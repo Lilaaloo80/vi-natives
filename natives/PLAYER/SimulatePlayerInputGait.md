@@ -23,6 +23,7 @@ void SIMULATE_PLAYER_INPUT_GAIT(int p0, float p1, int p2, float p3, BOOL p4, BOO
  "rva": "0x04509100",
  "calls": 140,
  "arg_cells": 6,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xFA0C063C422C4355 (SIMULATE_PLAYER_INPUT_GAIT)"
 }
 ```

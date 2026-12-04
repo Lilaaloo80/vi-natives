@@ -22,8 +22,6 @@ BOOL _SUBMIT_GUID_REQUEST(Entity p0);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "STREAMING::_SUBMIT_GUID_REQUEST",
- "estimate_confidence": "low",
- "estimate_evidence": "(Guid) -> bool: resolves the Guid to an id, finds its 0x50-byte record in manager 0x1499aa6b8 table +0x228, checks its loaded state and appends it to the list at +0x20; returns 1 on success or when no id."
+ "evidence": "LOW: Guid -> id (map 0x147ed5820); finds its 0x50 record in manager 0x1499aa6b8 table +0x228, checks loaded state, acquires it and appends to list +0x20 that 0x8220 removes from; returns 1 on success or no id. One gamemodes setup call."
 }
 ```

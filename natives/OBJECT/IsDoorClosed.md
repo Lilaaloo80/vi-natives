@@ -20,6 +20,7 @@ BOOL IS_DOOR_CLOSED(Hash p0);
  "rva": "0x03CD3FE0",
  "calls": 248,
  "arg_cells": 1,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xC531EE8A1145A149 (IS_DOOR_CLOSED)"
 }
 ```

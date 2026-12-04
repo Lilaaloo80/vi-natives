@@ -19,8 +19,6 @@ void _SET_CONSTANT_FLAG_FOR_ENTITY(Entity p0);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "ENTITY::_SET_CONSTANT_FLAG_FOR_ENTITY",
- "estimate_confidence": "low",
- "estimate_evidence": "(entity): ORs 2 into byte +0xEA of the dynamic entity and never clears it; one call in billionairepenthouse on a vehicle after SET_VEHICLE_STRONG and a decorator. Meaning of the bit unread."
+ "evidence": "LOW: leaf; dynamic entity byte +0xEA |= 2, never cleared. One call on a vehicle after SET_VEHICLE_STRONG and DECOR_SET_BOOL, before SET_ENTITY_INVINCIBLE. Bit meaning unread; window _SET_CHARACTER_LEVEL_OF_COMPOUND.._SET_CURRENT_STATE."
 }
 ```

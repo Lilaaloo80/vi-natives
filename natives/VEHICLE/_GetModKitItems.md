@@ -22,8 +22,6 @@ BOOL _GET_MOD_KIT_ITEMS(Vehicle p0, Any* p1);
  "calls": 2,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "VEHICLE::_GET_MOD_KIT_ITEMS",
- "estimate_confidence": "low",
- "estimate_evidence": "Vehicle inventory component 0x1E and vehicle item table DAT_14a922f20 (1409672d0) fill an array and return success; shared returns when false, then reads _GET_CURRENT_VEHICLE_ITEM. Noun guessed."
+ "evidence": "LOW: vehicle comp 0x1E item +0x2e0 looked up in vehicle item table 14a922f20; gathers items of each listed kit (+0x4c/+0x50) and direct list (+0x5c/+0x60) passing an unlock filter; shared then reads _GET_CURRENT_VEHICLE_ITEM."
 }
 ```

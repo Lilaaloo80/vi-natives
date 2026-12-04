@@ -18,8 +18,6 @@ void ROLL_DOWN_WINDOWS(Vehicle p0);
  "rva": "0x04A8DAD0",
  "calls": 66,
  "arg_cells": 2,
- "return_cells": 0,
- "scripthook_vi_guess": "ROLL_DOWN_WINDOWS",
- "scripthook_vi_confidence": "inferred-medium"
+ "return_cells": 0
 }
 ```

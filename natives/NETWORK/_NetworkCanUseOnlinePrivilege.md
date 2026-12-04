@@ -23,8 +23,6 @@ BOOL _NETWORK_CAN_USE_ONLINE_PRIVILEGE(BOOL p0, Any* p1, int p2);
  "calls": 11,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "NETWORK::_NETWORK_CAN_USE_ONLINE_PRIVILEGE",
- "estimate_confidence": "low",
- "estimate_evidence": "(1, &16-byte state, 0/1) -> 14220ed30: privilege query of type 3 (145be9b20/14220d9b0) returning ready or denied, may raise a system UI; gamemodes drives a state machine with it."
+ "evidence": "LOW: copies a 16-byte handle, queries privilege type 3 (helpers shared with NETWORK_HAVE_ONLINE_PRIVILEGES), raises a system alert when mode 0 and unresolved, true when granted; gamemodes state machine. Window NETWORK_CAN_BAIL..CHECK_ACCESS (span 1)."
 }
 ```

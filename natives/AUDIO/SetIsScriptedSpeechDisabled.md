@@ -19,6 +19,7 @@ void SET_IS_SCRIPTED_SPEECH_DISABLED(Ped p0, BOOL p1);
  "rva": "0x04BF8C90",
  "calls": 233,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xB2DE3AEBE31150E2 (SET_IS_SCRIPTED_SPEECH_DISABLED)"
 }
 ```

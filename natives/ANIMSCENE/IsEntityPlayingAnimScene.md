@@ -42,6 +42,7 @@ print(playing and 'The ped is in an anim scene' or 'The ped is not in an anim sc
  "rva": "0x03C0E450",
  "calls": 1913,
  "arg_cells": 5,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x3AB6C7B0BB0DF4B1 (IS_ENTITY_PLAYING_ANIM_SCENE)"
 }
 ```

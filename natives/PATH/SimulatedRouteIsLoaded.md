@@ -20,6 +20,7 @@ BOOL SIMULATED_ROUTE_IS_LOADED(int p0);
  "rva": "0x04462DA0",
  "calls": 2,
  "arg_cells": 1,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x240915043CB799D7 (SIMULATED_ROUTE_IS_LOADED)"
 }
 ```

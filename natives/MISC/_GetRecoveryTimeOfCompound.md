@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x5CF9E36084F43F80
-int _GET_RECOVERY_TIME_OF_COMPOUND(int p0);
+int _GET_RECOVERY_TIME_OF_COMPOUND(Hash p0);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ int _GET_RECOVERY_TIME_OF_COMPOUND(int p0);
  "calls": 3,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "MISC::_GET_RECOVERY_TIME_OF_COMPOUND",
- "estimate_confidence": "low",
- "estimate_evidence": "Compound record (142ace490) int +0x18, a base-year seconds time: scripts return 3 when <= 0, compare it with CLOCK._GET_SECONDS_SINCE_BASE_YEAR, skipped when _IS_STATE_FLAG_OF_COMPOUND_SET(10). Noun guessed."
+ "evidence": "LOW: compound record int +0x18 (getter twin of 0x83CD), a seconds-since-base-year time compared with _GET_SECONDS_SINCE_BASE_YEAR; skipped when state flag 10 set. Window GET_PROGRESS_DATA_OF_COMPOUND..GET_RENDER_ROUTE."
 }
 ```

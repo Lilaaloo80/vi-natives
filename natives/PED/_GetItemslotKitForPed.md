@@ -49,8 +49,6 @@ end
  "calls": 10,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "PED::_GET_ITEMSLOT_KIT_FOR_PED",
- "estimate_confidence": "low",
- "estimate_evidence": "Resolves ped, appearance component (+0x9c), 143997f50 finds the slot entry whose first int equals the hash among +0x168 groups and returns entry +8; 0 if none."
+ "evidence": "LOW: ped appearance comp (+0x9c) equipped-kit list +0x160/+0x168 (read by _GET_EQUIPPED_ITEM_KIT_DATA_FOR_PED): finds entry key==arg, returns entry +8, else 0; callers then use _DOES_KIT_EXIST/_GET_KIT_CATEGORY. Window GET_ITEMSET_SIZE..GET_KEY_FOR."
 }
 ```

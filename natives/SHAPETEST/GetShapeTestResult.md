@@ -25,6 +25,7 @@ Hash GET_SHAPE_TEST_RESULT(int p0, BOOL* p1, Vector3* p2, Vector3* p3, Any* p4, 
  "rva": "0x0445F390",
  "calls": 111,
  "arg_cells": 6,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xEDE8AC7C5108FB1D (GET_SHAPE_TEST_RESULT)"
 }
 ```

@@ -15,6 +15,7 @@ void CLEAR_HD_AREA();
  "rva": "0x0445CE50",
  "calls": 3,
  "arg_cells": 0,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xD83B22434E52728D (CLEAR_HD_AREA)"
 }
 ```

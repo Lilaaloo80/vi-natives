@@ -20,6 +20,7 @@ int GET_VEHICLE_NODE_IS_SWITCHED_OFF(int p0);
  "rva": "0x0445F570",
  "calls": 1,
  "arg_cells": 1,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x28533DBDDF7C2C97 (GET_VEHICLE_NODE_IS_SWITCHED_OFF)"
 }
 ```

@@ -19,8 +19,6 @@ void _SET_OVERRIDE_HIGH_SPEED_STREAMING(BOOL p0);
  "calls": 5,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "STREAMING::_SET_OVERRIDE_HIGH_SPEED_STREAMING",
- "estimate_confidence": "low",
- "estimate_evidence": "stores the bool at 0x1492dfb70 and sets override byte 0x1492dfb71 read by 0x14510c590 in place of a computed streaming state; scripts call it beside SET_FAR_DRAW_VEHICLES(1) in vehicle chases."
+ "evidence": "LOW: 0x1492dfb70=bool, 0x1492dfb71=1; 14510c590 returns it instead of far-draw/vehicle-cam state (+0xdc/+0xdb, +0xd9) used by LOD/streaming. Scripts pair it with SET_FAR_DRAW_VEHICLES. Twin 0x3DFF clears; noun guessed."
 }
 ```

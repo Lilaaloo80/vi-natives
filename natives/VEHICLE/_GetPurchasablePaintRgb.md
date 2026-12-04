@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xCC9674C536710C5C
-BOOL _GET_PURCHASABLE_PAINT_RGB(int p0, Any* p1, Any* p2, Any* p3);
+BOOL _GET_PURCHASABLE_PAINT_RGB(Hash p0, Any* p1, Any* p2, Any* p3);
 ```
 
 ## Parameters
@@ -25,8 +25,6 @@ BOOL _GET_PURCHASABLE_PAINT_RGB(int p0, Any* p1, Any* p2, Any* p3);
  "calls": 6,
  "arg_cells": 4,
  "return_cells": 1,
- "estimate": "VEHICLE::_GET_PURCHASABLE_PAINT_RGB",
- "estimate_confidence": "low",
- "estimate_evidence": "item found in table DAT_14ab83eb8, its colour item looked up in DAT_14a922f70, packed colour resolved (140019da0) and bytes 0/8/16 written to three ints; shared.cs averages two items' colours; noun guessed"
+ "evidence": "LOW: mod item table 0x14ab83eb8 entry -> colour item in 0x14a922f70 -> packed colour, bytes written as r,g,b; scripts read paint slots 0xFDB508CB/0x96853611 and compare colours (redmean). Window PROP_WORLD_POSITION<x<GET_RANDOM"
 }
 ```

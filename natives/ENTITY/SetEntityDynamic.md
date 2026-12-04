@@ -19,6 +19,7 @@ void SET_ENTITY_DYNAMIC(Entity p0, BOOL p1);
  "rva": "0x03C138E0",
  "calls": 61,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xFBFC4473F66CE344 (SET_ENTITY_DYNAMIC)"
 }
 ```

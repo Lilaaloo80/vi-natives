@@ -22,6 +22,7 @@ Vector3 GET_OFFSET_FROM_COORD_AND_HEADING_IN_WORLD_COORDS(Vector3 p0, float p1, 
  "rva": "0x04C139B0",
  "calls": 323,
  "arg_cells": 5,
- "return_cells": 2
+ "return_cells": 2,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x163E252DE035A133 (GET_OFFSET_FROM_COORD_AND_HEADING_IN_WORLD_COORDS)"
 }
 ```

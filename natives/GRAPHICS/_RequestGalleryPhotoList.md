@@ -17,8 +17,6 @@ void _REQUEST_GALLERY_PHOTO_LIST();
  "calls": 1,
  "arg_cells": 0,
  "return_cells": 0,
- "estimate": "GRAPHICS::_REQUEST_GALLERY_PHOTO_LIST",
- "estimate_confidence": "low",
- "estimate_evidence": "No args: 143c29500 clears the 1478cda80 handle list, collects every handle of type slot 1 from the 1478cce70 store and posts a command for them (142895d80 queue). One call, once GET_STATUS_OF_SORTED_LIST_OPERATION returns 0; photo meaning guessed."
+ "evidence": "LOW: copies every handle of 0x1478cce70 of the current owner into 0x1478cda80 and queues a command (142895d80); called once GET_STATUS_OF_SORTED_LIST_OPERATION is 0, before polling _STATUS_OF_LOAD_ALL_GALLERY_PHOTOS."
 }
 ```

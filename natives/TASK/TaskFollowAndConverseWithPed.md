@@ -1,6 +1,6 @@
 ---
 ns: TASK
-confidence: rage.tools model-listed
+confidence: rage.tools hash-proven
 ---
 ## TASK_FOLLOW_AND_CONVERSE_WITH_PED
 
@@ -30,6 +30,7 @@ void TASK_FOLLOW_AND_CONVERSE_WITH_PED(Entity p0, Ped p1, BOOL p2, BOOL p3, floa
  "rva": "0x044C5450",
  "calls": 301,
  "arg_cells": 16,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x489FFCCCE7392B55 (TASK_FOLLOW_AND_CONVERSE_WITH_PED)"
 }
 ```

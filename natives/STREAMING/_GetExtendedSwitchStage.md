@@ -18,8 +18,6 @@ int _GET_EXTENDED_SWITCH_STAGE();
  "calls": 2,
  "arg_cells": 0,
  "return_cells": 1,
- "estimate": "STREAMING::_GET_EXTENDED_SWITCH_STAGE",
- "estimate_confidence": "low",
- "estimate_evidence": "() -> int at 1476d4d64 = switch type-4 manager (1476d4c00) +0x164, the manager CED1 reads; gamemodes waits for > 2 before moving the partner character's perschar"
+ "evidence": "LOW: leaf, returns int 1476d4d64 (+0x164 of the switch manager whose +0xAC CED1 returns); gamemodes waits for >2 before moving the partner perschar. Sorts after _GET_ESTATE_OWNER_CHARACTERS, before GET_GPS_BLIP_ROUTE_FOUND"
 }
 ```

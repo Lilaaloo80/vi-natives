@@ -21,6 +21,6 @@ void _SET_PED_ABILITY_PROFILE(Ped p0, Hash profile);
  "calls": 78,
  "arg_cells": 3,
  "return_cells": 0,
- "evidence": "(ped,hash): FUN_144be25f0 looks the hash up in registry 0x14a9e8908 under lock and applies the record to component FUN_144f3aef0 via FUN_143c8c480; scripts pass the same hash they give _ADD_ENTITY_TAG. Third-party name _SET_PED_ACTIVE_PLAYER_TYPE sorts after SET_PED_ACCURACY. | blind second reading: _SET_PED_ABILITY_PROFILE"
+ "evidence": "(ped,hash): FUN_144be25f0 looks the hash up in registry 0x14a9e8908 under lock and applies the record to component FUN_144f3aef0 via FUN_143c8c480; scripts pass the same hash they give _ADD_ENTITY_TAG. Third-party name _SET_PED_ACTIVE_PLAYER_TYPE sorts after SET_PED_ACCURACY. | blind second reading: _SET_PED_ABILITY_PR"
 }
 ```

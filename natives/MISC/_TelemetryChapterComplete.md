@@ -1,13 +1,13 @@
 ---
 ns: MISC
 aliases: ["_0x5CA901F4BD03036E"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _TELEMETRY_CHAPTER_COMPLETE
 
 ```c
 // 0x5CA901F4BD03036E
-void _TELEMETRY_CHAPTER_COMPLETE(int p0);
+void _TELEMETRY_CHAPTER_COMPLETE(Hash p0);
 ```
 
 ## Parameters
@@ -20,8 +20,6 @@ void _TELEMETRY_CHAPTER_COMPLETE(int p0);
  "calls": 6,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "MISC::_TELEMETRY_CHAPTER_COMPLETE",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_1444d4890 posts event 0x61516604 carrying the hash (FUN_141d85980); story flow calls it on flowchapterNcomplete with joaat prologue/chapter2..; sits in the telemetry run"
+ "evidence": "(hash) posts telemetry event joaat('chapter') 0x61516604 carrying the hash; story000 calls it on flowchapterNcomplete with joaat prologue/chapter2..5; sorts between the outfit metric and _TELEMETRY_CONTEXT_GET_FLAGS"
 }
 ```

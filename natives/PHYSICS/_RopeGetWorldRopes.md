@@ -1,12 +1,12 @@
 ---
 ns: PHYSICS
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _ROPE_GET_WORLD_ROPES
 
 ```c
 // 0xDD43AF1BE485C025
-BOOL _ROPE_GET_WORLD_ROPES(int p0, Any p1);
+BOOL _ROPE_GET_WORLD_ROPES(Hash p0, Any* p1);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ BOOL _ROPE_GET_WORLD_ROPES(int p0, Any p1);
  "calls": 3,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "PHYSICS::_ROPE_GET_WORLD_ROPES",
- "estimate_confidence": "low",
- "estimate_evidence": "14447fc70 on the global rope manager fills a script array with the ropes of a hash group; compoundkoltstashhouse caches the arrays for 0xF2FBC554 / 0x83F4BCD4, the hashes it enables with 0x1B66"
+ "evidence": "14447fc10 on global rope manager *14ab6c900: counts live ropes of the hash group, sizes a script array and fills it with their object handles (same helpers as _ROPE_GET_ENTITY_ROPES); kolt stash house caches arrays for 0xF2FBC554"
 }
 ```

@@ -22,8 +22,6 @@ BOOL _IS_PED_ALERTED(Ped p0);
  "calls": 2,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "PED::_IS_PED_ALERTED",
- "estimate_confidence": "low",
- "estimate_evidence": "calls the same 143ea0360 as 0x8AE0 (component 0x4c byte +0x18 bit 5); hangout tattoo script releases the partner ped (SET_PED_AS_NO_LONGER_NEEDED) when it turns true"
+ "evidence": "LOW: identical impl 143ea0360 to _IS_ALERTED (component 0x4c +0x18 bit 5), the PED-prefixed alias; tattoo hangout releases the partner when true. Sits _IS_PED_A_COP < x < _IS_PED_WEARING_ITEM_IN_CATEGORY."
 }
 ```

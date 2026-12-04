@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x42941DA5FAB0C91A
-Entity _GET_LEVEL_LIST_OF_COMPOUND(int p0);
+Any _GET_LEVEL_LIST_OF_COMPOUND(Hash p0);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ Entity _GET_LEVEL_LIST_OF_COMPOUND(int p0);
  "calls": 3,
  "arg_cells": 1,
  "return_cells": 2,
- "estimate": "MISC::_GET_LEVEL_LIST_OF_COMPOUND",
- "estimate_confidence": "low",
- "estimate_evidence": "Record lookup (142af84b0, shared with 0x6A19) returns a 2-cell array view {+0xc0 pointer, ushort count +0xc8, element size 0x1c}; scripts loop the 28-byte entries. 0x6A19 indexes the same record by a faction hash; noun guessed."
+ "evidence": "LOW: compound record (142afa5a0) array view {ptr +0xc0, count +0xc8, elem 0x1c}; scripts pick the 28-byte entry whose key equals the compound level and use its +8 as the level key for 0x6A19. Sorts GET_LAST_ENTITY_TO_DAMAGE_ENTITY < x < _GET_LINKED.."
 }
 ```

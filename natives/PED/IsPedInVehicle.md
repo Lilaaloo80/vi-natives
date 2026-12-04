@@ -24,6 +24,7 @@ BOOL IS_PED_IN_VEHICLE(Ped p0, Vehicle p1, BOOL p2, BOOL p3, BOOL p4);
  "rva": "0x04BF5FA0",
  "calls": 5212,
  "arg_cells": 7,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xA3EE4A07279BB9DB (IS_PED_IN_VEHICLE)"
 }
 ```

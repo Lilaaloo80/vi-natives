@@ -21,6 +21,7 @@ void SET_PED_DROPS_INVENTORY_WEAPON(Ped p0, Hash p1, Vector3 p2, BOOL p3);
  "rva": "0x04A8C470",
  "calls": 9,
  "arg_cells": 6,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x208A1888007FC0E6 (SET_PED_DROPS_INVENTORY_WEAPON)"
 }
 ```

@@ -59,6 +59,7 @@ ClearRagdollBlockingFlags(ped, 16 | 8192 | 16384)
  "rva": "0x04BDB3B0",
  "calls": 234,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x26695EC767728D84 (SET_RAGDOLL_BLOCKING_FLAGS)"
 }
 ```

@@ -19,6 +19,7 @@ void FIND_ALL_ATTACHED_CARRIABLE_ENTITIES(Ped p0, ItemSet p1);
  "rva": "0x04BC9CC0",
  "calls": 121,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xB5ACE8B23A438EC0 (FIND_ALL_ATTACHED_CARRIABLE_ENTITIES)"
 }
 ```

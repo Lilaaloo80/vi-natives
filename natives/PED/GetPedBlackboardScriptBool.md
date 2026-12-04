@@ -21,6 +21,7 @@ BOOL GET_PED_BLACKBOARD_SCRIPT_BOOL(Ped p0, int p1);
  "rva": "0x04BCBD60",
  "calls": 133,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x4912DFE492DB98CD (GET_PED_BLACKBOARD_SCRIPT_BOOL)"
 }
 ```

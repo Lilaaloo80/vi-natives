@@ -20,8 +20,6 @@ void _SET_ASSET_GROUP_GLOBAL_ENABLED(BOOL p0);
  "calls": 5,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "STREAMING::_SET_ASSET_GROUP_GLOBAL_ENABLED",
- "estimate_confidence": "low",
- "estimate_evidence": "Same toggle as 0x576D on group 1478b27d8 (hash 0xA9FEE6FC) via 140caca30; gamemodes passes (blocker mask == 0) whenever the mask changes; group noun guessed"
+ "evidence": "LOW: same toggle as _SET_ASSET_GROUP_GAMEPLAY_ENABLED for requester [1478b27d8], tag 0xA9FEE6FC; gamemodes passes (blocker mask == 0) whenever the mask changes. Three requester ids created together in 141e3d620."
 }
 ```

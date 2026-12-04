@@ -19,6 +19,7 @@ void GET_VEHICLE_NODE_POSITION(int p0, Vector3* p1);
  "rva": "0x0445F5C0",
  "calls": 23,
  "arg_cells": 2,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x8E8D72FF24DEE1FB (GET_VEHICLE_NODE_POSITION)"
 }
 ```

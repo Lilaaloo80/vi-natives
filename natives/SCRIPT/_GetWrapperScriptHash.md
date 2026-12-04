@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xB26F723EC6E0F618
-int _GET_WRAPPER_SCRIPT_HASH(int p0);
+Hash _GET_WRAPPER_SCRIPT_HASH(int p0);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ int _GET_WRAPPER_SCRIPT_HASH(int p0);
  "calls": 5,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "SCRIPT::_GET_WRAPPER_SCRIPT_HASH",
- "estimate_confidence": "low",
- "estimate_evidence": "Resolves the given thread to a related script thread (callee shared with HAS_ADDITIONAL_TEXT_LOADED), returns its dword +0x420 or a default string hash; scripts call it with GET_ID_OF_THIS_THREAD next to HAS_ADDITIONAL_TEXT_LOADED and cache both."
+ "evidence": "LOW: resolves the thread to a related thread (resolver of HAS_ADDITIONAL_TEXT_LOADED), returns its +0x420, the int set by _SET_PROGRAM_GUID_FOR_THREAD, else hash(\"\"). Called with GET_ID_OF_THIS_THREAD. Window GET_WITNESS_INFO_FOR_PED..HAS_ADDITIONAL_TEXT."
 }
 ```

@@ -21,6 +21,7 @@ void TASK_FLEE_COORD(Ped p0, Vector3 p1, int p2, int p3);
  "rva": "0x044C5010",
  "calls": 176,
  "arg_cells": 6,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x58428248BF4B64E4 (TASK_FLEE_COORD)"
 }
 ```

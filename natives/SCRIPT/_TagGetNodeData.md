@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xA84D8DCE8C50DBB3
-BOOL _TAG_GET_NODE_DATA(int p0, int p1, Any p2);
+BOOL _TAG_GET_NODE_DATA(Hash p0, Hash p1, Any* p2);
 ```
 
 ## Parameters
@@ -23,8 +23,6 @@ BOOL _TAG_GET_NODE_DATA(int p0, int p1, Any p2);
  "calls": 4309,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "SCRIPT::_TAG_GET_NODE_DATA",
- "estimate_confidence": "low",
- "estimate_evidence": "(tag,scope,&out): 141adaca0 (shared with _TAG_GET_TRANSFORM) copies a 48-byte record whose first cells are a position, returns found; same shape as _TAG_GET_VEHICLE_DATA. Noun a guess from sort order."
+ "evidence": "LOW: (tag,scope,&out) looks the tag up in typed table +0x150 (lookup 141adaca0, also tried by _TAG_GET_TRANSFORM), copies the 48-byte position+heading record, returns found. Tags used only positionally. Noun from window NAME_OF_ENTITY..NON_ENTITY_RESOURCE."
 }
 ```

@@ -1,12 +1,12 @@
 ---
 ns: OBJECT
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-stub
 ---
 ## _OVERRIDE_DOOR_SPEED
 
 ```c
 // 0xBF05E2EF908F9B47
-void _OVERRIDE_DOOR_SPEED(Any p0, Any p1);
+void _OVERRIDE_DOOR_SPEED(int p0, int p1);
 ```
 
 ## Parameters
@@ -20,8 +20,6 @@ void _OVERRIDE_DOOR_SPEED(Any p0, Any p1);
  "calls": 2,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "OBJECT::_OVERRIDE_DOOR_SPEED",
- "estimate_confidence": "low",
- "estimate_evidence": "Stub: drops the int and only resolves the door's entity component with no effect (compiled-out body); scripts call it with 100 right after _SET_DOOR_OPEN_RATIO; name from call shape only"
+ "evidence": "Stub: resolves the door (140686700) and its entity component, then returns with no effect; the int is dropped (compiled out). syntheticslab calls (door, 100) right after _SET_DOOR_OPEN_RATIO. Name from call shape only."
 }
 ```

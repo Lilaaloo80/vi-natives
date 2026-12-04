@@ -19,8 +19,6 @@ void _SET_SPOT_LIGHT_ACTIVE_INDEX(int p0);
  "calls": 2,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "PLAYER::_SET_SPOT_LIGHT_ACTIVE_INDEX",
- "estimate_confidence": "low",
- "estimate_evidence": "light manager DAT_14a02d000 +0x5c = value (the same manager as the 0x90-byte light records); gamemodes passes the selected record index or -1"
+ "evidence": "LOW: writes managed-light manager 0x14a02d000 +0x5c (beside +0x58 custom-lights enable); records at +0x28 hold the spot angles _GET_SPOT_LIGHT_INNER_ANGLE reads. gamemodes passes the selected light entry or -1."
 }
 ```

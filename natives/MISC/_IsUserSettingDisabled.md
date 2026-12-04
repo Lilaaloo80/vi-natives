@@ -18,8 +18,6 @@ BOOL _IS_USER_SETTING_DISABLED();
  "calls": 6,
  "arg_cells": 0,
  "return_cells": 1,
- "estimate": "MISC::_IS_USER_SETTING_DISABLED",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_145e53370: NOT byte +0x377 of the user settings object (DAT_14aad3ce0 vfunc +0x48); shared shortens a hint display from 6000 to 3000 ms depending on it"
+ "evidence": "LOW: returns NOT byte +0x377 of the same profile settings object (0x14aad3ce0 vfunc +0x48); shared hint/notification code changes its 6000 ms display path on it. Which option is unknown; window _IS_UI_MESSAGE.. < x < _IS_VEHICLE_AI.."
 }
 ```

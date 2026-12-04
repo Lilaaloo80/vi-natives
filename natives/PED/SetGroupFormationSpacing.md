@@ -21,6 +21,7 @@ void SET_GROUP_FORMATION_SPACING(Entity p0, float p1, float p2, float p3);
  "rva": "0x04BD6FD0",
  "calls": 5,
  "arg_cells": 5,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x1D9D45004C28C916 (SET_GROUP_FORMATION_SPACING)"
 }
 ```

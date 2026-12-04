@@ -19,6 +19,6 @@ BOOL _ARE_ALL_RESERVED_AMBIENT_PEDS_READY();
  "calls": 12,
  "arg_cells": 0,
  "return_cells": 1,
- "evidence": "() -> bool: FUN_144bef520 on the current script thread (FUN_144f61e80/f30): true when +0x3b1 <= +0x3b2, or when FUN_1429d5f00(+0x3b4) says more than 2000 ms passed; +0x3b1/+0x3b2 are what _GET_NUM_RESERVED_AMBIENT_PEDS_DESIRED / _READY return; ARE_ALL_NAVMESH_REGIONS_LOADED < ARE_ALL_R < 0xAB78"
+ "evidence": "() -> bool: FUN_144bef520 on the current script thread (FUN_144f61e80/f30): true when +0x3b1 <= +0x3b2, or when FUN_1429d5f00(+0x3b4) says more than 2000 ms passed; +0x3b1/+0x3b2 are what _GET_NUM_RESERVED_AMBIENT_PEDS_DESIRED / _READY return; ARE_ALL_NAVMESH_REGIONS_LOADED < ARE_ALL_R < 0xAB78 [RDR2 same native: _ARE_"
 }
 ```

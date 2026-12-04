@@ -1,6 +1,6 @@
 ---
 ns: SCRIPT
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _RECORD_INSTANCE_OUTCOME_BY_GUID
 
@@ -20,8 +20,6 @@ void _RECORD_INSTANCE_OUTCOME_BY_GUID(Entity p0, int p1);
  "calls": 3,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "SCRIPT::_RECORD_INSTANCE_OUTCOME_BY_GUID",
- "estimate_confidence": "low",
- "estimate_evidence": "Looks up a 16-byte guid in map DAT_14a922c10 and, for outcome codes 12/13/14, bumps counters in 142b273b0 and applies the result; story scripts map their end state (e.g. 14) before calling; 0xB485 does the same by handle."
+ "evidence": "Guid -> content record (map 0x14a922c10); outcome 12/13/14 bumps per-type counters (map 0x14a922ee0), 142b26fe0 applies the type's outcome table (0x14a922ef8) and linked cooldowns, writes outcome to script record +0x4c. Twin of 0xB485 by guid."
 }
 ```

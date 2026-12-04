@@ -21,6 +21,7 @@ BOOL IS_PED_DEAD_OR_DYING(Ped p0, BOOL p1);
  "rva": "0x04BD0030",
  "calls": 3547,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x3317DEDB88C95038 (IS_PED_DEAD_OR_DYING)"
 }
 ```

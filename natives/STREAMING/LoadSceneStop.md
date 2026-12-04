@@ -1,6 +1,6 @@
 ---
 ns: STREAMING
-confidence: rage.tools listing
+confidence: rage.tools hash-proven
 ---
 ## LOAD_SCENE_STOP
 
@@ -15,6 +15,7 @@ void LOAD_SCENE_STOP();
  "rva": "0x044608B0",
  "calls": 12,
  "arg_cells": 0,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x5A8B01199C3E79C3 (LOAD_SCENE_STOP)"
 }
 ```

@@ -19,6 +19,7 @@ void SET_SEQUENCE_TO_REPEAT(int p0, int p1);
  "rva": "0x044C3CA0",
  "calls": 63,
  "arg_cells": 2,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x58C70CF3A41E4AE7 (SET_SEQUENCE_TO_REPEAT)"
 }
 ```

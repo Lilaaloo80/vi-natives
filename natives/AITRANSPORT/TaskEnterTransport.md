@@ -18,6 +18,7 @@ void TASK_ENTER_TRANSPORT(Any* p0);
  "rva": "0x04BF9FD0",
  "calls": 37,
  "arg_cells": 1,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xAEE3ADD08829CB6F (TASK_ENTER_TRANSPORT)"
 }
 ```

@@ -20,6 +20,7 @@ BOOL GET_IS_ANIMAL(Entity p0);
  "rva": "0x03C0B060",
  "calls": 248,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x9A100F1CF4546629 (GET_IS_ANIMAL)"
 }
 ```

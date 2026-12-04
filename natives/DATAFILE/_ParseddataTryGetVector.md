@@ -25,8 +25,6 @@ BOOL _PARSEDDATA_TRY_GET_VECTOR(int fileId, Hash key, Vector3* outValue, int nod
  "calls": 3,
  "arg_cells": 4,
  "return_cells": 1,
- "evidence": "Same parsed-data node lookup as the int sibling; FUN_1417c7980 writes three floats to out, out+4, out+8 (a Vector3); scripts return the 2-cell value when true, default otherwise.",
- "estimate": "DATAFILE::PARSEDDATA_TRY_GET_VECTOR4",
- "estimate_confidence": "low"
+ "evidence": "Same parsed-data node lookup as the int sibling; FUN_1417c7980 writes three floats to out, out+4, out+8 (a Vector3); scripts return the 2-cell value when true, default otherwise."
 }
 ```

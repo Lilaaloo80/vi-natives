@@ -22,6 +22,6 @@ BOOL _NAVMESH_SWAP_IS_ACTIVE(const char* p0);
  "calls": 3,
  "arg_cells": 1,
  "return_cells": 1,
- "evidence": "searches the pending swap queue then the applied swap table for the hash and returns its active flag; scripts deactivate when true, activate when false; renamed to sort after NAVMESH_REQUEST_PATH"
+ "evidence": "searches the pending swap queue then the applied swap table for the hash and returns its active flag; scripts deactivate when true, activate when false; renamed to sort after NAVMESH_REQUEST_PATH [RDR2 same native: _NAVMESH_IS_SWAP_ACTIVE] [RDR2 same native: _NAVMESH_IS_SWAP_ACTIVE] [RDR2 same native: _NAVMESH_IS_SWAP_"
 }
 ```

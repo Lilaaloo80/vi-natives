@@ -22,8 +22,6 @@ BOOL _IS_VEHICLE_PICK_UP_ROPE_READY(Vehicle p0);
  "calls": 8,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "VEHICLE::_IS_VEHICLE_PICK_UP_ROPE_READY",
- "estimate_confidence": "low",
- "estimate_evidence": "Requires the tow/hook component 144e4f2e0 (+0x121 bit 2, rope +0xd8, as _VEHICLE_IS_TOW_TRUCK) then ANDs a per-attachment test over every entity on the rope (rope natives' helpers); script gates INPUT_VEH_ACCELERATE on it."
+ "evidence": "LOW: needs the pick-up rope gadget (_VEHICLE_IS_TOW_TRUCK test), then ANDs a per-object check (all fragment children flag +0x50 bit0) over every entity on the rope attachments +0x1c4/+0x1c8. Steal-safe script pulls with INPUT_VEH_ACCELERATE when true."
 }
 ```

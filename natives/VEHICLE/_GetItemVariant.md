@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x3B68CCEB6494CEB8
-int _GET_ITEM_VARIANT(int p0);
+Hash _GET_ITEM_VARIANT(Hash p0);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ int _GET_ITEM_VARIANT(int p0);
  "calls": 60,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "VEHICLE::_GET_ITEM_VARIANT",
- "estimate_confidence": "low",
- "estimate_evidence": "Vehicle item table DAT_14a922f20 (sorted by +0x20), when loaded returns def+0x10 -> +0x14, else -1; scripts call it on _GET_CURRENT_VEHICLE_ITEM(vehicle)."
+ "evidence": "LOW: vehicle item table 14a922f20 record+0x10 -> +0x14 (between name +0xc and model +0x18), -1 if absent; scripts pass _GET_CURRENT_VEHICLE_ITEM and use the result as a key for attribute lookups. Noun guessed; window GetItemParentKey<x<GetLanding."
 }
 ```

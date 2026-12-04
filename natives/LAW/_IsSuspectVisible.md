@@ -21,8 +21,6 @@ BOOL _IS_SUSPECT_VISIBLE(Ped p0);
  "calls": 2,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "LAW::_IS_SUSPECT_VISIBLE",
- "estimate_confidence": "low",
- "estimate_evidence": "Returns byte +0x244 of the ped's law/crime component (ECS slot 0x10, shared with _GET_PED_CRIMES_ENTRY/_GET_ENTITY_FACTION). Scripts bail out of an offer when it is true for the player or partner. Noun is a guess."
+ "evidence": "LOW: returns byte +0x244 of the ped law/crime component (ECS slot 0x10, as _GET_PED_CRIMES_ENTRY); +0x245 is _IS_THREATENED. Scripts refuse an interaction offer when true for player or partner. Noun is a guess; window IsSubdued..IsThreatened."
 }
 ```

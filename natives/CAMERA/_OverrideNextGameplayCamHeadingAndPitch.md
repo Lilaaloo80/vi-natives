@@ -1,6 +1,6 @@
 ---
 ns: CAMERA
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _OVERRIDE_NEXT_GAMEPLAY_CAM_HEADING_AND_PITCH
 
@@ -20,8 +20,6 @@ void _OVERRIDE_NEXT_GAMEPLAY_CAM_HEADING_AND_PITCH(float p0, float p1);
  "calls": 4,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "CAMERA::_OVERRIDE_NEXT_GAMEPLAY_CAM_HEADING_AND_PITCH",
- "estimate_confidence": "low",
- "estimate_evidence": "Wraps the heading to -pi..pi and stores it and the second float (pi/2 or 0 from scripts) at 1476d4bf4/bf8 in the switch manager block; a reader copies them into a gameplay camera"
+ "evidence": "Wraps heading to -pi..pi, stores it and the 2nd float (0 or pi/2) at 0x1476d4bf4/bf8 inside the short-switch object 0x1476d4b90; story scripts call it just before switching character. Window OVERRIDE_LODSCALE_THIS_FRAME..PED_HAS_USE_SCENARIO_TASK"
 }
 ```

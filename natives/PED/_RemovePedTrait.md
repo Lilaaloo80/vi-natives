@@ -20,8 +20,6 @@ void _REMOVE_PED_TRAIT(Ped p0, Hash p1);
  "calls": 2,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "PED::_REMOVE_PED_TRAIT",
- "estimate_confidence": "low",
- "estimate_evidence": "perception comp 144ef6280: removes the hash from list +0x148 (count +0x150), then clears it from the 4 slots (+0x148/+0x160/+0x178/+400) of another comp and resets its values"
+ "evidence": "LOW: (ped,hash): removes hash from comp 0x40 list +0x148 (swap-remove), clears it from the 4 sub-profile slots (+0x148/+0x160/+0x178/+0x190) of comp 0xB and recomputes the multiplier; exact twin of 0x3CA1, same 0xA5F07D2E in script; noun a guess"
 }
 ```

@@ -1,7 +1,7 @@
 ---
 ns: PLAYER
 aliases: ["UNREGISTER_PLAYER_ACTIVITY"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _UNLOCK_PLAYER_ACTIVITY_FLAGS
 
@@ -20,8 +20,6 @@ void _UNLOCK_PLAYER_ACTIVITY_FLAGS(int p0);
  "calls": 1,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "PLAYER::_UNLOCK_PLAYER_ACTIVITY_FLAGS",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_14450d360: global object 0x14a94b7a8, clears the given bits of the mask at +0x178 (mask &= ~flags); story script calls it with 2048 when its ref counter falls to 0."
+ "evidence": "Player manager 0x14a94b7a8 +0x178 &= ~flags; exact clear twin of _BLOCK_PLAYER_ACTIVITY_FLAGS (|= flags on the same word). story000 passes 2048 when its ref count falls to 0, after setting it with the block twin."
 }
 ```

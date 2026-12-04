@@ -1,6 +1,6 @@
 ---
 ns: TASK
-confidence: rage.tools listing
+confidence: rage.tools hash-proven
 ---
 ## DOES_SCENARIO_POINT_EXIST
 
@@ -20,6 +20,7 @@ BOOL DOES_SCENARIO_POINT_EXIST(Entity p0);
  "rva": "0x04461EF0",
  "calls": 137,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x841475AC96E794D1 (DOES_SCENARIO_POINT_EXIST)"
 }
 ```

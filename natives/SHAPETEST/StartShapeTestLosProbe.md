@@ -24,6 +24,7 @@ int START_SHAPE_TEST_LOS_PROBE(Vector3 p0, Vector3 p1, int p2, Entity p3, int p4
  "rva": "0x044631E0",
  "calls": 20,
  "arg_cells": 8,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x7EE9F5D83DD4F90E (START_SHAPE_TEST_LOS_PROBE)"
 }
 ```

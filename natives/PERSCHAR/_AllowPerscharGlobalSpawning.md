@@ -1,7 +1,7 @@
 ---
 ns: PERSCHAR
 aliases: ["_ALLOW_PERSCHAR_MANAGER_UPDATES"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _ALLOW_PERSCHAR_GLOBAL_SPAWNING
 
@@ -17,8 +17,6 @@ void _ALLOW_PERSCHAR_GLOBAL_SPAWNING();
  "calls": 1,
  "arg_cells": 0,
  "return_cells": 0,
- "estimate": "PERSCHAR::_ALLOW_PERSCHAR_GLOBAL_SPAWNING",
- "estimate_confidence": "low",
- "estimate_evidence": "clears byte +0x10 of the singleton DAT_14a9ec8e8 that 0xF1F46645103A3998 sets; bankheistfinale calls it after a loop of 0x22C4 on perschar hashes"
+ "evidence": "no args: clears byte +0x10 of the perschar manager 14a9ec8e8 that _PAUSE_ALL_PERSCHAR_SPAWNING sets; bankheistfinale calls it after _ALLOW_PERSCHAR_SPAWN loop; window ALLOW_PERSCHAR_AMBIENT_CONTROL..ALLOW_PERSCHAR_SPAWN"
 }
 ```

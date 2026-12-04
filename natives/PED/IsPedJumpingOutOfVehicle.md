@@ -20,6 +20,7 @@ BOOL IS_PED_JUMPING_OUT_OF_VEHICLE(Ped p0);
  "rva": "0x04BF60D0",
  "calls": 2,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x433DDFFE2044B636 (IS_PED_JUMPING_OUT_OF_VEHICLE)"
 }
 ```

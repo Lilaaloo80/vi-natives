@@ -22,8 +22,6 @@ BOOL _AUDIO_ASSET_IS_LOADED(int asset);
  "calls": 1,
  "arg_cells": 1,
  "return_cells": 1,
- "evidence": "FUN_144c0faa0: asset pool slot (index<16, stride 0x80) vfunc +0x20 -> bool, the same slot item pool 0x18FA reads (loaded/ready); a native.cs wrapper returns it for an asset handle; sorts between _AUDIO_ASSET_CREATE and _AUDIO_ASSET_ITEM_ACTIVATE_FROM_ENTITY",
- "estimate": "AUDIO::AUDIO_SOUND_IS_PLAYING",
- "estimate_confidence": "low"
+ "evidence": "FUN_144c0faa0: asset pool slot (index<16, stride 0x80) vfunc +0x20 -> bool, the same slot item pool 0x18FA reads (loaded/ready); a native.cs wrapper returns it for an asset handle; sorts between _AUDIO_ASSET_CREATE and _AUDIO_ASSET_ITEM_ACTIVATE_FROM_ENTITY"
 }
 ```

@@ -19,6 +19,7 @@ void RETAIN_ENTITY_IN_INTERIOR(Entity p0, Interior p1);
  "rva": "0x03E8FD40",
  "calls": 1,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x5BD616735F16BF5C (RETAIN_ENTITY_IN_INTERIOR)"
 }
 ```

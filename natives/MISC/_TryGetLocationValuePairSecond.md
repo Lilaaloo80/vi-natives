@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x0872A3BC859C70FC
-BOOL _TRY_GET_LOCATION_VALUE_PAIR_SECOND(int p0, int p1, Any* p2);
+BOOL _TRY_GET_LOCATION_VALUE_PAIR_SECOND(int p0, Hash p1, Any* p2);
 ```
 
 ## Parameters
@@ -24,8 +24,6 @@ BOOL _TRY_GET_LOCATION_VALUE_PAIR_SECOND(int p0, int p1, Any* p2);
  "calls": 1,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "MISC::_TRY_GET_LOCATION_VALUE_PAIR_SECOND",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_14450db10: same (id,key) lookup in the second store as 0x67EA, out = int at record+4; Method_14 of the typed-value wrapper."
+ "evidence": "LOW: same (id,key) flow_routes lookup as 0x67EA, out = int at record +4; Method_14 of the flow-routes class."
 }
 ```

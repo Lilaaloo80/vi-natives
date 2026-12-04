@@ -21,6 +21,7 @@ int NUM_CRIMES_SUPPRESSED(Ped p0, Hash p1);
  "rva": "0x03E8E710",
  "calls": 8,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xC08E804C91F47C80 (NUM_CRIMES_SUPPRESSED)"
 }
 ```

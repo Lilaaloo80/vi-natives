@@ -20,6 +20,7 @@ Hash GET_ENTITY_POPULATION_TYPE(Entity p0);
  "rva": "0x03C0A5A0",
  "calls": 13,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xADE28862B6D7B85B (GET_ENTITY_POPULATION_TYPE)"
 }
 ```

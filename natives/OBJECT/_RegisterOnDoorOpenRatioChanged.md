@@ -21,9 +21,6 @@ void _REGISTER_ON_DOOR_OPEN_RATIO_CHANGED(Any door, Any callback);
  "calls": 29,
  "arg_cells": 2,
  "return_cells": 0,
- "evidence": "(door, delegate): door callback machinery, counter +0x25, list 0x147c229a8; callbacks get (door, float, float) and test abs(ratio) near 1; pairs with _UNREGISTER_DOOR_OPEN_RATIO_HANDLER.",
- "estimate": "OBJECT::_REGISTER_ON_DOOR_RATIO_CHANGED",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (door id, delegate) -> FUN_142c164f0, list 0x147c22a00/10; callback (..., door, float, float) checks abs(ratio) near 1 (door fully open); order forced as for 0xF095"
+ "evidence": "(door, delegate): door callback machinery, counter +0x25, list 0x147c229a8; callbacks get (door, float, float) and test abs(ratio) near 1; pairs with _UNREGISTER_DOOR_OPEN_RATIO_HANDLER."
 }
 ```

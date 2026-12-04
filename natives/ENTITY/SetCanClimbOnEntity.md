@@ -19,6 +19,7 @@ void SET_CAN_CLIMB_ON_ENTITY(Entity p0, BOOL p1);
  "rva": "0x03C129F0",
  "calls": 125,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x24AED2A608F93C4C (SET_CAN_CLIMB_ON_ENTITY)"
 }
 ```

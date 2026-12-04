@@ -19,8 +19,6 @@ BOOL _GET_IS_PROGRESS_FEED_MISSION_ENABLED();
  "calls": 1,
  "arg_cells": 0,
  "return_cells": 1,
- "estimate": "HUD::_GET_IS_PROGRESS_FEED_MISSION_ENABLED",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_1444f5ff0: user settings byte +0x37f AND master +0x37c; shared.story000 tests it together with 0x142630B5 before building a Hash(\"progress\") UI message. Sub-option noun is a guess."
+ "evidence": "LOW: settings byte +0x37f AND master +0x37c; story000 tests it with _GET_IS_PROGRESS_NOTIFICATIONS_ENABLED before building a Hash(\"progress\") UI message. Sub-option noun guessed."
 }
 ```

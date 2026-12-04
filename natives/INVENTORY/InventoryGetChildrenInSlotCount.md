@@ -22,6 +22,7 @@ int INVENTORY_GET_CHILDREN_IN_SLOT_COUNT(int p0, Any* p1, Hash p2);
  "rva": "0x03E8A0D0",
  "calls": 8,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x033EE4B89F3AC545 (INVENTORY_GET_CHILDREN_IN_SLOT_COUNT)"
 }
 ```

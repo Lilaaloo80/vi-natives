@@ -65,8 +65,6 @@ end
  "calls": 60,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "MISC::_GET_EXPANDED_KIT_HASHES",
- "estimate_confidence": "low",
- "estimate_evidence": "(db, kit hash) -> HashString[] (class 0xFB9ED3D410EDB0D9): kit lookup 140065fb0, gathers up to 0x28 hashes with attribute expansion; scripts call with (0, kit) and loop the array."
+ "evidence": "LOW: kit lookup (SharedBy56_DoesKitExist), reads property 0x1C65C1AA of the kit or expands it (143e46320), drops 0xB2F35C25, returns up to 40 hashes as a HashString array (class FB9ED3D410EDB0D9). Scripts call (0, kit) and foreach the result."
 }
 ```

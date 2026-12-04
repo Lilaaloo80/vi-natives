@@ -22,6 +22,7 @@ BOOL IS_EXPLOSION_IN_SPHERE(int p0, Vector3 p1, float p2);
  "rva": "0x03C0E9D0",
  "calls": 98,
  "arg_cells": 4,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xD62DD846D82CBB90 (IS_EXPLOSION_IN_SPHERE)"
 }
 ```

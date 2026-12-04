@@ -22,6 +22,7 @@ void TASK_OPEN_VEHICLE_DOOR(Ped p0, Vehicle p1, int p2, int p3, float p4);
  "rva": "0x04BFA0F0",
  "calls": 6,
  "arg_cells": 7,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x965791A9A488A062 (TASK_OPEN_VEHICLE_DOOR)"
 }
 ```

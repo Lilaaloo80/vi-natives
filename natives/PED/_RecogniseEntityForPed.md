@@ -21,8 +21,6 @@ void _RECOGNISE_ENTITY_FOR_PED(Ped p0, Entity p1);
  "calls": 652,
  "arg_cells": 4,
  "return_cells": 0,
- "estimate": "PED::_RECOGNISE_ENTITY_FOR_PED",
- "estimate_confidence": "low",
- "estimate_evidence": "adds entity once to capped list (+0x194 count, +0x190 max) on ped comp 144ef6280 with a target object built by fns shared with TASK_LOOK_AT_ENTITY; scripts register many tagged peds with PLAYER_PED_ID; must sort before REFRESH_, so not REGISTER"
+ "evidence": "LOW: adds the entity once to the ped component's capped list +0x194/+0x198 that _UNREGISTER_ENTITY_WITH_PED removes from, target object shared with TASK_LOOK_AT_ENTITY. REGISTER cannot sort before official REFRESH_CARRIED_PED_FOR_PED."
 }
 ```

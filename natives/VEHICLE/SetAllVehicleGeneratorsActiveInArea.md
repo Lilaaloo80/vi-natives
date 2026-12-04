@@ -21,6 +21,7 @@ void SET_ALL_VEHICLE_GENERATORS_ACTIVE_IN_AREA(Vector3 p0, Vector3 p1, BOOL p2, 
  "rva": "0x04A8DE20",
  "calls": 11,
  "arg_cells": 6,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xBBB134FB9D50C0CC (SET_ALL_VEHICLE_GENERATORS_ACTIVE_IN_AREA)"
 }
 ```

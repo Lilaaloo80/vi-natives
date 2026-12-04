@@ -1,6 +1,6 @@
 ---
 ns: OBJECT
-confidence: rage.tools exe-behaviour+list-signature-differs
+confidence: rage.tools hash-proven
 ---
 ## CREATE_PICKUP_ROTATE
 
@@ -32,6 +32,6 @@ Entity CREATE_PICKUP_ROTATE(Hash p0, Vector3 p1, Vector3 p2, Hash p3, int p4, in
  "calls": 12,
  "arg_cells": 15,
  "return_cells": 2,
- "evidence": "15 cells: pickup hash, vec3 position, vec3 rotation, three ints, bool, flags (0x881000), ints, model; returns a 2-cell pickup; sits immediately before CREATE_PICKUP, where CREATE_PICKUP_ROTATE sorts (underscore below end of name); callers follow with GET_PICKUP_OBJECT / DOES_PICKUP_EXIST; literal pickup_generic"
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x891804727E0A98B7 (CREATE_PICKUP_ROTATE)"
 }
 ```

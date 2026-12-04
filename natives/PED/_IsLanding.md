@@ -1,12 +1,12 @@
 ---
 ns: PED
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-stub
 ---
 ## _IS_LANDING
 
 ```c
 // 0x4B0F7F64F0F68A14
-int _IS_LANDING(Ped p0);
+BOOL _IS_LANDING(Ped p0);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ int _IS_LANDING(Ped p0);
  "calls": 40,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "PED::_IS_LANDING",
- "estimate_confidence": "low",
- "estimate_evidence": "stub: resolves the ped and always returns 0; scripts chain it after IS_PED_FALLING and GET_PED_PARACHUTE_STATE != -1 as one more in-air state; only the window and context give the name"
+ "evidence": "Stub: resolves the ped and always returns 0. Bank scripts use it as the last airborne test after _IS_PED_INSIDE_VEHICLE_OF_TYPE, IS_PED_FALLING and GET_PED_PARACHUTE_STATE. Window IS_INSTANTLY_FILL..IS_LOOK_INVERTED."
 }
 ```

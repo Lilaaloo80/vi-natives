@@ -17,8 +17,6 @@ void _CLEAR_PLAYER_ACTION_FLAGS();
  "calls": 1,
  "arg_cells": 0,
  "return_cells": 0,
- "estimate": "PLAYER::_CLEAR_PLAYER_ACTION_FLAGS",
- "estimate_confidence": "low",
- "estimate_evidence": "(): for each active player action in library +0xB0 (count +0xAC) named 0x1A3D21D8 or 0xE7298C29, FUN_1436de010 clears bits 0-1 of +0xBEC; alternative of 0xEE56 at the one gamemodes call site"
+ "evidence": "LOW: for each active player action in manager +0xB0 named 0x1A3D21D8 or 0xE7298C29 clears bits 0-1 of +0xBEC; gamemodes calls it as the else-branch of _CLEAR_PLAYER_ACTION_COUNTER. Subblock boundary, window not enforced."
 }
 ```

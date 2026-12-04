@@ -25,6 +25,7 @@ int START_SHAPE_TEST_CAPSULE(Vector3 p0, Vector3 p1, float p2, int p3, Entity p4
  "rva": "0x04463150",
  "calls": 8,
  "arg_cells": 9,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x28579D1B8F8AAC80 (START_SHAPE_TEST_CAPSULE)"
 }
 ```

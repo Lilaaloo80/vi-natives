@@ -17,6 +17,7 @@ BOOL IS_INTERPOLATING_FROM_SCRIPT_CAMS();
  "rva": "0x03CD4400",
  "calls": 3,
  "arg_cells": 0,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x251241CAEC707106 (IS_INTERPOLATING_FROM_SCRIPT_CAMS)"
 }
 ```

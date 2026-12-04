@@ -21,8 +21,6 @@ BOOL _IS_ENTITY_TIED_DOWN(Entity p0);
  "calls": 24,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "ENTITY::_IS_ENTITY_TIED_DOWN",
- "estimate_confidence": "low",
- "estimate_evidence": "(entity) -> 144de6230 gives the entity it is attached to; that parent's component (140548400) holds a 0x90-stride list searched for this entity. 18 of 24 calls in saharadelivery on cargo; keysbosscleanup deletes the object when true. Noun a guess."
+ "evidence": "LOW: true when the entity is in the carriable list (comp 0x24, filled by 0xE949) of its attach parent; cargo scripts (saharadelivery, keysboss) test it. Noun a guess forced by window IS_ENTITY_STATIC < x < IS_ENTITY_TOUCHING_ENTITY."
 }
 ```

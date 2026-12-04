@@ -17,6 +17,7 @@ int NETWORK_GET_THIS_SCRIPT_IS_NETWORK_SCRIPT();
  "rva": "0x04C14CB0",
  "calls": 56,
  "arg_cells": 0,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x2910669969E9535E (NETWORK_GET_THIS_SCRIPT_IS_NETWORK_SCRIPT)"
 }
 ```

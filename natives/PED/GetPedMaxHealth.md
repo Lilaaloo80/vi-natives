@@ -20,6 +20,7 @@ int GET_PED_MAX_HEALTH(Ped p0);
  "rva": "0x04BCD2C0",
  "calls": 257,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x4700A416E8324EF3 (GET_PED_MAX_HEALTH)"
 }
 ```

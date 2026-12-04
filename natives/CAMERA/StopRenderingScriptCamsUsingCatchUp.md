@@ -21,6 +21,7 @@ void STOP_RENDERING_SCRIPT_CAMS_USING_CATCH_UP(BOOL p0, float p1, int p2, BOOL p
  "rva": "0x03CD9430",
  "calls": 49,
  "arg_cells": 4,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x8C7C7FF7CF0E5153 (STOP_RENDERING_SCRIPT_CAMS_USING_CATCH_UP)"
 }
 ```

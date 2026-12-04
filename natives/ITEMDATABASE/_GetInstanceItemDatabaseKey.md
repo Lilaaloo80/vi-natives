@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xD5EB6B16E95E5493
-int _GET_INSTANCE_ITEM_DATABASE_KEY(int p0);
+Hash _GET_INSTANCE_ITEM_DATABASE_KEY(int p0);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ int _GET_INSTANCE_ITEM_DATABASE_KEY(int p0);
  "calls": 19,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "ITEMDATABASE::_GET_INSTANCE_ITEM_DATABASE_KEY",
- "estimate_confidence": "low",
- "estimate_evidence": "Same instance pool 14a922ec8: returns record+0x18. gamemodes passes the result to an inventory method (Method_25) before reading the instance guid."
+ "evidence": "LOW: same instance pool 14a922ec8, returns the u32 at record +0x18 (0 when stale); gamemodes compares it to fixed hashes (0x303B6E25...) and looks it up in item sets; _GET_INSTANCE_ITEM_HASH reads +4. Sorts _GET_INSTANCE_GUID < x < _GET_INSTANCE_ITEM_HAS_*."
 }
 ```

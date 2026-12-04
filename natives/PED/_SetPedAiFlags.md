@@ -20,8 +20,6 @@ void _SET_PED_AI_FLAGS(Ped p0, int p1);
  "calls": 77,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "PED::_SET_PED_AI_FLAGS",
- "estimate_confidence": "low",
- "estimate_evidence": "ORs the int into byte +0x1bd5 of ped combat component (0x1452da260); scripts pass 1, 2, 4 or 0 right after SET_PED_DEFENSIVE_AREA_VOLUME / defensive sphere setup. Flag set not identified."
+ "evidence": "LOW: ORs int into byte +0x1bd5 of the ped combat component (SET_COMBAT_FLOAT's); bit 4 skips a range test near +0x16c0. Scripts pass 1/2/4 right after SET_PED_DEFENSIVE_AREA_VOLUME. Window forces SetPedAccuracy..SetPedCombatAbility."
 }
 ```

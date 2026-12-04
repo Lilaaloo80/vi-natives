@@ -21,6 +21,7 @@ BOOL IS_PED_EXITING_SCENARIO(Ped p0, BOOL p1);
  "rva": "0x0445FB30",
  "calls": 42,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x0C3CB2E600C8977D (IS_PED_EXITING_SCENARIO)"
 }
 ```

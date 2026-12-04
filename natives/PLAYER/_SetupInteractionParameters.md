@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xF48DDC9DEA4ABEAA
-void _SETUP_INTERACTION_PARAMETERS(int p0, Any p1);
+void _SETUP_INTERACTION_PARAMETERS(int p0, Any* p1);
 ```
 
 ## Parameters
@@ -20,8 +20,6 @@ void _SETUP_INTERACTION_PARAMETERS(int p0, Any p1);
  "calls": 51,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "PLAYER::_SETUP_INTERACTION_PARAMETERS",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_14450f860: gets the class 0xD5CBB7E8 object, copies a 3-cell struct (float f_0 = 2.0/8.0, int, string at +0x10 copied into an owned string) into +0x200..+0x228. Scripts call it after _REQUEST_INTERACTION_PRIORITY on the same interaction id."
+ "evidence": "LOW: resolves the class-0xD5CBB7E8 action and copies a 3-field struct (float f_0 = 2.0/8.0, int, text at +0x10 into an owned string) into +0x200..+0x228, setting +0x228; called after _REQUEST_INTERACTION_PRIORITY. Window SetWantedLevelDifficulty<X<Simulate"
 }
 ```

@@ -1,7 +1,7 @@
 ---
 ns: SCRIPT
 aliases: ["_UI_PROMPT_RESET_FILTERS"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _RESET_SAVE_DATA_REGISTRATIONS
 
@@ -17,8 +17,6 @@ void _RESET_SAVE_DATA_REGISTRATIONS();
  "calls": 2,
  "arg_cells": 0,
  "return_cells": 0,
- "estimate": "SCRIPT::_RESET_SAVE_DATA_REGISTRATIONS",
- "estimate_confidence": "low",
- "estimate_evidence": "() -> 14582e9d0: clears every registry of list 147bc4780 and frees the loaded-callback list 147bc4788/4790 (non-0x10 categories); shared calls it under a tunable and before 0x2770"
+ "evidence": "Clears every child save-data registry in 147bc4780 (same reset helper as the global one) and frees the non-global callback list 147bc4788; shared.cs calls it under a tunable before re-registering, and before 0x2770."
 }
 ```

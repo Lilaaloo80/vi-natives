@@ -19,8 +19,6 @@ BOOL _IS_SCRIPTED_CAR_RADIO_OVERRIDE_ACTIVE();
  "calls": 1,
  "arg_cells": 0,
  "return_cells": 1,
- "estimate": "AUDIO::_IS_SCRIPTED_CAR_RADIO_OVERRIDE_ACTIVE",
- "estimate_confidence": "low",
- "estimate_evidence": "144c06450: byte radio table 14ab5cdf8 +0x1000; sole call: player in a vehicle and this false -> script builds a radio settings struct (type_C21AE...) to apply"
+ "evidence": "LOW: returns byte +0x1000 of the radio manager 14ab5cdf8 (only reader among natives). ecogroupfinale pushes an entity radio override (0x334F) on the player's vehicle only when false. Must sort before _IS_SCRIPTED_CONVERSATION_CREATED."
 }
 ```

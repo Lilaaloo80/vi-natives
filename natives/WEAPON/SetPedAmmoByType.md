@@ -21,6 +21,7 @@ void SET_PED_AMMO_BY_TYPE(Ped p0, Hash p1, int p2, Hash p3);
  "rva": "0x04A90910",
  "calls": 412,
  "arg_cells": 5,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x5FD1E1F011E76D7E (SET_PED_AMMO_BY_TYPE)"
 }
 ```

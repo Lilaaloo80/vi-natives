@@ -21,6 +21,7 @@ BOOL IS_PED_BEING_STUNNED(Ped p0, int p1);
  "rva": "0x04BCFDC0",
  "calls": 54,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x4FBACCE3B4138EE8 (IS_PED_BEING_STUNNED)"
 }
 ```

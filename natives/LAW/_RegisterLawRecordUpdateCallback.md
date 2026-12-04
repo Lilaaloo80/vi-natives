@@ -20,8 +20,6 @@ void _REGISTER_LAW_RECORD_UPDATE_CALLBACK(Any p0);
  "calls": 1,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "LAW::_REGISTER_LAW_RECORD_UPDATE_CALLBACK",
- "estimate_confidence": "low",
- "estimate_evidence": "143c1bbb0: the same delegate wrap as 0xCF65 (142b3fcf0) but adds it to callback list 1 (142b3fe10(1)); one shared.cs call passes a method. Twin of 0xCF65, the event a guess."
+ "evidence": "LOW: same delegate wrap as 0xCF65 but into list 1 of map 0x147bdbbb0; handler reads a 72-byte event with kind 2/3 and a uint id. Twin of 0x931F (unregister). LAW sub-block order; noun a guess."
 }
 ```

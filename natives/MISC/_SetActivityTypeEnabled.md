@@ -1,6 +1,6 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _SET_ACTIVITY_TYPE_ENABLED
 
@@ -20,8 +20,6 @@ void _SET_ACTIVITY_TYPE_ENABLED(int p0, BOOL p1);
  "calls": 4,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "MISC::_SET_ACTIVITY_TYPE_ENABLED",
- "estimate_confidence": "low",
- "estimate_evidence": "(byte kind, bool) -> 141e44fb0 sets/clears bit kind of bitset 147bd6178 and on change updates the byte-keyed map 14a922da8; story000 sets (4,1) on start and (4,0) on end"
+ "evidence": "Type >= 2: sets/clears bit in bitset 0x147bd6178 and on change adds/removes the type in map 0x14a922da8 (read by 0xAE0C) and queue 0x14a922e20. story000 enables 4 on start, disables on end. Noun inferred."
 }
 ```

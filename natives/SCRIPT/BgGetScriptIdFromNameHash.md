@@ -1,7 +1,7 @@
 ---
 ns: SCRIPT
 aliases: ["_0xFBC5DA887D632DD1"]
-confidence: rage.tools exe-ghidra-official
+confidence: rage.tools hash-proven
 ---
 ## BG_GET_SCRIPT_ID_FROM_NAME_HASH
 
@@ -22,6 +22,6 @@ int BG_GET_SCRIPT_ID_FROM_NAME_HASH(Hash nameHash);
  "calls": 0,
  "arg_cells": 1,
  "return_cells": 1,
- "evidence": "Scans BG manager entries for name hash at +0x1c and returns its index, else -1"
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x829CD22E043A2577 (BG_GET_SCRIPT_ID_FROM_NAME_HASH)"
 }
 ```

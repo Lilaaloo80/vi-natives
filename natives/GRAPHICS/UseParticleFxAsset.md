@@ -32,6 +32,7 @@ The handler also calls a routine that reads two values from thread-local state (
  "rva": "0x03C18490",
  "calls": 260,
  "arg_cells": 1,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xA10DB07FC234DD12 (USE_PARTICLE_FX_ASSET)"
 }
 ```

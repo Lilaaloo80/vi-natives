@@ -19,8 +19,6 @@ void _SET_WANTED_ALERTED(int p0);
  "calls": 10,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "LAW::_SET_WANTED_ALERTED",
- "estimate_confidence": "low",
- "estimate_evidence": "One-shot: sets bit 1 of +0xb246 on a type-1 wanted incident; scripts pass _GET_WANTED_INCIDENT_FOR_PED(player,0,0), then SET_DISPATCH_COPS_FOR_PLAYER. Meaning of the bit unread."
+ "evidence": "LOW: on a type-1 wanted incident sets bit 1 of +0xb246 (one-shot); scripts pass _GET_WANTED_INCIDENT_FOR_PED(ped,0,0) with SET_DISPATCH_COPS_FOR_PLAYER. Sorts _SET_WANTED_ACTION_INHIBITED_BY_SCRIPT < x < _SET_WANTED_AREA_RADIUS."
 }
 ```

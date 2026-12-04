@@ -20,6 +20,7 @@ void SET_CAM_COORD(Cam p0, Vector3 p1, BOOL p2);
  "rva": "0x03CD6540",
  "calls": 85,
  "arg_cells": 4,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xF9EE7D419EE49DE6 (SET_CAM_COORD)"
 }
 ```

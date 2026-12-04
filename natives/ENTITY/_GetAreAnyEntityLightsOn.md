@@ -1,6 +1,6 @@
 ---
 ns: ENTITY
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _GET_ARE_ANY_ENTITY_LIGHTS_ON
 
@@ -21,8 +21,6 @@ BOOL _GET_ARE_ANY_ENTITY_LIGHTS_ON(Entity p0);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "ENTITY::_GET_ARE_ANY_ENTITY_LIGHTS_ON",
- "estimate_confidence": "low",
- "estimate_evidence": "141533080: component 145162130 (the one the entity light/appearance setters use) list +0x3c/+0x40; true when any entry has bit 0 of byte +0x10d set; returns 1 when no component. shared.cs gates on it with a model check."
+ "evidence": "0x03C08C20->0x141533080 checks entity light/drawable comp 0x145162130 list +0x3c/+0x40 for any entry with +0x10d bit 0 set (1 if absent); shared.cs:749444 gates on it after _GET_RENDERTARGET_NUM_OF_MODEL. Not GET_ANIM_DURATION; fits GetAll..GetAvailable micro-window."
 }
 ```

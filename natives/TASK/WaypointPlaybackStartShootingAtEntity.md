@@ -22,6 +22,7 @@ void WAYPOINT_PLAYBACK_START_SHOOTING_AT_ENTITY(Ped p0, Entity p1, BOOL p2, Hash
  "rva": "0x04A97690",
  "calls": 1,
  "arg_cells": 7,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x4AF458F71C1196D2 (WAYPOINT_PLAYBACK_START_SHOOTING_AT_ENTITY)"
 }
 ```

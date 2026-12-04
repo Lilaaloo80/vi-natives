@@ -20,6 +20,7 @@ Hash GET_ITEM_INTERACTION_STATE(Ped p0);
  "rva": "0x044BEF20",
  "calls": 25,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x6AA3DCA2C6F5EB6D (GET_ITEM_INTERACTION_STATE)"
 }
 ```

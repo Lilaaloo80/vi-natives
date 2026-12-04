@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xC4A38EA3C3ACF553
-int _GET_MANAGED_INSTANCE_HASH(int p0);
+Hash _GET_MANAGED_INSTANCE_HASH(int p0);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ int _GET_MANAGED_INSTANCE_HASH(int p0);
  "calls": 1,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "MISC::_GET_MANAGED_INSTANCE_HASH",
- "estimate_confidence": "low",
- "estimate_evidence": "Validates an int handle in pool DAT_14a922ec8 (the pool of 0x898283EB/0xAE754FE0) and returns the record's int at +0x48, else 0; gamemodes falls back to another field when 0."
+ "evidence": "LOW: validates the handle in instance pool 14a922ec8 (pool of _GET_INSTANCE_ITEM_*/_SET_INSTANCE_*) and returns record int +0x48, else 0; gamemodes falls back to another field when 0. Window GET_MAKE_NAME..< x <GET_MAX_AMMO.. forbids _GET_INSTANCE_*."
 }
 ```

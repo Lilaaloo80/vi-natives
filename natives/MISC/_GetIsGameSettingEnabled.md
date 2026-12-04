@@ -18,8 +18,6 @@ BOOL _GET_IS_GAME_SETTING_ENABLED();
  "calls": 1,
  "arg_cells": 0,
  "return_cells": 1,
- "estimate": "MISC::_GET_IS_GAME_SETTING_ENABLED",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_145e53650: byte +0x375 of the user settings object (vfunc +0x48 of DAT_14aad3ce0+8, the profile settings source); gamemodes.story000 returns early when false. Which option it is is unknown."
+ "evidence": "LOW: returns byte +0x375 of the profile settings object (0x14aad3ce0 +8, vfunc +0x48), the block whose +0x376..+0x382 bytes other HUD feed/setting getters read; story000 returns early when false. Which option is unknown."
 }
 ```

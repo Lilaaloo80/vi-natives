@@ -23,6 +23,7 @@ void ADD_EXPLOSION(Vector3 p0, int p1, float p2, BOOL p3, BOOL p4, float p5);
  "rva": "0x03C04930",
  "calls": 95,
  "arg_cells": 7,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x7D6F58F69DA92530 (ADD_EXPLOSION)"
 }
 ```

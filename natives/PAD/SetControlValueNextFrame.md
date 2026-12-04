@@ -22,6 +22,7 @@ BOOL SET_CONTROL_VALUE_NEXT_FRAME(int p0, Hash p1, float p2);
  "rva": "0x04BD5E70",
  "calls": 25,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xE8A25867FBA3B05E (SET_CONTROL_VALUE_NEXT_FRAME)"
 }
 ```

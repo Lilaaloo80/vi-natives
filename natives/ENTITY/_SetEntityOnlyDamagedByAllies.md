@@ -21,8 +21,6 @@ void _SET_ENTITY_ONLY_DAMAGED_BY_ALLIES(Entity p0, BOOL p1);
  "calls": 15,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "ENTITY::_SET_ENTITY_ONLY_DAMAGED_BY_ALLIES",
- "estimate_confidence": "low",
- "estimate_evidence": "Dynamic entity: sets/clears bit 11 of +0xec. Scripts set 1 on peds and a heli and its driver next to SET_ENTITY_NO_COLLISION_ENTITY, SET_ENTITY_ONLY_DAMAGED_BY_PLAYER. Noun is a guess."
+ "evidence": "LOW: dynamic entity +0xec bit 11 set/clear. Set with SET_ENTITY_ONLY_DAMAGED_BY_PLAYER on helis/peds, cleared with INVINCIBLE false/CAN_BE_DAMAGED true: a damage filter. Window NOWEAPONDECALS..ONLY_DAMAGED_BY_PLAYER; noun guessed."
 }
 ```

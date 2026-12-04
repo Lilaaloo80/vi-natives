@@ -1,12 +1,12 @@
 ---
 ns: CAMERA
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _HAS_CAM_SCRIPT_RESOURCE
 
 ```c
 // 0x5D51AD41BD033BA8
-BOOL _HAS_CAM_SCRIPT_RESOURCE(int p0);
+BOOL _HAS_CAM_SCRIPT_RESOURCE(Cam p0);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ BOOL _HAS_CAM_SCRIPT_RESOURCE(int p0);
  "calls": 1,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "CAMERA::_HAS_CAM_SCRIPT_RESOURCE",
- "estimate_confidence": "low",
- "estimate_evidence": "Searches every script handler of the resource manager DAT_14aad5eb0 for a resource of type 0x12 with this id; the one site, after SET_CAM_ACTIVE(cam,false), only RENDER_SCRIPT_CAMS(false)/DESTROY_CAM when this is false."
+ "evidence": "0x03CD36C0->143ce1770 searches script handlers in 0x14aad5eb0 via FUN_141f67db0(0x14aad5eb0,0x12,cam,0) for resource type 0x12. Called in mistermangrovehelicopterhunt.cs:2051 after SET_CAM_ACTIVE(cam,false) to gate RENDER_SCRIPT_CAMS/DESTROY_CAM; before _HAS_CONTENT_LOADED."
 }
 ```

@@ -20,6 +20,7 @@ void SET_VEHICLE_PROVIDES_COVER(Vehicle p0, BOOL p1, BOOL p2);
  "rva": "0x04A94290",
  "calls": 16,
  "arg_cells": 4,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x652712478F1721F4 (SET_VEHICLE_PROVIDES_COVER)"
 }
 ```

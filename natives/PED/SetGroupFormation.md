@@ -19,6 +19,7 @@ void SET_GROUP_FORMATION(Entity p0, int p1);
  "rva": "0x04BD7040",
  "calls": 42,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xCE2F5FC3AF7E8C1E (SET_GROUP_FORMATION)"
 }
 ```

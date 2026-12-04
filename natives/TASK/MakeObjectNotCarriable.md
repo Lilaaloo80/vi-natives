@@ -18,6 +18,7 @@ void MAKE_OBJECT_NOT_CARRIABLE(Object p0);
  "rva": "0x044C11C0",
  "calls": 15,
  "arg_cells": 2,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x67BFCED22909834D (MAKE_OBJECT_NOT_CARRIABLE)"
 }
 ```

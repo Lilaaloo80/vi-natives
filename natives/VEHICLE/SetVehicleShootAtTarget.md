@@ -22,6 +22,7 @@ void SET_VEHICLE_SHOOT_AT_TARGET(Ped p0, Entity p1, Entity p2, BOOL p3, BOOL p4)
  "rva": "0x04A945B0",
  "calls": 5,
  "arg_cells": 8,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xB79BE78C665B3E6D (SET_VEHICLE_SHOOT_AT_TARGET)"
 }
 ```

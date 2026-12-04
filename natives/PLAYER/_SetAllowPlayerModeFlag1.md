@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xC77B034AD5AFFB48
-void _SET_ALLOW_PLAYER_MODE_FLAG_1(int p0, BOOL p1);
+void _SET_ALLOW_PLAYER_MODE_FLAG_1(Player p0, BOOL p1);
 ```
 
 ## Parameters
@@ -20,8 +20,6 @@ void _SET_ALLOW_PLAYER_MODE_FLAG_1(int p0, BOOL p1);
  "calls": 9,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "PLAYER::_SET_ALLOW_PLAYER_MODE_FLAG_1",
- "estimate_confidence": "low",
- "estimate_evidence": "(player, BOOL): as 0xE640, bit 1 of the [+0x1068] +0x10 flag word; set to 1 with 0x9E14 in func_4D2776 and to 0 in the reset loop; sorts after 0x9E14; meaning unknown."
+ "evidence": "LOW: same +0x1068 component flag word, bit 1 = toggle; set with 0x9E14 in func_4D2776, cleared in the reset loop; last of the four in executable order before _SET_ANIMPOSTFX_*. Bit meaning unknown."
 }
 ```

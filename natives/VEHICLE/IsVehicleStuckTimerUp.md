@@ -22,6 +22,7 @@ BOOL IS_VEHICLE_STUCK_TIMER_UP(Vehicle p0, int p1, int p2);
  "rva": "0x04A8AA20",
  "calls": 510,
  "arg_cells": 4,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x1ABA9753939503C5 (IS_VEHICLE_STUCK_TIMER_UP)"
 }
 ```

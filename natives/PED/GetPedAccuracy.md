@@ -20,6 +20,7 @@ int GET_PED_ACCURACY(Ped p0);
  "rva": "0x04BCB8E0",
  "calls": 47,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x37F4AD56ECBC0CD6 (GET_PED_ACCURACY)"
 }
 ```

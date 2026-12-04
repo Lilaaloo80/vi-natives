@@ -19,8 +19,6 @@ void _CLEAR_PENDING_OBJECT_STATE(Object p0);
  "calls": 4,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "OBJECT::_CLEAR_PENDING_OBJECT_STATE",
- "estimate_confidence": "low",
- "estimate_evidence": "(object): resolves the object, calls vfunc +0x78 with its handle, then drops the entry for it from the pointer-keyed map at 14a9ec920 (as CLEAR_POP_CONTROL_SPHERE's helper does)"
+ "evidence": "LOW: resolves the object, gets its GUID (vfunc +0x78) and removes that GUID's record from the registry at 14a9ec900 that 0x3CF6 clears by area and 0x4792 fills; scripts call it on placed entities before resetting their state. Noun guessed."
 }
 ```

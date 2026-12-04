@@ -20,8 +20,6 @@ void _SET_BLOCK_PED_REACTIONS(Ped p0, BOOL p1);
  "calls": 2,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "PED::_SET_BLOCK_PED_REACTIONS",
- "estimate_confidence": "low",
- "estimate_evidence": "(ped,bool) -> 144be39c0: mood/personality component 144fa1860 +0xE68 bit 54 = bool; clubvideo sets it with _SET_PED_PERSONALITY, billionairepickup clears it with combat attributes"
+ "evidence": "LOW: sets bit 54 of qword +0xE68 in ped component 0x25 (no other writer found); clubvideo sets 1 after _SET_PED_PERSONALITY, billionairepickup clears it with combat attributes; window SetBlockEventsForBuddyPeds..SetBlockingOf"
 }
 ```

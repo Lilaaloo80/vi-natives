@@ -21,6 +21,7 @@ BOOL SET_BLIP_SCALE(Blip p0, float p1);
  "rva": "0x044BCE30",
  "calls": 2,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xD38744167B2FA257 (SET_BLIP_SCALE)"
 }
 ```

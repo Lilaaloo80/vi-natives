@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x69AA41189543AF68
-void _GET_CHARGE_REPORT_FOR_PED(Ped p0, Any p1, BOOL p2);
+void _GET_CHARGE_REPORT_FOR_PED(Ped p0, Any* p1, BOOL p2);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ void _GET_CHARGE_REPORT_FOR_PED(Ped p0, Any p1, BOOL p2);
  "calls": 4,
  "arg_cells": 4,
  "return_cells": 0,
- "estimate": "LAW::_GET_CHARGE_REPORT_FOR_PED",
- "estimate_confidence": "low",
- "estimate_evidence": "Resolves ped, takes its wanted component, picks record +0x15e0 or +0x1460 by the bool and copies it into a crime struct; robbery scripts then fill fields and pass it to REPORT_CRIME."
+ "evidence": "LOW: ped wanted component (SharedBy31 as _GET_NUM_LAW_PURSUERS); picks record +0x15e0 or +0x1460 by bool and copies type/coords/flags into a crime struct; robbery scripts then fill fields for REPORT_CRIME. Noun 'charge report' guessed; must sort < GetCoords."
 }
 ```

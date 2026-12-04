@@ -21,8 +21,6 @@ BOOL _INVENTORY_IS_SCRIPT_INVENTORY_ID(int p0);
  "calls": 106,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "INVENTORY::_INVENTORY_IS_SCRIPT_INVENTORY_ID",
- "estimate_confidence": "low",
- "estimate_evidence": "pure id-class test: top byte 0xC0 or 0xD0; scripts gate UNLOCK_IS_UNLOCKED(0x35FBEA7B) on it for ids from Method_79; class meaning guessed"
+ "evidence": "LOW: pure id-class test, top byte 0xC0 (class holding the reserved mission ids) or 0xD0 (_INVENTORY_IS_RUNTIME_INVENTORY_ID class); scripts gate UNLOCK_IS_UNLOCKED on it; what the class means is a guess."
 }
 ```

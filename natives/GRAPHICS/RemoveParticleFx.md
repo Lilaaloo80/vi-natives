@@ -32,6 +32,7 @@ What the called thread method does exactly (unregistering the handle from the sc
  "rva": "0x03C114D0",
  "calls": 82,
  "arg_cells": 2,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x459598F579C98929 (REMOVE_PARTICLE_FX)"
 }
 ```

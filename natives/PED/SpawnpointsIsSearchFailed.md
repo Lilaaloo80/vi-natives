@@ -17,6 +17,7 @@ BOOL SPAWNPOINTS_IS_SEARCH_FAILED();
  "rva": "0x04BDC230",
  "calls": 2,
  "arg_cells": 0,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xF445DE8DA80A1792 (SPAWNPOINTS_IS_SEARCH_FAILED)"
 }
 ```

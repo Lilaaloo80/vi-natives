@@ -36,6 +36,7 @@ ClearPedDamageDecalByZone(ped, 17, 'All')
  "rva": "0x04BC7D10",
  "calls": 49,
  "arg_cells": 4,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x523C79AEEFCC4A2A (CLEAR_PED_DAMAGE_DECAL_BY_ZONE)"
 }
 ```

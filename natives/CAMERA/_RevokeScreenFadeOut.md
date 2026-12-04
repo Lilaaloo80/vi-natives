@@ -1,13 +1,13 @@
 ---
 ns: CAMERA
 aliases: ["_REVOKE_CAMERA_EFFECT"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _REVOKE_SCREEN_FADE_OUT
 
 ```c
 // 0x4CEEDCC24AA10604
-void _REVOKE_SCREEN_FADE_OUT(int p0, int p1, int p2);
+void _REVOKE_SCREEN_FADE_OUT(Hash p0, int p1, int p2);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ void _REVOKE_SCREEN_FADE_OUT(int p0, int p1, int p2);
  "calls": 247,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "CAMERA::_REVOKE_SCREEN_FADE_OUT",
- "estimate_confidence": "low",
- "estimate_evidence": "Builds a ref-counted request {time, id} and posts it to manager 0x14a9ec928 domain 3 via FUN_141dc5300 (stop side of the 0xF9D8 family); scripts pass script hash, 1500 ms, 21 after fades."
+ "evidence": "Removes the caller's (hash) hold from category 3 of hold table 0x14a9ec928 (remover 141dc5300) carrying {duration,type}; _INITIATE_SCREEN_FADE_OUT adds to category 3. Scripts pass own hash,1500/250,21 to fade back in. Rev* like the other removers."
 }
 ```

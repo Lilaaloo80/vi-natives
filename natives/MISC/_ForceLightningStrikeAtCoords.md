@@ -20,6 +20,6 @@ void _FORCE_LIGHTNING_STRIKE_AT_COORDS(Vector3 p0);
  "calls": 7,
  "arg_cells": 2,
  "return_cells": 0,
- "evidence": "Vector3 arg passed to weather code shared with FORCE_LIGHTNING_FLASH (0x143387990); scripts call it right after FORCE_LIGHTNING_FLASH and on a 'lightningstrike' event with a position; FLASH_AT_COORDS would sort before FORCE_LIGHTNING_FLASH (prefix rule), STRIKE sorts after it"
+ "evidence": "Vector3 arg passed to weather code shared with FORCE_LIGHTNING_FLASH (0x143387990); scripts call it right after FORCE_LIGHTNING_FLASH and on a 'lightningstrike' event with a position; FLASH_AT_COORDS would sort before FORCE_LIGHTNING_FLASH (prefix rule), STRIKE sorts after it [RDR2 same native: _FORCE_LIGHTNING_FLASH_A"
 }
 ```

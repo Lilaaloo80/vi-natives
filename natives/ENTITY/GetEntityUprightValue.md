@@ -20,6 +20,7 @@ float GET_ENTITY_UPRIGHT_VALUE(Entity p0);
  "rva": "0x03C0AA40",
  "calls": 112,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x56398BE65160C3BE (GET_ENTITY_UPRIGHT_VALUE)"
 }
 ```

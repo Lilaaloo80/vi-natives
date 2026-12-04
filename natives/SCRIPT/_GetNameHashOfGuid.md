@@ -21,8 +21,6 @@ int _GET_NAME_HASH_OF_GUID(Entity p0);
  "calls": 29,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "SCRIPT::_GET_NAME_HASH_OF_GUID",
- "estimate_confidence": "low",
- "estimate_evidence": "16-byte GUID (from _GET_SCRIPT_THREAD_GUID or System.Guid constants) -> GUID hash map DAT_14a922c08/c10, returns record +0x10 int, 0 when absent; result passed on to other lookups; meaning guessed"
+ "evidence": "LOW: 2-cell GUID keyed (145258940) into content map DAT_14a922c08/c10, returns record int +0x10, 0 when absent; fed to _GET_ASSIGNED_LOCATION_SLOT_ID(x,-1). Sits _GET_MUD_LEVEL < x < _GET_NAVIGATION_POSITION..."
 }
 ```

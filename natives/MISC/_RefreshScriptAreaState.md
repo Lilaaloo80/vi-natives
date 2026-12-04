@@ -20,8 +20,6 @@ void _REFRESH_SCRIPT_AREA_STATE(int p0, BOOL p1);
  "calls": 2,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "MISC::_REFRESH_SCRIPT_AREA_STATE",
- "estimate_confidence": "low",
- "estimate_evidence": "Resolves the script area (FUN_144f1f810) and inserts its id (+0x14) with the bool into a hash set on manager 0x149e256f0 once; storyhubs passes _GET_SCRIPT_AREA_FROM_NAME_HASH result and 0."
+ "evidence": "LOW: resolves the script area, inserts {area id +0x14, bool} once into the hash set at manager 0x149e256f0 +0x30 (grows it, no-op if present); storyhubs passes _GET_SCRIPT_AREA_FROM_NAME_HASH ids with 0. Verb/noun guessed; Reenable..<x<RegisterEntity.."
 }
 ```

@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x2082B2A2816D154D
-BOOL _TRY_GET_INSTANCE_ATTRIBUTE_FLOAT(int p0, int p1, int p2, Vector3* p3);
+BOOL _TRY_GET_INSTANCE_ATTRIBUTE_FLOAT(int p0, int p1, Hash p2, Any* p3);
 ```
 
 ## Parameters
@@ -25,8 +25,6 @@ BOOL _TRY_GET_INSTANCE_ATTRIBUTE_FLOAT(int p0, int p1, int p2, Vector3* p3);
  "calls": 1,
  "arg_cells": 4,
  "return_cells": 1,
- "estimate": "MISC::_TRY_GET_INSTANCE_ATTRIBUTE_FLOAT",
- "estimate_confidence": "low",
- "estimate_evidence": "Store 0x149e25720 (+0x180): binary search by attribute key, then by 64-bit id (idHigh<<32|idLow), in the typed table at +0x38, 4-byte value; script Method_10 returns it or the default. One of 7 typed twins; type suffix inferred from width and default, order kept."
+ "evidence": "LOW: *0x149e25720+0x180 store, table +0x38 by attribute then key (loc<<32|idx), 4-byte value; Method_10. Same table offsets as _TRY_GET_LOCATION_ATTRIBUTE_FLOAT; key = sublocation index of a location, noun kept in rva order"
 }
 ```

@@ -19,8 +19,6 @@ int _GET_USER_PHOTO_ID();
  "calls": 2,
  "arg_cells": 0,
  "return_cells": 1,
- "estimate": "GRAPHICS::_GET_USER_PHOTO_ID",
- "estimate_confidence": "low",
- "estimate_evidence": "() -> id of the first photo in list DAT_1478cce70 (count DAT_1478cdb80) whose owner matches the current character (or any); 0 when none. Shares the photo gallery engine functions; callers bail out when it is 0."
+ "evidence": "LOW: returns the id of the first entry of the local photo list 0x1478cce70 whose owner matches the current owner id (SharedBy16 helper, 0 = any), 0 when none; shared.cs bails on 0. Sorts _GET_UNRESOLVED_..<x<GET_USINGNIGHTVISION."
 }
 ```

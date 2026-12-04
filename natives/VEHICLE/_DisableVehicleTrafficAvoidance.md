@@ -20,8 +20,6 @@ void _DISABLE_VEHICLE_TRAFFIC_AVOIDANCE(Vehicle p0, BOOL p1);
  "calls": 13,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "VEHICLE::_DISABLE_VEHICLE_TRAFFIC_AVOIDANCE",
- "estimate_confidence": "low",
- "estimate_evidence": "Toggles bit 28 of +0x10 of the driver-AI component (144e24670) with change event 0x1c; scripts set it with SET_VEHICLE_IS_RACING on chase vehicles and toggle it by whether the vehicle is inside a volume."
+ "evidence": "LOW: toggles bit 28 of driver-AI component (144e24670) +0x10 with change event 0x1c; datahack chase sets it with SET_VEHICLE_IS_RACING and TASK_VEHICLE_DRIVE_TO_DESTINATION, toggled by volume. Noun guessed."
 }
 ```

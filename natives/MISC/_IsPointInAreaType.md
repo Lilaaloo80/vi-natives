@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xEF7CC25AAD09B971
-BOOL _IS_POINT_IN_AREA_TYPE(Any p0, Hash p1);
+BOOL _IS_POINT_IN_AREA_TYPE(Any* p0, Hash p1);
 ```
 
 ## Parameters
@@ -23,8 +23,6 @@ BOOL _IS_POINT_IN_AREA_TYPE(Any p0, Hash p1);
  "calls": 3,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "MISC::_IS_POINT_IN_AREA_TYPE",
- "estimate_confidence": "low",
- "estimate_evidence": "(&coords, kind)->bool via estate code 142b21c20 (140c89a20) under the estate registry lock; scripts pass player/ped coords with Hash('Property'), next to IS_VALID_INTERIOR; nouns guessed"
+ "evidence": "LOW: (&coords, type hash) -> bool: for the local player's registered zones (142b21960) under a registry lock, tests the point against those of the given type; scripts pass Hash Property beside IS_VALID_INTERIOR. Nouns guessed."
 }
 ```

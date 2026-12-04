@@ -1,6 +1,6 @@
 ---
 ns: TASK
-confidence: rage.tools exe-behaviour+list-signature-differs
+confidence: rage.tools hash-proven
 ---
 ## TASK_VEHICLE_FOLLOW_WAYPOINT_RECORDING
 
@@ -39,6 +39,6 @@ void TASK_VEHICLE_FOLLOW_WAYPOINT_RECORDING(Entity p0, Entity p1, int p2, Hash p
  "calls": 570,
  "arg_cells": 24,
  "return_cells": 0,
- "evidence": "raised: the two shipped siblings _TASK_VEHICLE_FOLLOW_WAYPOINT_RECORDING_ADVANCED (0x34E6, struct form, FUN_144a9a1e0) and _NO_DRIVER (0x1DDE, no ped, FUN_144a9a090) sit just before it and all three end in FUN_1459b17d0 (waypoint-recording vehicle task); this one takes (ped, vehicle, recording...) with the ped allowed null, the full form; under '_' < end the unsuffixed name sorts right after both "
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x3123FAA6DB1CF7ED (TASK_VEHICLE_FOLLOW_WAYPOINT_RECORDING)"
 }
 ```

@@ -18,6 +18,7 @@ void SET_DISABLE_RANDOM_TRAINS_THIS_FRAME(BOOL p0);
  "rva": "0x04A8EFB0",
  "calls": 4,
  "arg_cells": 1,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xD4288603E8766FF7 (SET_DISABLE_RANDOM_TRAINS_THIS_FRAME)"
 }
 ```

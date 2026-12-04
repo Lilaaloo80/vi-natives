@@ -16,8 +16,6 @@ void _AUDIO_ALL_SCRIPT_AUDIO_STOP();
  "calls": 1,
  "arg_cells": 0,
  "return_cells": 0,
- "estimate": "AUDIO::_AUDIO_ALL_SCRIPT_AUDIO_STOP",
- "estimate_confidence": "low",
- "estimate_evidence": "same folded body as 0x4AE5 (thunk FUN_144c0fec0 stopping scripted speech slots); called in case 4 of the same switch; placed by order only, after 0xE7DB and before 0x4FFB/_AUDIO_ASSET_CREATE"
+ "evidence": "LOW: same folded body 144c0fec0 as 0x4AE5; case 4 of the same switch; last of the four, before _AUDIO_ASSET_CLEANUP"
 }
 ```

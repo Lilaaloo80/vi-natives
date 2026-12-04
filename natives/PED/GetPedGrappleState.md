@@ -20,6 +20,7 @@ int GET_PED_GRAPPLE_STATE(Ped p0);
  "rva": "0x04BCC780",
  "calls": 20,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x2311F15D971AA680 (GET_PED_GRAPPLE_STATE)"
 }
 ```

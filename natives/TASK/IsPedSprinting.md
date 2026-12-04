@@ -20,6 +20,7 @@ BOOL IS_PED_SPRINTING(Ped p0);
  "rva": "0x044C14B0",
  "calls": 49,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x57E457CD2C0FC168 (IS_PED_SPRINTING)"
 }
 ```

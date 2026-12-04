@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x30781299D6C7DCAA
-int _GET_PREDEFINED_VEHICLE_HASH(Vehicle p0, BOOL p1);
+Hash _GET_PREDEFINED_VEHICLE_HASH(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters
@@ -23,8 +23,6 @@ int _GET_PREDEFINED_VEHICLE_HASH(Vehicle p0, BOOL p1);
  "calls": 46,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "VEHICLE::_GET_PREDEFINED_VEHICLE_HASH",
- "estimate_confidence": "low",
- "estimate_evidence": "CVehicle component 144db6340 hash at +0x140; with false returns 0 when inventory component +0x4e9 bit 2 is set; scripts compare it to fixed hashes or fall back from DECOR_GET_INT; noun guessed"
+ "evidence": "LOW: hash at +0x140 of vehicle comp 144db6340; with false returns 0 when inventory comp +0x4e9 bit 1 is set. Scripts check GET_ENTITY_MODEL then compare to fixed hashes, or store it in a decorator. Noun guessed; window Possible<x<PredefinedWeapon."
 }
 ```

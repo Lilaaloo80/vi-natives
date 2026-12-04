@@ -22,6 +22,7 @@ Hash GET_NAVMESH_ROUTE_DISTANCE_REMAINING(Ped p0, Vector3* p1, BOOL* p2);
  "rva": "0x044BF0B0",
  "calls": 4,
  "arg_cells": 4,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xC6F5C0BCDC74D62D (GET_NAVMESH_ROUTE_DISTANCE_REMAINING)"
 }
 ```

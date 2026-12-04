@@ -1,7 +1,7 @@
 ---
 ns: STREAMING
 aliases: ["_CLEAR_HANDOFF_FLAG_B"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _CLEAR_HALT_MULTI_FIRSTPART
 
@@ -17,8 +17,6 @@ void _CLEAR_HALT_MULTI_FIRSTPART();
  "calls": 1,
  "arg_cells": 0,
  "return_cells": 0,
- "estimate": "STREAMING::_CLEAR_HALT_MULTI_FIRSTPART",
- "estimate_confidence": "low",
- "estimate_evidence": "if a switch is in progress and the multi-switch manager (1476d4c38, shared with IS_SWITCH_TO_MULTI_FIRSTPART_FINISHED) is active clears bit 0x2 of 1476d4c40; story000"
+ "evidence": "Switch in progress and multi-switch manager 1476d4c38 active -> clears bit 0x2 of halt flags 1476d4c40 (bits 0x1/0x4 are its siblings); story000. Order _CLEAR_HALT_DESCENT < x < _CLEAR_HALT_OUTRO in CLEAR_FOCUS..CLEAR_HD_AREA."
 }
 ```

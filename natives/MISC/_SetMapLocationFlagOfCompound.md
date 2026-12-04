@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xA07CFB5742F38176
-void _SET_MAP_LOCATION_FLAG_OF_COMPOUND(int p0, int p1, BOOL p2);
+void _SET_MAP_LOCATION_FLAG_OF_COMPOUND(Hash p0, int p1, BOOL p2);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ void _SET_MAP_LOCATION_FLAG_OF_COMPOUND(int p0, int p1, BOOL p2);
  "calls": 14,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "MISC::_SET_MAP_LOCATION_FLAG_OF_COMPOUND",
- "estimate_confidence": "low",
- "estimate_evidence": "sets/clears bit flag of the compound record bitset +0x20; for flags 1..5 also sets/clears a mapped flag on the location record found by hash and notifies its manager; scripts guard with 0xF526872B(c,2)"
+ "evidence": "LOW: sets/clears bit flag of the compound bitset +0x20 (+0x24 is _SET_ATTRIBUTE_FLAG_OF_COMPOUND); flags 1..5 also set a table-mapped state flag on the content location of the same hash. shared.cs sets flag 5 when progress >3."
 }
 ```

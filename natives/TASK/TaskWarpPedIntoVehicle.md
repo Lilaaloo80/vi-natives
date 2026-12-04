@@ -20,6 +20,7 @@ void TASK_WARP_PED_INTO_VEHICLE(Ped p0, Vehicle p1, int p2);
  "rva": "0x04BFA240",
  "calls": 468,
  "arg_cells": 5,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x9A7D091411C5F684 (TASK_WARP_PED_INTO_VEHICLE)"
 }
 ```

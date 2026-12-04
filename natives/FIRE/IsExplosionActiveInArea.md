@@ -22,6 +22,7 @@ BOOL IS_EXPLOSION_ACTIVE_IN_AREA(int p0, Vector3 p1, Vector3 p2);
  "rva": "0x03C0E890",
  "calls": 7,
  "arg_cells": 5,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xD96E82AEBFFAAFF0 (IS_EXPLOSION_ACTIVE_IN_AREA)"
 }
 ```

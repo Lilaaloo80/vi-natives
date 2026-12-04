@@ -22,6 +22,7 @@ void UPDATE_NAVMESH_BLOCKING_OBJECT(int p0, Vector3 p1, Vector3 p2, float p3, in
  "rva": "0x04BDCBB0",
  "calls": 4,
  "arg_cells": 7,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x109E99373F290687 (UPDATE_NAVMESH_BLOCKING_OBJECT)"
 }
 ```

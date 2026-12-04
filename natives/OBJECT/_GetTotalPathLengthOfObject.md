@@ -1,6 +1,6 @@
 ---
 ns: OBJECT
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _GET_TOTAL_PATH_LENGTH_OF_OBJECT
 
@@ -21,8 +21,6 @@ float _GET_TOTAL_PATH_LENGTH_OF_OBJECT(Object p0);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "OBJECT::_GET_TOTAL_PATH_LENGTH_OF_OBJECT",
- "estimate_confidence": "low",
- "estimate_evidence": "Object -> component 0x1a ring buffer of 0x80-byte points (+0xcb8 data, +0xcc0 start, +0xcc8 count); returns +4 of the last point (cumulative distance); the script feeds it to 0xFCE6 to get a point along the path."
+ "evidence": "(object)->float: object path comp 0x1a ring buffer of 0x80-byte points (+0xcb8 data/+0xcc0 start/+0xcc8 count); returns +4 of the last point, fed straight to _COMPUTE_OBJECT_PATH_POINT as the end parameter. Window GetTime..Network"
 }
 ```

@@ -22,6 +22,7 @@ BOOL GET_POSITION_BY_SIDE_OF_ROAD(Vector3 p0, int p1, Vector3* p2);
  "rva": "0x04469310",
  "calls": 18,
  "arg_cells": 4,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x16F46FB18C8009E4 (GET_POSITION_BY_SIDE_OF_ROAD)"
 }
 ```

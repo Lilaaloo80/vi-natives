@@ -21,8 +21,6 @@ void _SET_GENERIC_VEHICLE_FLAG(Vehicle p0, BOOL p1);
  "calls": 102,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "VEHICLE::_SET_GENERIC_VEHICLE_FLAG",
- "estimate_confidence": "low",
- "estimate_evidence": "(vehicle,bool): if the entity has component slot 0x12, its byte +0xA0 = bool; 98 call sites almost all pass 0 on mission vehicles during setup beside SET_VEHICLE_IS_CONSIDERED_BY_PLAYER and transport config flags; meaning of the flag unknown."
+ "evidence": "LOW: petrol-tank comp (slot 0x12, same as _SET_MIN_PETROL_LEVEL_FRACTION) byte +0xA0 = bool; mission setup passes 0 beside _SET_PETROL_LEVEL_FRACTION. Fuel noun cannot sort: label run forces SetGenericPartRatio < X < SetGlobalEntityLimit."
 }
 ```

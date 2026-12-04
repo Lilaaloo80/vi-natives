@@ -21,6 +21,7 @@ float GET_APPROX_HEIGHT_FOR_POINT(float p0, float p1);
  "rva": "0x04BCA620",
  "calls": 3,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x29C24BFBED8AB8FB (GET_APPROX_HEIGHT_FOR_POINT)"
 }
 ```

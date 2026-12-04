@@ -17,6 +17,7 @@ int SPAWNPOINTS_GET_NUM_SEARCH_RESULTS();
  "rva": "0x04BDC140",
  "calls": 1,
  "arg_cells": 0,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xA635C11B8C44AFC2 (SPAWNPOINTS_GET_NUM_SEARCH_RESULTS)"
 }
 ```

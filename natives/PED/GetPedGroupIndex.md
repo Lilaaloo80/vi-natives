@@ -20,6 +20,7 @@ Entity GET_PED_GROUP_INDEX(Ped p0);
  "rva": "0x04BCC890",
  "calls": 247,
  "arg_cells": 2,
- "return_cells": 2
+ "return_cells": 2,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xF162E133B4E7A675 (GET_PED_GROUP_INDEX)"
 }
 ```

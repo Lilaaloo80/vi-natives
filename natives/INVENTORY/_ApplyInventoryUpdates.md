@@ -1,6 +1,6 @@
 ---
 ns: INVENTORY
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-stub
 ---
 ## _APPLY_INVENTORY_UPDATES
 
@@ -16,8 +16,6 @@ void _APPLY_INVENTORY_UPDATES();
  "calls": 1,
  "arg_cells": 0,
  "return_cells": 0,
- "estimate": "INVENTORY::_APPLY_INVENTORY_UPDATES",
- "estimate_confidence": "low",
- "estimate_evidence": "stub: empty handler (takes the lock and returns); one call in gamemodes after a shared helper; the name only keeps the order between 0x33E8 and ARE_WITNESSES_ACTIVE"
+ "evidence": "Stub: empty handler (lock and return), one gamemodes call after a shared helper; name only keeps order _APPLY_INVENTORY_ITEM_TO_PED < x < _ARE_ANY_LAW_PEDS_AWARE_OF_PED at a sub-block boundary."
 }
 ```

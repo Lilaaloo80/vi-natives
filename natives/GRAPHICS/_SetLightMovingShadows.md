@@ -1,7 +1,7 @@
 ---
 ns: GRAPHICS
 aliases: ["_SET_LIGHT_INTERIOR_ONLY"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _SET_LIGHT_MOVING_SHADOWS
 
@@ -21,8 +21,6 @@ void _SET_LIGHT_MOVING_SHADOWS(int p0, BOOL p1);
  "calls": 3,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "GRAPHICS::_SET_LIGHT_MOVING_SHADOWS",
- "estimate_confidence": "low",
- "estimate_evidence": "(light,bool) -> FUN_1445123c0: light entry byte +0x41, dirty +0x81; gamemodes passes 0/1; flag meaning unknown, name sorts between _SET_LIGHT_INTENSITY and _SET_LIGHT_POSITION"
+ "evidence": "2/0; light record byte +0x41, dirty +0x81, the field _GET_MANAGED_LIGHT_MOVING_SHADOWS reads; gamemodes sets it with _SET_LIGHT_SHADOWS_ENABLED (+0x42) as a shadow mode. Sorts _SET_LIGHT_INTENSITY < x < _SET_LIGHT_POSITION."
 }
 ```

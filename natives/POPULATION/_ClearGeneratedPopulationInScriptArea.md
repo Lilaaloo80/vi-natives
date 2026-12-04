@@ -1,6 +1,6 @@
 ---
 ns: POPULATION
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _CLEAR_GENERATED_POPULATION_IN_SCRIPT_AREA
 
@@ -20,8 +20,6 @@ void _CLEAR_GENERATED_POPULATION_IN_SCRIPT_AREA(int p0, BOOL p1);
  "calls": 50,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "POPULATION::_CLEAR_GENERATED_POPULATION_IN_SCRIPT_AREA",
- "estimate_confidence": "low",
- "estimate_evidence": "144487df0 resolves the script area (144f1f810), merges its shape into a group of the 0x490-record pool 14a172c40 whose flag +0xb9 equals the bool or creates one; called with ambient spawn restrictions and _CLEAR_SCRIPT_AREA_OF_ENTITIES"
+ "evidence": "Resolves the script area shape and merges it into one of 40 0x490-byte zone groups (14a172c50) whose flag +0xa9 equals the bool, or opens a new group. Undone by 0x8C39; pool enabled by 0x3710. Scripts pair it with _CLEAR_SCRIPT_AREA_OF_ENTITIES."
 }
 ```

@@ -22,8 +22,6 @@ Entity _GET_LINKED_KEYS(int p0);
  "calls": 11,
  "arg_cells": 1,
  "return_cells": 2,
- "estimate": "MISC::_GET_LINKED_KEYS",
- "estimate_confidence": "low",
- "estimate_evidence": "Binary-searches the +0x90 index of singleton DAT_1492dfb80 (same index _GET_LOCATION_BLIP_COORDS uses) and returns a span {ptr, count, stride 4} of u32 hashes; scripts test count>0 and take element 0. Noun guessed."
+ "evidence": "LOW: same lookup as 0x004F on index +0x90 of singleton 0x1492dfb80; returns span {ptr,count,stride 4} of u32 hashes; native.cs takes element 0 when count>0. Same native.cs wrapper family as 0x1709/0xB33E. Sorts before _GET_LOCATION_BLIP_COORDS."
 }
 ```

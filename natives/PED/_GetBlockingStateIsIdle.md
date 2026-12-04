@@ -22,8 +22,6 @@ BOOL _GET_BLOCKING_STATE_IS_IDLE(Ped p0);
  "calls": 5,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "PED::_GET_BLOCKING_STATE_IS_IDLE",
- "estimate_confidence": "low",
- "estimate_evidence": "Needs the ped's weapon inventory and weapon object, then returns 1417b34a0(ped,0,0,0)==1, a state read from a ped component (+0x60..+0x6C, 2 when absent). Story script polls it after CLEAR_PED_TASKS before moving on. Meaning of the state unknown."
+ "evidence": "LOW: needs the ped's weapon inventory and weapon object, then returns 1417b34a0(ped,0,0,0)==1, a state of the ped item/sports comp (+0x60..+0x6c, 2 when absent); story000 polls it after CLEAR_PED_TASKS. Sorts _GET_BEST_ROUTE_* < x < _GET_BOARDING_*."
 }
 ```

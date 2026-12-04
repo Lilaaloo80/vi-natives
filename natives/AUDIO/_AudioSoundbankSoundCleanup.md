@@ -20,8 +20,6 @@ void _AUDIO_SOUNDBANK_SOUND_CLEANUP(int sound);
  "calls": 1,
  "arg_cells": 1,
  "return_cells": 0,
- "evidence": "Decrements the refcount of a soundbank-sound slot (100 x 0xA0 pool, the one _AUDIO_SOUNDBANK_SOUND_* use) via the shared release helper; destructor then resets the handle to -1.",
- "estimate": "AUDIO::AUDIO_ZONE_FADE_OUT",
- "estimate_confidence": "low"
+ "evidence": "Decrements the refcount of a soundbank-sound slot (100 x 0xA0 pool, the one _AUDIO_SOUNDBANK_SOUND_* use) via the shared release helper; destructor then resets the handle to -1."
 }
 ```

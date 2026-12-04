@@ -19,6 +19,7 @@ void SET_CAM_CONTROLS_MINI_MAP_HEADING(Cam p0, BOOL p1);
  "rva": "0x03CD64F0",
  "calls": 4,
  "arg_cells": 2,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x1B8F3CE5A6001298 (SET_CAM_CONTROLS_MINI_MAP_HEADING)"
 }
 ```

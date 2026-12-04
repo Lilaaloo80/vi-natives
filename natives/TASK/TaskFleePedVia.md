@@ -22,6 +22,7 @@ void TASK_FLEE_PED_VIA(Entity p0, Entity p1, Vector3 p2, int p3, Any p4);
  "rva": "0x044C51E0",
  "calls": 77,
  "arg_cells": 8,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x5802E0F910E4CF1D (TASK_FLEE_PED_VIA)"
 }
 ```

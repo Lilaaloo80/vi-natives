@@ -21,8 +21,6 @@ void _REGISTER_VEHICLE_AI_FLAG(Vehicle p0, BOOL p1);
  "calls": 23,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "VEHICLE::_REGISTER_VEHICLE_AI_FLAG",
- "estimate_confidence": "low",
- "estimate_evidence": "Vehicle AI component (shared with TASK_HELI_CHASE) +0x10 bit 16 = bool; scripts set 1/0 on a mission vehicle around volume-lock and transport-config setup; meaning guessed."
+ "evidence": "LOW: sets bit 16 of +0x10 of the vehicle's +0x9c record; set 1/0 beside _TRACK_VEHICLE_POSITION on the player's vehicle and on mission vehicles after volume locks. Meaning unresolved; window REFRESH..STUCK_TIMEOUT."
 }
 ```

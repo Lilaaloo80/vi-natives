@@ -22,8 +22,6 @@ BOOL _ENTITY_IS_IN_ANY_SCRIPTED_SCENE(Entity p0);
  "calls": 2,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "ENTITY::_ENTITY_IS_IN_ANY_SCRIPTED_SCENE",
- "estimate_confidence": "low",
- "estimate_evidence": "under lock DAT_14ab43058 copies the entity component's (144eda390) 0x40-byte entry list, true if an entry's handle resolves, lacks flag 0x17 and points back at this entity; scripts test it beside IS_ENTITY_PLAYING_ANIM_SCENE"
+ "evidence": "LOW: copies the entity component's 0x40-byte handle list; true if a handle resolves to an object (lock array 14ab73240, as _FIND_SCENE_FOR_ENTITY) without flag 0x17, state +0x43c 6..9, pointing back at the entity. Tested beside IS_ENTITY_PLAYING_ANIM_SCENE."
 }
 ```

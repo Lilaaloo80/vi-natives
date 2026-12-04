@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x965193DF5816D9E3
-void _STOP_PLAYING_SPEECH_WITH_CONTEXT_HASH(int p0);
+void _STOP_PLAYING_SPEECH_WITH_CONTEXT_HASH(Hash p0);
 ```
 
 ## Parameters
@@ -20,8 +20,6 @@ void _STOP_PLAYING_SPEECH_WITH_CONTEXT_HASH(int p0);
  "calls": 2,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "AUDIO::_STOP_PLAYING_SPEECH_WITH_CONTEXT_HASH",
- "estimate_confidence": "low",
- "estimate_evidence": "(hash): under rw-lock DAT_14ab45ca8 walks 23 slots of 0x100 at 14ab44500, and for each active slot of type 4 whose hash equals the argument stops it (145857fa0); scripts pass 0x2D76A6BF; subsystem unidentified"
+ "evidence": "LOW: under rw-lock 14ab45ca8 walks 23 scripted speech slots at 14ab44500 and stops each active type-4 slot whose hash matches; scripts pass 0x2D76A6BF. Window STOP_CURRENT_PLAYING_SPEECH..TAKE_OWNERSHIP_OF_ANIM_SCENE"
 }
 ```

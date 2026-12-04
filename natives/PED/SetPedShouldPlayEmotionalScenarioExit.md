@@ -1,6 +1,6 @@
 ---
 ns: PED
-confidence: rage.tools listing
+confidence: rage.tools hash-proven
 ---
 ## SET_PED_SHOULD_PLAY_EMOTIONAL_SCENARIO_EXIT
 
@@ -22,6 +22,7 @@ BOOL SET_PED_SHOULD_PLAY_EMOTIONAL_SCENARIO_EXIT(Ped p0, Vector3 p1, int p2);
  "rva": "0x044625F0",
  "calls": 5,
  "arg_cells": 5,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x62FDAD5E01D2DD47 (SET_PED_SHOULD_PLAY_EMOTIONAL_SCENARIO_EXIT)"
 }
 ```

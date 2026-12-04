@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xEE600F22A0657B1F
-void _NOTIFY_PLAYER_OF_SCRIPT_AREA(int p0, int p1);
+void _NOTIFY_PLAYER_OF_SCRIPT_AREA(Player p0, int p1);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ void _NOTIFY_PLAYER_OF_SCRIPT_AREA(int p0, int p1);
  "calls": 2,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "PLAYER::_NOTIFY_PLAYER_OF_SCRIPT_AREA",
- "estimate_confidence": "low",
- "estimate_evidence": "Takes player ped component +0x10c8 object and, when its +0x16bc bit 0x40 is set, applies the value through FUN_14352e820 over pool 0x37 objects; scripts pass a script-area id after GET_SCRIPT_AREA_POSITION."
+ "evidence": "LOW: if player info +0x16bc bit 0x40, walks system 0x37 objects; one whose area ext 0x37 id list holds the arg gets +0xd1=1 and player +0x16bc|=0x80. Scripts pass an area after _GET_SCRIPT_AREA_POSITION. Window NOTIFY_LOCAL..OVERRIDE_FOCUS"
 }
 ```

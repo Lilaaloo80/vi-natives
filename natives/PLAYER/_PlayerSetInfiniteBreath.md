@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xF646A4510EBC893F
-void _PLAYER_SET_INFINITE_BREATH(int p0, BOOL p1);
+void _PLAYER_SET_INFINITE_BREATH(Player p0, BOOL p1);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ void _PLAYER_SET_INFINITE_BREATH(int p0, BOOL p1);
  "calls": 6,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "PLAYER::_PLAYER_SET_INFINITE_BREATH",
- "estimate_confidence": "low",
- "estimate_evidence": "Writes the bool to byte +0x5f24 of the same component 0x1a whose +0x5F14 0x16CA sets; six calls in coastguardraid, cleared to 0 for both players at cleanup; the flag's meaning is a guess."
+ "evidence": "LOW: bool to byte +0x5f24 of player ped component 0x1a, the block whose +0x5f14 breath value _PLAYER_SET_BREATH_PERCENT_REMAINING writes; coastguardraid sets 1 in water phases, 0 for both players at cleanup. Sorts after that sibling."
 }
 ```

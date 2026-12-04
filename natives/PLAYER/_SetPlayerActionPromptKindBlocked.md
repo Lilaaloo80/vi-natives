@@ -19,8 +19,6 @@ void _SET_PLAYER_ACTION_PROMPT_KIND_BLOCKED(int p0);
  "calls": 5,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "PLAYER::_SET_PLAYER_ACTION_PROMPT_KIND_BLOCKED",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_1445112e0 sets bit index in the interaction-library bitset (DAT_14a9b3e18 +0x1adc); callers pass 0, 1 and 2, once beside SET_PED_CONFIG_FLAG 519"
+ "evidence": "LOW: sets bit index in the interaction-library bitset (0x14a9b3e18 +0x1adc); exact twin 0xFD49 clears the same bit. Callers pass 0,1,2, once beside config flag 519. Noun guessed; rva between KEY_RHYTHM_PARAMS and LABEL_TEXT."
 }
 ```

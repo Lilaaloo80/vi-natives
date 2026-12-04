@@ -23,6 +23,7 @@ BOOL IS_ENTITY_PLAYING_ANIM(Entity p0, int p1, int p2, int p3);
  "rva": "0x03C0E3E0",
  "calls": 41,
  "arg_cells": 5,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xDEE49D5CA6C49148 (IS_ENTITY_PLAYING_ANIM)"
 }
 ```

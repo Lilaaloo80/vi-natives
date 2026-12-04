@@ -20,6 +20,7 @@ Vector3 GET_VOLUME_SCALE(Volume p0);
  "rva": "0x04A87870",
  "calls": 550,
  "arg_cells": 1,
- "return_cells": 2
+ "return_cells": 2,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x3E2A25B2416DD67E (GET_VOLUME_SCALE)"
 }
 ```

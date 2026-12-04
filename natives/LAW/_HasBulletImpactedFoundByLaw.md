@@ -24,6 +24,6 @@ BOOL _HAS_BULLET_IMPACTED_FOUND_BY_LAW(Ped p0, Hash faction, BOOL toggle);
  "calls": 25,
  "arg_cells": 4,
  "return_cells": 1,
- "evidence": "Behaviour is a law search check: time since a stored stamp in the ped's player-info is under a limit. Sites sit in wanted-level logic with Hash(law). The name is forced by the sort window, so confidence is low. | third blind reading agrees: _HAS_BULLET_IMPACTED_FROM_LAW"
+ "evidence": "Behaviour is a law search check: time since a stored stamp in the ped's player-info is under a limit. Sites sit in wanted-level logic with Hash(law). The name is forced by the sort window, so confidence is low. | third blind reading agrees: _HAS_BULLET_IMPACTED_FROM_LAW [RDR2 same native: _HAS_PLAYER_BEEN_FOUND_BY_LAW_"
 }
 ```

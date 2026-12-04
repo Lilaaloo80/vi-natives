@@ -19,8 +19,6 @@ void RESET_VEHICLE_WHEELS(Vehicle p0, BOOL p1);
  "rva": "0x04A8D960",
  "calls": 2,
  "arg_cells": 3,
- "return_cells": 0,
- "scripthook_vi_guess": "RESET_VEHICLE_WHEELS",
- "scripthook_vi_confidence": "inferred-medium"
+ "return_cells": 0
 }
 ```

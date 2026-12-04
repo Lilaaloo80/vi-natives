@@ -1,7 +1,7 @@
 ---
 ns: WEAPON
 aliases: ["_IS_PED_CURRENT_WEAPON_HOLSTERED"]
-confidence: rage.tools exe-ghidra-medium
+confidence: rage.tools iter1-medium
 ---
 ## _IS_PED_CURRENT_WEAPON_SILENCED
 
@@ -22,6 +22,6 @@ BOOL _IS_PED_CURRENT_WEAPON_SILENCED(Ped p0);
  "calls": 13,
  "arg_cells": 2,
  "return_cells": 1,
- "evidence": "ped weapon manager +0x1410 current weapon instance, flag +0x11c8 bit 3; scripts: IS_PED_SHOOTING && !X && IS_PED_ARMED -> loud-shot reaction, i.e. a suppressor test; official GTA V name, (Ped)->BOOL, sorts in the window"
+ "evidence": "0x04A89310->0x04aa7f40: GTA V official (Ped)->BOOL; resolves CPed, weapon mgr +0x1410 active weapon instance (0 if unarmed), tests silenced flag bit 3 at +0x11c8 (suppressor check in scripts). Exact match in span-2 window IS_PED_CARRYING_WEAPON..IS_PED_IN_ANY_BOAT. [skeptic: Reads one undecoded flag bit of the equipped"
 }
 ```

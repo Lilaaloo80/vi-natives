@@ -21,6 +21,7 @@ BOOL HAS_OBJECT_BEEN_BROKEN(Object p0, BOOL p1);
  "rva": "0x04C13EE0",
  "calls": 829,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x8ABFB70C49CC43E2 (HAS_OBJECT_BEEN_BROKEN)"
 }
 ```

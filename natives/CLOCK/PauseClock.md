@@ -29,6 +29,7 @@ There is no current game script there, so the second step dereferences a null ob
  "rva": "0x03CD53C0",
  "calls": 185,
  "arg_cells": 2,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x4D1A590C92BF377E (PAUSE_CLOCK)"
 }
 ```

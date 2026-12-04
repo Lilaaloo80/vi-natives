@@ -19,8 +19,6 @@ void _SET_MISSION_HUD_PRIMARY_DISTANCE_VISIBLE(BOOL p0);
  "calls": 3,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "HUD::_SET_MISSION_HUD_PRIMARY_DISTANCE_VISIBLE",
- "estimate_confidence": "low",
- "estimate_evidence": "gated mission-HUD model setter on DAT_149e24de0 (only when +0x1bc==1 and +0x1b8==0), writes byte +0x1a1; script mirror f_78, set 1 after tracker active when the tracked block has a nonzero float and count > 0, 0 on teardown; meaning guessed"
+ "evidence": "LOW: gated mission HUD model setter, bool +0x1a1; set 1 when tracked block has nonzero float and count>0, 0 on teardown with tracker flags. Run order between PRIMARY_COUNTDOWN and PRIMARY_LIST_A."
 }
 ```

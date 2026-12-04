@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xB73045758BE4BD10
-void _STOP_AUDIO_SCENE_BY_HASH(int p0);
+void _STOP_AUDIO_SCENE_BY_HASH(Hash p0);
 ```
 
 ## Parameters
@@ -19,8 +19,6 @@ void _STOP_AUDIO_SCENE_BY_HASH(int p0);
  "calls": 4,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "AUDIO::_STOP_AUDIO_SCENE_BY_HASH",
- "estimate_confidence": "low",
- "estimate_evidence": "nonzero hash -> 14314db20 on manager DAT_14ab5ce10 (hash-set lookup and removal), the same manager 0x3A04 inserts into; clublaunchparty stops 0x4066440E beside SET_TIME_SCALE(1.0) in cleanup, bankheistfinale stops 0x9B4132F8 that 0x3A04 started."
+ "evidence": "LOW: nonzero hash removed from hashed set manager DAT_14ab5ce10 (beside _CANCEL_ALL_AUDIO_SCENES' 0x14ab5cdf8) that 0x3A04 inserts into; clublaunchparty stops 0x4066440E in cleanup, bankheistfinale stops what it started."
 }
 ```

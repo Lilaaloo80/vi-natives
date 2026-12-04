@@ -21,10 +21,6 @@ void _SHIELD_VEHICLE_PARTS(Vehicle p0, BOOL p1);
  "calls": 40,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "VEHICLE::_SHIELD_VEHICLE_PARTS",
- "estimate_confidence": "low",
- "estimate_evidence": "Vehicle component slot 1 dword +0x224 bit 4 = bool; toggled with SET_VEHICLE_PART_PARAMETER and SET_ENTITY_ONLY_DAMAGED_BY_PLAYER on escort and heist vehicles, cleared together at cleanup.",
- "scripthook_vi_guess": "SET_WHEELIE_ENABLED",
- "scripthook_vi_confidence": "inferred-medium"
+ "evidence": "LOW: vehicle comp 144db7a10 (health/halt/stuck comp) dword +0x224 bit 4 = bool; set with SET_ENTITY_ONLY_DAMAGED_BY_PLAYER/INVINCIBLE/SET_VEHICLE_STRONG on escort vehicles, cleared at cleanup; pairs with _SHIELD_VEHICLE_PROOFS."
 }
 ```

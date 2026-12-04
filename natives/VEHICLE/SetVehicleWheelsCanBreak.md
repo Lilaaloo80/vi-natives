@@ -19,6 +19,7 @@ void SET_VEHICLE_WHEELS_CAN_BREAK(Vehicle p0, BOOL p1);
  "rva": "0x04A94F50",
  "calls": 63,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x839137C40275FB77 (SET_VEHICLE_WHEELS_CAN_BREAK)"
 }
 ```

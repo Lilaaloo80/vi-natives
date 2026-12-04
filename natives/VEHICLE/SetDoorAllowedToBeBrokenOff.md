@@ -20,6 +20,7 @@ void SET_DOOR_ALLOWED_TO_BE_BROKEN_OFF(Vehicle p0, int p1, BOOL p2);
  "rva": "0x04A8F100",
  "calls": 60,
  "arg_cells": 4,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x081FB9D6422F804C (SET_DOOR_ALLOWED_TO_BE_BROKEN_OFF)"
 }
 ```

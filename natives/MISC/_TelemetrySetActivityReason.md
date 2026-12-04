@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x8AD855D3DD3A1589
-void _TELEMETRY_SET_ACTIVITY_REASON(int p0);
+void _TELEMETRY_SET_ACTIVITY_REASON(Hash p0);
 ```
 
 ## Parameters
@@ -19,8 +19,6 @@ void _TELEMETRY_SET_ACTIVITY_REASON(int p0);
  "calls": 2,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "MISC::_TELEMETRY_SET_ACTIVITY_REASON",
- "estimate_confidence": "low",
- "estimate_evidence": "1444d4750 just stores the hash in global DAT_1476d1888; scripts pass joaat forced as the default reason when a goal/activity ends; meaning of the value guessed"
+ "evidence": "LOW: leaf, stores the hash in global 0x1476d1888. story000 passes Hash(\"forced\") as default when a goal/activity ends (after DEACTIVATE_GOAL_CONTEXT). Between _TELEMETRY_MOVE_SET_MODE and _TELEMETRY_SET_CHAPTER."
 }
 ```

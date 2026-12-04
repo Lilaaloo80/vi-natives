@@ -19,6 +19,7 @@ void DESTROY_CAM(Cam p0, BOOL p1);
  "rva": "0x03CD00E0",
  "calls": 287,
  "arg_cells": 2,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x4E67E0B6D7FD5145 (DESTROY_CAM)"
 }
 ```

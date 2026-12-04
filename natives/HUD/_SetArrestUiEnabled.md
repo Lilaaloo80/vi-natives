@@ -19,8 +19,6 @@ void _SET_ARREST_UI_ENABLED(BOOL p0);
  "calls": 29,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "HUD::_SET_ARREST_UI_ENABLED",
- "estimate_confidence": "low",
- "estimate_evidence": "byte DAT_14ab73228+0x3131 = arg; shared.cs law-incident UI state machine calls it with the same value it writes to a databinding bool"
+ "evidence": "LOW: byte 14ab73228+0x3131 = arg; siblings +0x3132 _SET_ARREST_ACTIVE, +0x3130 0xF3A4, beside _SET_UI_STATE +0x3128; shared.cs law-incident UI writes the same bool to a databinding. Noun kept with the label family."
 }
 ```

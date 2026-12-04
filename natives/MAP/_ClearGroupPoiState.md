@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xC2195EB4C8D8B319
-void _CLEAR_GROUP_POI_STATE(int p0, Any p1);
+void _CLEAR_GROUP_POI_STATE(int p0, Any* p1);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ void _CLEAR_GROUP_POI_STATE(int p0, Any p1);
  "calls": 2,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "MAP::_CLEAR_GROUP_POI_STATE",
- "estimate_confidence": "low",
- "estimate_evidence": "thunk to 142b3c700: looks the 32-bit id up in map 147bdb968 of the same POI manager and applies the referenced value; shared.cs passes a state hash compared with interacting/exhausted/blocked"
+ "evidence": "LOW: inserts or overwrites the 32-bit id in map 147bdb968 with the referenced int; 0x2556 erases the id. shared.cs passes a state hash then tests interacting/exhausted/blocked and p1.f_50 bit 32. Noun unproven."
 }
 ```

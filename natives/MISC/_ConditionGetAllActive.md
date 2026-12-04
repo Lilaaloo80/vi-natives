@@ -1,12 +1,12 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _CONDITION_GET_ALL_ACTIVE
 
 ```c
 // 0x8358A8449AB90357
-int _CONDITION_GET_ALL_ACTIVE(Any p0);
+int _CONDITION_GET_ALL_ACTIVE(Any* p0);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ int _CONDITION_GET_ALL_ACTIVE(Any p0);
  "calls": 8,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "MISC::_CONDITION_GET_ALL_ACTIVE",
- "estimate_confidence": "low",
- "estimate_evidence": "Resizes the script array to the active count 0x149df7a2c and copies every non-empty hash of set 0x149df7a28/30 into it, returns the count; regions.cs foreach-switches over the hashes."
+ "evidence": "Resizes the script array to the active count 149df7a2c and copies every non-empty hash of active set 149df7a28/30 into it; returns the count. regions.cs foreach-switches over the hashes. Sorts GetAllActive < GetData < IsActive."
 }
 ```

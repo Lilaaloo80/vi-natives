@@ -22,6 +22,7 @@ void REMOVE_MODEL_SWAP(Vector3 p0, float p1, Hash p2, Hash p3, BOOL p4);
  "rva": "0x03C111B0",
  "calls": 2,
  "arg_cells": 6,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x824E1C26A14CB817 (REMOVE_MODEL_SWAP)"
 }
 ```

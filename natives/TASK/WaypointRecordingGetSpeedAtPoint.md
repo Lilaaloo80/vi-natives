@@ -21,6 +21,7 @@ float WAYPOINT_RECORDING_GET_SPEED_AT_POINT(int p0, int p1);
  "rva": "0x04A97A30",
  "calls": 13,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x005622AEBC33ACA9 (WAYPOINT_RECORDING_GET_SPEED_AT_POINT)"
 }
 ```

@@ -22,6 +22,7 @@ void GET_POSIX_TIME(int* p0, int* p1, int* p2, int* p3, Entity p4);
  "rva": "0x03CD2D90",
  "calls": 35,
  "arg_cells": 6,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x90338AD4A784E455 (GET_POSIX_TIME)"
 }
 ```

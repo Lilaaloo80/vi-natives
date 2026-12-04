@@ -1,13 +1,13 @@
 ---
 ns: HUD
 aliases: ["_POST_UI_MESSAGE_08"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _PLAY_HUD_MESSAGE_08
 
 ```c
 // 0x980649006A81A193
-Hash _PLAY_HUD_MESSAGE_08(Any p0);
+int _PLAY_HUD_MESSAGE_08(Any* p0);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ Hash _PLAY_HUD_MESSAGE_08(Any p0);
  "calls": 25,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "HUD::_PLAY_HUD_MESSAGE_08",
- "estimate_confidence": "low",
- "estimate_evidence": "0x88-byte message (FUN_1423c0cb0) posted as type 8 on the UI manager, returns request id; scripts fill nested style hashes (e.g. 0xF61F5648)"
+ "evidence": "Posts a type-8 request on the UI message manager queue +0x1418, returns request id. 0x88-byte message; basketball fills style 0x529FB58C with points 2/3. Type number kept."
 }
 ```

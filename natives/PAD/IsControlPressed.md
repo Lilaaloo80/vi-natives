@@ -21,6 +21,7 @@ BOOL IS_CONTROL_PRESSED(int p0, Hash p1);
  "rva": "0x04BCF600",
  "calls": 253,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xF3A21BCD95725A4A (IS_CONTROL_PRESSED)"
 }
 ```

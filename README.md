@@ -10,8 +10,9 @@ measured: the handler's address in the executable, how many times the scripts ca
 cells, and the evidence or estimate behind its name. [CONTRIBUTING](.github/CONTRIBUTING.md) says how to name or
 correct one.
 
-Every native carries a name. `confidence` says what it rests on: a name checked against the game or the code layout
-(`verified-*`, `corroborated`), one read from the decompiled handler and its script call sites (`rage.tools exe-*`),
+Every native carries a name. `confidence` says what it rests on: a name proven by its hash (`rage.tools hash-proven`:
+the GTA VI hash is the GTA V or RDR2 hash with its 32-bit halves swapped and every bit inverted), a name checked
+against the game or the code layout (`verified-*`, `corroborated`), one read from the decompiled handler and its script call sites (`rage.tools exe-*`),
 or, for natives no source names, rage.tools' best estimate (`rage.tools estimate low`), a guess at what the handler
 does. Parameter types follow the handler: where rage.tools' list has no typed signature of its own, they are the
 binary typing of [modpapi/scripthook-vi](https://github.com/modpapi/scripthook-vi)'s NativeDB

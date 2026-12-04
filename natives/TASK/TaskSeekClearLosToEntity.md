@@ -22,6 +22,7 @@ void TASK_SEEK_CLEAR_LOS_TO_ENTITY(Ped p0, Entity p1, float p2, float p3, float 
  "rva": "0x044C7FF0",
  "calls": 13,
  "arg_cells": 7,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x8D7F2A63688C20A4 (TASK_SEEK_CLEAR_LOS_TO_ENTITY)"
 }
 ```

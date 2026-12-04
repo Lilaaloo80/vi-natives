@@ -22,8 +22,6 @@ int _GET_STAT_HASH_KEY(const char* p0);
  "calls": 3,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "MISC::_GET_STAT_HASH_KEY",
- "estimate_confidence": "low",
- "estimate_evidence": "Hashes the string with hash function slot 4 (one-at-a-time hash variant, 32-bit result); native.cs wraps it as a typed-hash constructor. Slot 4's namespace (stat is a guess) is not shown by the handler."
+ "evidence": "LOW: 32-bit typed-hash function, namespace slot 4 (table 1499fed18; 0x14/0x17/0x18 are script method/event/enum names); native.cs wraps it as a typed-hash constructor. Slot noun is a guess; sorts GET_SNOW_LEVEL<x<_GET_STATUS_OF_REQUEST_IN_SLOT."
 }
 ```

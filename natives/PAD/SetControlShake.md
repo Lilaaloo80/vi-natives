@@ -20,6 +20,7 @@ void SET_CONTROL_SHAKE(int p0, int p1, int p2);
  "rva": "0x04BDBE10",
  "calls": 48,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x48B3886C1358D0D5 (SET_CONTROL_SHAKE)"
 }
 ```

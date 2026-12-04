@@ -20,6 +20,7 @@ Hash GET_NAVMESH_ROUTE_RESULT(Ped p0);
  "rva": "0x044BF140",
  "calls": 37,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x632E831F382A0FA8 (GET_NAVMESH_ROUTE_RESULT)"
 }
 ```

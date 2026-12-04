@@ -23,6 +23,7 @@ BOOL IS_PROJECTILE_TYPE_IN_AREA(Vector3 p0, Vector3 p1, Hash p2, BOOL p3);
  "rva": "0x03E8C430",
  "calls": 2,
  "arg_cells": 6,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x04965FB9E14235C7 (IS_PROJECTILE_TYPE_IN_AREA)"
 }
 ```

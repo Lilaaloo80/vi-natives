@@ -21,8 +21,6 @@ BOOL ARE_PLANE_CONTROL_PANELS_INTACT(Vehicle p0, BOOL p1);
  "rva": "0x04A7EC60",
  "calls": 4,
  "arg_cells": 3,
- "return_cells": 1,
- "scripthook_vi_guess": "ARE_PLANE_CONTROL_PANELS_INTACT",
- "scripthook_vi_confidence": "inferred-medium"
+ "return_cells": 1
 }
 ```

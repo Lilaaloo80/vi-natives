@@ -21,6 +21,7 @@ BOOL IS_PED_DEFENSIVE_AREA_ACTIVE(Ped p0, BOOL p1);
  "rva": "0x03CD4620",
  "calls": 37,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xBA63D9FE45412247 (IS_PED_DEFENSIVE_AREA_ACTIVE)"
 }
 ```

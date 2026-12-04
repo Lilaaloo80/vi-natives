@@ -22,6 +22,7 @@ BOOL WAYPOINT_RECORDING_GET_COORD(int p0, int p1, Vector3* p2);
  "rva": "0x04A97970",
  "calls": 165,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x2FB897405C90B361 (WAYPOINT_RECORDING_GET_COORD)"
 }
 ```

@@ -20,6 +20,7 @@ BOOL IS_PED_TRYING_TO_ENTER_A_LOCKED_VEHICLE(Ped p0);
  "rva": "0x04BF6470",
  "calls": 24,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x44D28D5DDFE5F68C (IS_PED_TRYING_TO_ENTER_A_LOCKED_VEHICLE)"
 }
 ```

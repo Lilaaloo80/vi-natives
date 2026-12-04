@@ -20,6 +20,7 @@ void SET_PED_DEFENSIVE_AREA_DIRECTION(Ped p0, Vector3 p1, BOOL p2);
  "rva": "0x03CD7FC0",
  "calls": 129,
  "arg_cells": 5,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x413C6C763A4AFFAD (SET_PED_DEFENSIVE_AREA_DIRECTION)"
 }
 ```

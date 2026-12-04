@@ -1,7 +1,7 @@
 ---
 ns: PLAYER
 aliases: ["_ADD_INTERACTION_GROUP_CONTEXT"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _ADD_INTERACTION_CONTEXT
 
@@ -21,8 +21,6 @@ void _ADD_INTERACTION_CONTEXT(int p0, Hash p1);
  "calls": 237,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "PLAYER::_ADD_INTERACTION_CONTEXT",
- "estimate_confidence": "low",
- "estimate_evidence": "Resolves the interaction group (SharedBy33_GetPlayerGroup), validates the hash in table 0x148efdb40 and appends (group handle, hash) to the interaction manager 0x14a9b3e18 queue +0x7740; scripts call it on a group right after 0xCD4E flags."
+ "evidence": "Resolves the interaction group, checks the hash in context table 0x148efdb40 (as _ADD_INTERACTION_ENTITY_CONTEXT) and queues {group,hash,0} on manager +0x7740; 0x19029EC4 queues the same with 1. Sorts AddEntityToInteractionGroup<x<AddInteractionEntityContext."
 }
 ```

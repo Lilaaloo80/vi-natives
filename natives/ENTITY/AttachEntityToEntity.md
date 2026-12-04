@@ -27,6 +27,7 @@ void ATTACH_ENTITY_TO_ENTITY(Entity p0, Entity p1, int p2, Vector3 p3, Vector3 p
  "rva": "0x03C05B90",
  "calls": 320,
  "arg_cells": 14,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x6B9BBD38AB0796DF (ATTACH_ENTITY_TO_ENTITY)"
 }
 ```

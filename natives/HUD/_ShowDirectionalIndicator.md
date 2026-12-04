@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xE20766938C210BCF
-void _SHOW_DIRECTIONAL_INDICATOR(int p0, int p1, int p2);
+void _SHOW_DIRECTIONAL_INDICATOR(int p0, Hash p1, Hash p2);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ void _SHOW_DIRECTIONAL_INDICATOR(int p0, int p1, int p2);
  "calls": 2,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "HUD::_SHOW_DIRECTIONAL_INDICATOR",
- "estimate_confidence": "low",
- "estimate_evidence": "(ms, hash, dirHash) -> 1444d10d0 on UI object DAT_14ab83dc8: zero args clear it; else, when a setting check passes, stores duration, hash, a sequence number and an angle mapped from dirHash (0/45/90/135/180/225/270/315). Script: (2500, hash, 0) on an anim scene."
+ "evidence": "LOW: zero args clear the indicator on UI object 14ab83dc8; else, if a player setting allows, stores duration (clamped), hash, a sequence id and an angle from the direction hash (Top/Left...45-degree steps). introboatchase: (2500, hash, 0)."
 }
 ```

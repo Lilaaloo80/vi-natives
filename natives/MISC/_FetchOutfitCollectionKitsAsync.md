@@ -38,8 +38,6 @@ Handle of the asynchronous task. Scripts await it.
  "calls": 9,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "MISC::_FETCH_OUTFIT_COLLECTION_KITS_ASYNC",
- "estimate_confidence": "low",
- "estimate_evidence": "int16 outfit-collection handle (-1 rejected), cancellation token and task type handle; builds an async task over the collection's kit table. Scripts await it after _REQUEST_OUTFIT_COLLECTION/_UPDATE_OUTFIT_COLLECTION_ITEM, before _ADD_INVENTORY_ITEM_TO_PED."
+ "evidence": "LOW: int16 collection handle (-1 fails the task), token, task type; walks the collection's 0x20-byte items under lock 0x1498f77a8 and requests each before resolving the Task; scripts await it then _ADD_INVENTORY_ITEM_TO_PED. Before _FILL_*."
 }
 ```

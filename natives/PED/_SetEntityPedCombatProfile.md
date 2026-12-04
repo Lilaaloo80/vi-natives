@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x1484A0E459DAA87E
-void _SET_ENTITY_PED_COMBAT_PROFILE(Ped p0, int p1);
+void _SET_ENTITY_PED_COMBAT_PROFILE(Ped p0, Hash p1);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ void _SET_ENTITY_PED_COMBAT_PROFILE(Ped p0, int p1);
  "calls": 7,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "PED::_SET_ENTITY_PED_COMBAT_PROFILE",
- "estimate_confidence": "low",
- "estimate_evidence": "ped combat component (0x1452da260) +0x1828 = hash; scripts pass 0x683AE888/0x6D7011E1 beside _SET_PED_ACCURACY_PROFILE and SET_PED_TO_PLAYER_WEAPON_DAMAGE_MODIFIER on enemies. Noun guessed; window forces SetEntity.. ordering."
+ "evidence": "LOW: hash to +0x1828 of combat info (accuracy profile +0x1808, targeting profile +0x180c). clubtowerblock uses it instead of _SET_PED_ACCURACY_PROFILE on escalation. Exec window forces SetEntity[F..U]; noun guessed."
 }
 ```

@@ -20,6 +20,7 @@ float GET_VEHICLE_ENGINE_HEALTH(Vehicle p0);
  "rva": "0x04A865D0",
  "calls": 94,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x90DBFFAC43B22081 (GET_VEHICLE_ENGINE_HEALTH)"
 }
 ```

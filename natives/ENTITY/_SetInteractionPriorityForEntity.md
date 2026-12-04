@@ -1,6 +1,6 @@
 ---
 ns: ENTITY
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _SET_INTERACTION_PRIORITY_FOR_ENTITY
 
@@ -20,8 +20,6 @@ void _SET_INTERACTION_PRIORITY_FOR_ENTITY(Entity p0, int p1);
  "calls": 3,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "ENTITY::_SET_INTERACTION_PRIORITY_FOR_ENTITY",
- "estimate_confidence": "low",
- "estimate_evidence": "Clamps to -127..127 and writes byte +0xb40 of component 0x22 (queued add when missing), the component of the INTERACTION setters; saharadelivery callers."
+ "evidence": "Clamps to -127..127, byte +0xb40 of interaction record (comp 0x22 +0x1e0; queued add when missing). saharadelivery gives three props 100/10/1 right after _SET_ENTITY_INTERACTION_VARIANT_ENABLED. Sorts _SET_HIGHLIGHT_FOR_ENTITY < x < _SET_LIGHTS_*."
 }
 ```

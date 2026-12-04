@@ -22,6 +22,7 @@ float GET_OBJECT_FRAGMENT_DAMAGE_HEALTH(Object p0, BOOL p1, BOOL p2);
  "rva": "0x04C13860",
  "calls": 34,
  "arg_cells": 4,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xB6FBFD079B8D0596 (GET_OBJECT_FRAGMENT_DAMAGE_HEALTH)"
 }
 ```

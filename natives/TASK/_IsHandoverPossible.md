@@ -23,8 +23,6 @@ BOOL _IS_HANDOVER_POSSIBLE(Ped p0, Ped p1);
  "calls": 3,
  "arg_cells": 4,
  "return_cells": 1,
- "estimate": "TASK::_IS_HANDOVER_POSSIBLE",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_1436c4870(ped, other) == 1: reason-code validator (distance, area, parachute, boat mission, attachment, flags) of the 0x4FC2/0x1D67 interaction family; story checks player vs perschar ped and returns early when false"
+ "evidence": "LOW: 1436c4870(ped,other)==1, a reason-code validator (distance, boat, parachute, vehicle, flags). story000 checks switch partner vs player before handing the item in hand (with 0x1D67 modes 1/3). Sorts _IS_DRIVE_..<x<_IS_IDLE_.."
 }
 ```

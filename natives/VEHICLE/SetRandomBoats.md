@@ -18,6 +18,7 @@ void SET_RANDOM_BOATS(BOOL p0);
  "rva": "0x04A90F30",
  "calls": 19,
  "arg_cells": 1,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xF44D446D4E36DB87 (SET_RANDOM_BOATS)"
 }
 ```

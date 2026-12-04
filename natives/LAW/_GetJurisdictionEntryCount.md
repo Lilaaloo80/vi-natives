@@ -1,7 +1,7 @@
 ---
 ns: LAW
 aliases: ["_GET_JURISDICTION_NUM_POINTS_OF_TYPE"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _GET_JURISDICTION_ENTRY_COUNT
 
@@ -23,8 +23,6 @@ int _GET_JURISDICTION_ENTRY_COUNT(int p0, int p1);
  "calls": 4,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "LAW::_GET_JURISDICTION_ENTRY_COUNT",
- "estimate_confidence": "low",
- "estimate_evidence": "(area, type<3): script area 144f1f810, extension 0x67, entry list +0x60 stride 0x18 matched by type, returns count (+0xc). Script loops i < count calling 0xFB7F(area, 0, i)."
+ "evidence": "(area, type<3): script area ext 0x67 entry list +0x60 stride 0x18 matched by type, returns count +0xc; scripts loop i<count calling _GET_JURISDICTION_ENTRY(area,0,i). Sorts before it (longer form first)."
 }
 ```

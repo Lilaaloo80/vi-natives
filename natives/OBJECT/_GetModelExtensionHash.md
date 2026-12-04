@@ -21,8 +21,6 @@ int _GET_MODEL_EXTENSION_HASH(Any* p0);
  "calls": 4,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "OBJECT::_GET_MODEL_EXTENSION_HASH",
- "estimate_confidence": "low",
- "estimate_evidence": "object ref -> archetype (+0x10) extension of type DAT_14aae388c (144e8f430) int +8, 0 when none; scripts compare it with 0x8C07A67D/0xC796BF68 and call setter 0xA63E(ref, hash, 1) when different."
+ "evidence": "LOW: 1/1; object ref -> archetype (+0x10) extension of type 0x14aae388c, int at +8, 0 when none; scripts compare with a hash and call _SET_MAP_ENTITY_FLAG(ref,hash,1) when different. Sorts _GET_MOBILE_PHONE_STATE_FOR_PED < x < GET_NETWORK_TIME_ACCURATE."
 }
 ```

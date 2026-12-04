@@ -1,6 +1,6 @@
 ---
 ns: STREAMING
-confidence: rage.tools listing
+confidence: rage.tools hash-proven
 ---
 ## IS_IPL_ACTIVE_HASH
 
@@ -20,6 +20,7 @@ BOOL IS_IPL_ACTIVE_HASH(Any* p0);
  "rva": "0x044698F0",
  "calls": 32,
  "arg_cells": 1,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xD779B9B910BD3B7C (IS_IPL_ACTIVE_HASH)"
 }
 ```

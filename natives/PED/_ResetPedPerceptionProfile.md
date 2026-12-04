@@ -1,6 +1,6 @@
 ---
 ns: PED
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _RESET_PED_PERCEPTION_PROFILE
 
@@ -19,8 +19,6 @@ void _RESET_PED_PERCEPTION_PROFILE(Ped p0);
  "calls": 22,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "PED::_RESET_PED_PERCEPTION_PROFILE",
- "estimate_confidence": "low",
- "estimate_evidence": "(ped) -> 145e8ee90: targeting component 144ef6280 141cc8460(comp,0) clears profile hash +0x158 (set by 0x6B61356A2F44E035) and rebuilds component 0xB; used before 0x98BD senses profile on animals"
+ "evidence": "(ped): zeroes comp 0x40 master profile slot +0x158 that _SET_PED_PERCEPTION_PROFILE (0x6B61) sets, falls back to the entity default (+600) and rebuilds comp 0xB sub-profiles; called before 0x4872 on animals; window RESERVE_AMBIENT_PEDS..RESURRECT_PED"
 }
 ```

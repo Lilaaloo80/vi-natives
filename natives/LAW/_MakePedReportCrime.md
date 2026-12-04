@@ -37,9 +37,6 @@ True if the witness ped could report the crime, false otherwise (null ped, or a 
  "calls": 79,
  "arg_cells": 3,
  "return_cells": 1,
- "evidence": "Resolves the ped's perschar, copies flags from the struct (+0x94/+0x95/+0x9e), then hands the event to the ped's +0x40 object. Scripts fill a crime struct (f_28 crime hash e.g. crime_theft_vehicle, f_2C PLAYER_PED_ID, f_3C the ped, f_18 coords).",
- "estimate": "LAW::_MAKE_PED_REPORT_CRIME",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (witnessPed, crimeReport) -> bool: scripts fill type_6D86B68876FC2543 (f_2C PLAYER_PED_ID, f_3C ped, f_18 coords, f_28 0x3EBA7A37) and pass the witness ped; callee 143e9a5c0 not followed into the law system; sorts after LOG10, before NUM_CRIMES_SUPPRESSED"
+ "evidence": "Resolves the ped's perschar, copies flags from the struct (+0x94/+0x95/+0x9e), then hands the event to the ped's +0x40 object. Scripts fill a crime struct (f_28 crime hash e.g. crime_theft_vehicle, f_2C PLAYER_PED_ID, f_3C the ped, f_18 coords)."
 }
 ```

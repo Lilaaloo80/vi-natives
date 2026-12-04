@@ -24,8 +24,6 @@ BOOL _GET_CURRENT_MISSION_AREA_INFO(int p0, int p1, Any* p2);
  "calls": 2,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "MISC::_GET_CURRENT_MISSION_AREA_INFO",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_144518b00: script area lookup FUN_144f1f810, extension of type 0x71 via FUN_144f93d60, fills a 64-byte struct (id, ext fields, index, sorted sub-entry for index); scripts zero 64 bytes then test the bool; noun is a guess"
+ "evidence": "LOW: script area by id (FUN_144f1f810), extension type 0x71, fills a 64-byte out struct (area vfunc data, ext +0x10..+0x20, key, sorted 0x50-stride sub-entry for key, ext +0x68 list); false if area/ext absent. Locked to GetCurrent[L-O] by neighbours."
 }
 ```

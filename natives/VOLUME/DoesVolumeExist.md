@@ -20,6 +20,7 @@ BOOL DOES_VOLUME_EXIST(Volume p0);
  "rva": "0x04A811A0",
  "calls": 963,
  "arg_cells": 1,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x92A78D0BEDB332A3 (DOES_VOLUME_EXIST)"
 }
 ```

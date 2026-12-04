@@ -19,8 +19,6 @@ void SET_VEHICLE_MOD_KIT(Vehicle p0, int p1);
  "rva": "0x04A93DF0",
  "calls": 8,
  "arg_cells": 3,
- "return_cells": 0,
- "scripthook_vi_guess": "SET_VEHICLE_MOD_KIT",
- "scripthook_vi_confidence": "inferred-medium"
+ "return_cells": 0
 }
 ```

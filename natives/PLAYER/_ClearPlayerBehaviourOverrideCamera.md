@@ -17,8 +17,6 @@ void _CLEAR_PLAYER_BEHAVIOUR_OVERRIDE_CAMERA();
  "calls": 7,
  "arg_cells": 0,
  "return_cells": 0,
- "estimate": "PLAYER::_CLEAR_PLAYER_BEHAVIOUR_OVERRIDE_CAMERA",
- "estimate_confidence": "low",
- "estimate_evidence": "(): local player behaviour record (+0x10A0 +0x46D0) byte +5 &= ~0x04, the bit 0x6BE7 (_SET_PLAYER_BEHAVIOUR_OVERRIDE_CAMERA_THIS_FRAME est.) sets; scripts call it at teardown beside 0xEB7F and script-cam shutdown"
+ "evidence": "LOW: local player info +0x10A0 record +0x46D0, byte +5 &= ~0x04, the bit 0x6BE7 sets; ecogroupfinale calls it with 0xEB7F at script-cam teardown. Twin of _SET_PLAYER_BEHAVIOUR_OVERRIDE_CAMERA."
 }
 ```

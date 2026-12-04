@@ -24,6 +24,7 @@ void SET_CURRENT_PED_WEAPON_BY_GUID(Ped p0, Any* p1, BOOL p2, int p3, BOOL p4, B
  "rva": "0x04A8EBE0",
  "calls": 22,
  "arg_cells": 8,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x12FB95FE3D579238 (SET_CURRENT_PED_WEAPON_BY_GUID)"
 }
 ```

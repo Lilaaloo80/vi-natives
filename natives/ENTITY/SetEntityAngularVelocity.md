@@ -19,8 +19,6 @@ void SET_ENTITY_ANGULAR_VELOCITY(Entity p0, Vector3 p1);
  "rva": "0x03C12E90",
  "calls": 22,
  "arg_cells": 4,
- "return_cells": 0,
- "scripthook_vi_guess": "SET_ENTITY_ANGULAR_VELOCITY",
- "scripthook_vi_confidence": "inferred-medium"
+ "return_cells": 0
 }
 ```

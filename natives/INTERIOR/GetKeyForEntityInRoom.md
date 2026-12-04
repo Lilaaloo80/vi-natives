@@ -20,6 +20,7 @@ Hash GET_KEY_FOR_ENTITY_IN_ROOM(Entity p0);
  "rva": "0x03E86270",
  "calls": 10,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x27D7B6F79E1F4603 (GET_KEY_FOR_ENTITY_IN_ROOM)"
 }
 ```

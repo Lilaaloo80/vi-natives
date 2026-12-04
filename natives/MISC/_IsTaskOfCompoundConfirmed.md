@@ -1,12 +1,12 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _IS_TASK_OF_COMPOUND_CONFIRMED
 
 ```c
 // 0x90D0F9EF97816486
-BOOL _IS_TASK_OF_COMPOUND_CONFIRMED(int p0, int p1);
+BOOL _IS_TASK_OF_COMPOUND_CONFIRMED(Hash p0, Hash p1);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ BOOL _IS_TASK_OF_COMPOUND_CONFIRMED(int p0, int p1);
  "calls": 6,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "MISC::_IS_TASK_OF_COMPOUND_CONFIRMED",
- "estimate_confidence": "low",
- "estimate_evidence": "same task entry/definition pair as 0x2F2C but compares target +0x10 <= entry ushort[1] (a second, acknowledged progress count); scripts call 0x1D7F(...,0) when false, then 0x6F04"
+ "evidence": "0x03C0F0E0->0x03C2B7C0: looks up compound task entry (0x142afa460) and def (0x142afa550) like _IS_TASK_OF_COMPOUND_COMPLETE, checking def+0x10 <= entry ushort[1] (secondary confirmed count). Sorts between _COMPLETE and _SEEN inside IS_SHOCKING..IS_TRACKED_PED."
 }
 ```

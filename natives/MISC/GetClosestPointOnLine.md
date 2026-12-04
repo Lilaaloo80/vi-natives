@@ -23,6 +23,7 @@ Vector3 GET_CLOSEST_POINT_ON_LINE(Vector3 p0, Vector3 p1, Vector3 p2, BOOL p3);
  "rva": "0x03E834F0",
  "calls": 23,
  "arg_cells": 7,
- "return_cells": 2
+ "return_cells": 2,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x83ACC65D9ACEC5EF (GET_CLOSEST_POINT_ON_LINE)"
 }
 ```

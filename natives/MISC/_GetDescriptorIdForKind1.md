@@ -1,12 +1,12 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-stub
 ---
 ## _GET_DESCRIPTOR_ID_FOR_KIND_1
 
 ```c
 // 0x3B398BDA3DAECA3B
-Any _GET_DESCRIPTOR_ID_FOR_KIND_1(int p0);
+int _GET_DESCRIPTOR_ID_FOR_KIND_1(int p0);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ Any _GET_DESCRIPTOR_ID_FOR_KIND_1(int p0);
  "calls": 1,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "MISC::_GET_DESCRIPTOR_ID_FOR_KIND_1",
- "estimate_confidence": "low",
- "estimate_evidence": "Stub: the handler returns its argument unchanged, like 0x54FB; shared.cs uses it for kind 1 records of the same struct (f_10 = X(f_C)). Name rests only on the pairing."
+ "evidence": "Stub: handler returns its argument unchanged like 0x54FB; shared.cs uses it for kind-1 records of the same struct (f_10 = X(f_C)). Name rests only on the pairing; sorts between _GET_DESCRIPTOR_ID_FOR_KIND_0 and _GET_DETECTED_ENTITIES."
 }
 ```

@@ -20,6 +20,7 @@ void STOP_ANIM_PLAYBACK(Entity p0, int p1, BOOL p2);
  "rva": "0x044C4140",
  "calls": 13,
  "arg_cells": 4,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xEE08C992D238C5D1 (STOP_ANIM_PLAYBACK)"
 }
 ```

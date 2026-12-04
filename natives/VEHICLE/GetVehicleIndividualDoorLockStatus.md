@@ -21,8 +21,6 @@ int GET_VEHICLE_INDIVIDUAL_DOOR_LOCK_STATUS(Vehicle p0, int p1);
  "rva": "0x04A86790",
  "calls": 5,
  "arg_cells": 3,
- "return_cells": 1,
- "scripthook_vi_guess": "GET_VEHICLE_INDIVIDUAL_DOOR_LOCK_STATUS",
- "scripthook_vi_confidence": "inferred-medium"
+ "return_cells": 1
 }
 ```

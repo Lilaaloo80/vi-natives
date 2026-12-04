@@ -19,6 +19,7 @@ void SET_FORCE_OBJECT_THIS_FRAME(Vector3 p0, float p1);
  "rva": "0x04C16CC0",
  "calls": 30,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xF538081986E49E9D (SET_FORCE_OBJECT_THIS_FRAME)"
 }
 ```

@@ -49,6 +49,7 @@ print(DatabindingReadInt(entry))
  "rva": "0x044CCE30",
  "calls": 1,
  "arg_cells": 1,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x570784D782597512 (DATABINDING_READ_INT)"
 }
 ```

@@ -25,6 +25,7 @@ BOOL GET_CLOSEST_VEHICLE_NODE_WITH_HEADING(Vector3 p0, Vector3* p1, float* p2, i
  "rva": "0x0445DBE0",
  "calls": 10,
  "arg_cells": 7,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x23CFFD4CCB243354 (GET_CLOSEST_VEHICLE_NODE_WITH_HEADING)"
 }
 ```

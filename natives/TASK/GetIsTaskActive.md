@@ -21,6 +21,7 @@ BOOL GET_IS_TASK_ACTIVE(Ped p0, int p1);
  "rva": "0x044BEC30",
  "calls": 78,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xB0760331C7AA4155 (GET_IS_TASK_ACTIVE)"
 }
 ```

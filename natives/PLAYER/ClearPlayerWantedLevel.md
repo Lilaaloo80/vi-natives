@@ -18,6 +18,7 @@ void CLEAR_PLAYER_WANTED_LEVEL(Ped p0);
  "rva": "0x03E83400",
  "calls": 557,
  "arg_cells": 2,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x4E4B996C928C7AA6 (CLEAR_PLAYER_WANTED_LEVEL)"
 }
 ```

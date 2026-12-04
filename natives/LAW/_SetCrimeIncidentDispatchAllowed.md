@@ -21,8 +21,6 @@ void _SET_CRIME_INCIDENT_DISPATCH_ALLOWED(int p0, BOOL p1);
  "calls": 28,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "LAW::_SET_CRIME_INCIDENT_DISPATCH_ALLOWED",
- "estimate_confidence": "low",
- "estimate_evidence": "resolves the incident; if active sets bit 6 of +0xb272 to toggle; scripts pass _GET_WANTED_INCIDENT_FOR_PED ids, set when the player is unwanted (with config flag 1034) and cleared when wanted"
+ "evidence": "LOW: on a type-1 incident (+0x2b58) sets bit 6 of +0xb272. Scripts pass _GET_WANTED_INCIDENT_FOR_PED: set while player unwanted in a vehicle (config flag 1034), cleared when wanted; clubdeal sets it after SET_DISPATCH_COPS_FOR_PLAYER."
 }
 ```

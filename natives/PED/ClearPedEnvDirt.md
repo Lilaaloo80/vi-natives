@@ -36,6 +36,7 @@ ClearPedEnvDirt(ped)
  "rva": "0x04BC7E70",
  "calls": 69,
  "arg_cells": 2,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x6585D955A68452A5 (CLEAR_PED_ENV_DIRT)"
 }
 ```

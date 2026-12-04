@@ -1,6 +1,6 @@
 ---
 ns: TASK
-confidence: rage.tools exe-behaviour
+confidence: rage.tools iter1-high
 ---
 ## _CLEAR_PED_DESIRED_MOVE_BLEND_RATIO
 
@@ -19,6 +19,6 @@ void _CLEAR_PED_DESIRED_MOVE_BLEND_RATIO(Ped p0);
  "calls": 74,
  "arg_cells": 2,
  "return_cells": 0,
- "evidence": "FUN_1444f76e0(ped): FUN_144dd79f0(+0x9C) -> FUN_140a69640 -> word +0x2741 = 0; SET_PED_DESIRED_MOVE_BLEND_RATIO's helper FUN_1444edb50 (only caller its handler 0x1444c3900) writes the same word 0x0101 on the same object; scripts call it right after _CLEAR_PED_MAX_MOVE_BLEND_RATIO; sorts CLEAR_PAUSEMAP_COORDS < it < CLEAR_PED_SECONDARY_TASK"
+ "evidence": "0x044BD390->0x044f76e0: zeros word +0x2741 via SharedBy2_SetPedDesiredMoveBlendRatio (exact inverse of SET_PED_DESIRED_MOVE_BLEND_RATIO at 0x044C3900); paired 46x with _CLEAR_PED_MAX_MOVE_BLEND_RATIO. True C++ order: ClearPausemapCoords < this < ClearPedSecondaryTask."
 }
 ```

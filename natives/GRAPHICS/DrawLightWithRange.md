@@ -23,6 +23,7 @@ void DRAW_LIGHT_WITH_RANGE(Vector3 p0, int p1, int p2, int p3, float p4, float p
  "rva": "0x03C07A90",
  "calls": 7,
  "arg_cells": 7,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xD2D9E04C0DF927F4 (DRAW_LIGHT_WITH_RANGE)"
 }
 ```

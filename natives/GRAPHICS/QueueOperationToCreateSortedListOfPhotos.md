@@ -17,6 +17,7 @@ BOOL QUEUE_OPERATION_TO_CREATE_SORTED_LIST_OF_PHOTOS();
  "rva": "0x03C10110",
  "calls": 5,
  "arg_cells": 0,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xA42EDF1E88734A7E (QUEUE_OPERATION_TO_CREATE_SORTED_LIST_OF_PHOTOS)"
 }
 ```

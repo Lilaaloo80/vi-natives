@@ -42,6 +42,7 @@ print(('Interior handle %s, inside: %s'):format(tostring(interior), tostring(ins
  "rva": "0x03E85E00",
  "calls": 1039,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xB417689857646F61 (GET_INTERIOR_FROM_ENTITY)"
 }
 ```

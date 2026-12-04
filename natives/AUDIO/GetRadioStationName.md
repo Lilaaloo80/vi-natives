@@ -20,6 +20,7 @@ int GET_RADIO_STATION_NAME(int p0);
  "rva": "0x04BF4A40",
  "calls": 13,
  "arg_cells": 1,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xB28ECA15046CA8B9 (GET_RADIO_STATION_NAME)"
 }
 ```

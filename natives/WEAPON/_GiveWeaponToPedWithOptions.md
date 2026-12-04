@@ -1,7 +1,7 @@
 ---
 ns: WEAPON
 aliases: ["VI_GIVE_ITEM_TO_PED_ASYNC", "GIVE_WEAPON_TO_PED_WITH_OPTIONS"]
-confidence: rage.tools exe-ghidra-medium
+confidence: rage.tools iter1-medium
 ---
 ## _GIVE_WEAPON_TO_PED_WITH_OPTIONS
 
@@ -30,11 +30,6 @@ Any _GIVE_WEAPON_TO_PED_WITH_OPTIONS(Entity p0, Any* options, Any p2, Any* p3, A
  "calls": 231,
  "arg_cells": 10,
  "return_cells": 1,
- "evidence": "entity + 6-cell options struct (preset item, add reason Given, flags) + cancel token -> 14192ce10 gives the item, reaches ammo/max-ammo/infinite-ammo code; 249 awaited call sites; RDR2 name",
- "estimate": "WEAPON::GIVE_WEAPON_TO_PED_WITH_OPTIONS",
- "estimate_confidence": "medium",
- "estimate_evidence": "list-signature: RDR2 name, not taken; (ped, options struct, ...) -> result: the struct carries a weapon preset item and add reason \"Given\" (0x931119C0), FUN_14192ce10 gives it; sorts after _GIVE_WEAPON_COLLECTION_TO_PED and before HAS_INSTANT_FILL_VEHICLE_POPULATION_FINISHED; GIVE_WEAPON_TO_PED does not fit 10 cells; first-pass reading kept, nothing new",
- "scripthook_vi_guess": "VI_GIVE_ITEM_TO_PED_ASYNC",
- "scripthook_vi_confidence": "inferred-medium"
+ "evidence": "0x04A87F20->0x14192ce10: RDR2 official evolved to GTA VI value-struct+async Task<int> (like adjacent GIVE_LOADOUT_TO_PED sharing queue 0x14a4a0270..280); gives weapon via 6-cell options struct (0x14aae38b8 item/hash, flags, addReason), 231 awaited calls, clean window. [skeptic: 10 cells (Ped + 6-cell by-value struct + "
 }
 ```

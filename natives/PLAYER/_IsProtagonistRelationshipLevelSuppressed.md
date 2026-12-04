@@ -1,7 +1,7 @@
 ---
 ns: PLAYER
 aliases: ["_IS_PROTAGONIST_SWITCH_DISABLED"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _IS_PROTAGONIST_RELATIONSHIP_LEVEL_SUPPRESSED
 
@@ -19,8 +19,6 @@ BOOL _IS_PROTAGONIST_RELATIONSHIP_LEVEL_SUPPRESSED();
  "calls": 29,
  "arg_cells": 0,
  "return_cells": 1,
- "estimate": "PLAYER::_IS_PROTAGONIST_RELATIONSHIP_LEVEL_SUPPRESSED",
- "estimate_confidence": "low",
- "estimate_evidence": "returns manager DAT_14a94b7a8 byte +0x190 (+0x191 is 0x7FDE); scripts pick Low dialogue when set and refuse partner activities when true"
+ "evidence": "Returns manager 0x14a94b7a8 byte +0x190, one of two bytes (+0x191 = _LEVEL_LOCKED) that block _SET_PROTAGONIST_RELATIONSHIP_CURRENT_LEVEL; scripts refuse partner activities and pick Low dialogue when set. Between _LEVEL_MIN and _VALUE_MAXED"
 }
 ```

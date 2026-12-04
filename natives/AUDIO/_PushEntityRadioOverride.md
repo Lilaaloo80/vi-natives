@@ -1,7 +1,7 @@
 ---
 ns: AUDIO
 aliases: ["_PUSH_ENTITY_AUDIO_SETTINGS"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _PUSH_ENTITY_RADIO_OVERRIDE
 
@@ -23,8 +23,6 @@ BOOL _PUSH_ENTITY_RADIO_OVERRIDE(Entity p0, Any* p1);
  "calls": 168,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "AUDIO::_PUSH_ENTITY_RADIO_OVERRIDE",
- "estimate_confidence": "low",
- "estimate_evidence": "copies the radio settings struct (f_8 = 8, station/genre hashes as audio objects) and applies it to the entity's emitter (14183b4c0/1414e4fc0); 168 calls on vehicles and props"
+ "evidence": "0x04BF73E0/0x01976EC0 (3/1): resolves entity, parses radio settings struct (0x141976f80: station/genre/tracklist/6 flags) and applies to emitter (0x141976f50/0x04C05810); 168 calls on vehicles/props; pairs with _REMOVE_ENTITY_RADIO_OVERRIDE, not PREPARE_SOUND."
 }
 ```

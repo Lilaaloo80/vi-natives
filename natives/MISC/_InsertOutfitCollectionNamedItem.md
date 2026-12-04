@@ -52,8 +52,6 @@ ReleaseOutfitCollection(collection)
  "calls": 4,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "MISC::_INSERT_OUTFIT_COLLECTION_NAMED_ITEM",
- "estimate_confidence": "low",
- "estimate_evidence": "(collection, hash, model) -> bool: resolves the hash through the model's kit table (0x140dddf80) or the global one, builds the item key and calls 0x141d8e120 like 0x7022; scripts pass _GET_PERSCHAR_MODEL_NAME and test the result"
+ "evidence": "LOW: (collection, hash, model) -> bool: resolves the hash through the model's outfit table (0x1478a9640) or the global one, builds the item key and inserts it like _INSERT_OUTFIT_COLLECTION_ITEM; scripts pass _GET_PERSCHAR_MODEL_NAME. Sorts after that peer."
 }
 ```

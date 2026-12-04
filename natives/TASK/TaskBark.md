@@ -20,6 +20,7 @@ void TASK_BARK(Ped p0, Ped p1, BOOL p2);
  "rva": "0x044C4440",
  "calls": 27,
  "arg_cells": 5,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x83BFC1F836B2F3F2 (TASK_BARK)"
 }
 ```

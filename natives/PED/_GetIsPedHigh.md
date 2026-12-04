@@ -22,8 +22,6 @@ BOOL _GET_IS_PED_HIGH(Ped p0);
  "calls": 8,
  "arg_cells": 2,
  "return_cells": 1,
- "evidence": "decision-maker comp FUN_144fdf400 byte +0x10 bit 2; scripts test it on Jason and Lucia next to _IS_PED_DRUNK and _GET_PED_DRUNKNESS; the state is a guess | third blind reading agrees: _GET_IS_PED_HIGH",
- "scripthook_vi_guess": "IS_PED_HELMET_VISOR_UP",
- "scripthook_vi_confidence": "inferred-medium"
+ "evidence": "decision-maker comp FUN_144fdf400 byte +0x10 bit 2; scripts test it on Jason and Lucia next to _IS_PED_DRUNK and _GET_PED_DRUNKNESS; the state is a guess | third blind reading agrees: _GET_IS_PED_HIGH"
 }
 ```

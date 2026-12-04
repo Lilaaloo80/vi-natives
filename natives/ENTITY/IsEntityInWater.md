@@ -20,6 +20,7 @@ BOOL IS_ENTITY_IN_WATER(Entity p0);
  "rva": "0x03C0E0A0",
  "calls": 563,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xDDE5C125AC446723 (IS_ENTITY_IN_WATER)"
 }
 ```

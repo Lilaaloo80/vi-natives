@@ -18,6 +18,7 @@ void TASK_PUT_PED_DIRECTLY_INTO_GRAPPLE(int p0);
  "rva": "0x044C7D80",
  "calls": 5,
  "arg_cells": 1,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xA05F3F20889D7A5B (TASK_PUT_PED_DIRECTLY_INTO_GRAPPLE)"
 }
 ```

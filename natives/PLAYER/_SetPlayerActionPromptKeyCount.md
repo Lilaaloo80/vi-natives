@@ -20,8 +20,6 @@ void _SET_PLAYER_ACTION_PROMPT_KEY_COUNT(int p0, int p1);
  "calls": 3,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "PLAYER::_SET_PLAYER_ACTION_PROMPT_KEY_COUNT",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_144511490 cancels option type 0xfecd3795 and queues command 0x146625c30 {int} on the action; moneykidnap passes 16 or 28; a prompt input mode, parameter meaning unknown"
+ "evidence": "LOW: requests input mode 0xFECD3795 and queues command 0x146625c30 {int} (family of 0xD5BE/0x8858); moneykidnap passes 16 or 28. Must sort ItemPrice<X<PromptLabelText, so the KEY_ family is kept; meaning guessed"
 }
 ```

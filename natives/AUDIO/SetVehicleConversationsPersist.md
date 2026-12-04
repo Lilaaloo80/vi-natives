@@ -20,6 +20,7 @@ void SET_VEHICLE_CONVERSATIONS_PERSIST(BOOL p0, BOOL p1, BOOL p2);
  "rva": "0x04BF3700",
  "calls": 33,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x58BB377BEC7CD5F4 (SET_VEHICLE_CONVERSATIONS_PERSIST)"
 }
 ```

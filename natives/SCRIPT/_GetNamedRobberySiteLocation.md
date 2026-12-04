@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xCE1480EC0FB9D9B8
-BOOL _GET_NAMED_ROBBERY_SITE_LOCATION(int p0, int p1, int p2, BOOL p3, Any p4);
+BOOL _GET_NAMED_ROBBERY_SITE_LOCATION(Hash p0, Hash p1, Hash p2, BOOL p3, Any* p4);
 ```
 
 ## Parameters
@@ -26,8 +26,6 @@ BOOL _GET_NAMED_ROBBERY_SITE_LOCATION(int p0, int p1, int p2, BOOL p3, Any p4);
  "calls": 1,
  "arg_cells": 5,
  "return_cells": 1,
- "estimate": "SCRIPT::_GET_NAMED_ROBBERY_SITE_LOCATION",
- "estimate_confidence": "low",
- "estimate_evidence": "14446cfa0: maps 0x14ab76ba8 (site, when bool), 142e045e0(key) with parent chain +0x38, 142e04530(key2) offsets; writes out+8 int, +0xc/+0x10 two floats, +0x14/+0x15 bytes; story script shows a message when out.f_8 != 0"
+ "evidence": "LOW: optional site lookup in map 14ab76ba8 picks parent depth/offset, finds record 142e045e0(location), adds offset 142e04530(attribute) and writes id, x/y, two bytes. story000 feeds discoverable-location hashes. Sorts after _GET_NAMED_ROBBERY_SITE_INFO."
 }
 ```

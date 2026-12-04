@@ -23,6 +23,7 @@ void NETWORK_RESURRECT_LOCAL_PLAYER(Vector3 p0, float p1, int p2, BOOL p3, Entit
  "rva": "0x04C15360",
  "calls": 3,
  "arg_cells": 8,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xEA23C49EAA83ACFB (NETWORK_RESURRECT_LOCAL_PLAYER)"
 }
 ```

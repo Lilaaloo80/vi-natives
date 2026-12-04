@@ -17,6 +17,7 @@ BOOL BUSYSPINNER_IS_ON();
  "rva": "0x044C0070",
  "calls": 6,
  "arg_cells": 0,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x823BF7B1DF613A21 (BUSYSPINNER_IS_ON)"
 }
 ```

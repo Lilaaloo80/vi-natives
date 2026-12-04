@@ -20,6 +20,7 @@ void SET_PARTICLE_FX_LOOPED_OFFSETS(int p0, Vector3 p1, Vector3 p2);
  "rva": "0x03C18240",
  "calls": 2,
  "arg_cells": 5,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xD3A4A95FC94FE83B (SET_PARTICLE_FX_LOOPED_OFFSETS)"
 }
 ```

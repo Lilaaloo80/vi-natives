@@ -21,6 +21,7 @@ Hash GET_PED_AMMO_TYPE_FROM_WEAPON(Ped p0, Hash p1);
  "rva": "0x04A84FB0",
  "calls": 307,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x7FEAD38B326B9F74 (GET_PED_AMMO_TYPE_FROM_WEAPON)"
 }
 ```

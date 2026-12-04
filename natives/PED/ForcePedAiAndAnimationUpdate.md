@@ -20,6 +20,7 @@ void FORCE_PED_AI_AND_ANIMATION_UPDATE(Ped p0, BOOL p1, BOOL p2);
  "rva": "0x04BC9FF0",
  "calls": 43,
  "arg_cells": 4,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x2208438012482A1A (FORCE_PED_AI_AND_ANIMATION_UPDATE)"
 }
 ```

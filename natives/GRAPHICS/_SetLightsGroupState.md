@@ -1,12 +1,12 @@
 ---
 ns: GRAPHICS
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _SET_LIGHTS_GROUP_STATE
 
 ```c
 // 0xD8D86CF6ABAE9BD1
-void _SET_LIGHTS_GROUP_STATE(int p0, int p1);
+void _SET_LIGHTS_GROUP_STATE(Hash p0, Hash p1);
 ```
 
 ## Parameters
@@ -20,8 +20,6 @@ void _SET_LIGHTS_GROUP_STATE(int p0, int p1);
  "calls": 286,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "GRAPHICS::_SET_LIGHTS_GROUP_STATE",
- "estimate_confidence": "low",
- "estimate_evidence": "Validates the group hash in a hash map and queues message 0x262 (group, state); reaches 0x1407c11b0 like _SET_LIGHTS_COLOR/INTENSITY/RANGE_FOR_ENTITY and sorts between them. 286 calls with literal hashes."
+ "evidence": "Validates key in map 1475289b8/c0 and posts message 0x262 (key,state). Exec window _SET_LIGHTS_COLOR_FOR_ENTITY<x<_SET_LIGHTS_INTENSITY_FOR_ENTITY forces SetLights*; mkultradrugtrip toggles state pairs like a light switch. 286 calls."
 }
 ```

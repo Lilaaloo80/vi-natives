@@ -22,6 +22,7 @@ BOOL IS_PED_FACING_PED(Ped p0, Ped p1, float p2);
  "rva": "0x04BD03E0",
  "calls": 471,
  "arg_cells": 5,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xD71649DB0A545AA3 (IS_PED_FACING_PED)"
 }
 ```

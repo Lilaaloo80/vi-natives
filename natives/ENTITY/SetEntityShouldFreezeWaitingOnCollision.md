@@ -19,6 +19,7 @@ void SET_ENTITY_SHOULD_FREEZE_WAITING_ON_COLLISION(Entity p0, BOOL p1);
  "rva": "0x03C14D70",
  "calls": 315,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x740CB4F3F602C9F4 (SET_ENTITY_SHOULD_FREEZE_WAITING_ON_COLLISION)"
 }
 ```

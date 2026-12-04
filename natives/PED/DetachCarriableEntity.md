@@ -20,6 +20,7 @@ void DETACH_CARRIABLE_ENTITY(Entity p0, BOOL p1, BOOL p2);
  "rva": "0x04BC9330",
  "calls": 135,
  "arg_cells": 4,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xED00D72F81CF7278 (DETACH_CARRIABLE_ENTITY)"
 }
 ```

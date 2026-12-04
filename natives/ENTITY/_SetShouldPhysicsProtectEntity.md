@@ -21,8 +21,6 @@ void _SET_SHOULD_PHYSICS_PROTECT_ENTITY(Entity p0, BOOL p1);
  "calls": 20,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "ENTITY::_SET_SHOULD_PHYSICS_PROTECT_ENTITY",
- "estimate_confidence": "low",
- "estimate_evidence": "sets bit 1 of +0x205 of component 1450bb780; used on carriables and stolen vehicles beside TASK_CARRIABLE and _SET_ENTITY_CARRYING_FLAG; glow meaning guessed"
+ "evidence": "LOW: physics comp (1450bb780, shared with _GET_ENTITY_MASS/_FORCE_SHATTER_ENTITY) byte +0x205 bit 1. Set on loot bags after TASK_CARRIABLE, an invincible prop, player ped during scuffles, cleared after. Window _SET_SHOULD_ENTITY_BE_TARGETABLE.._SET_SIGN."
 }
 ```

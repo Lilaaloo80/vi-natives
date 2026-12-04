@@ -22,6 +22,6 @@ BOOL _IS_AUDIO_MIX_SCENE_ACTIVE(Hash scene);
  "calls": 0,
  "arg_cells": 1,
  "return_cells": 1,
- "evidence": "Compares a hash with the id (+0x18) of the current entry and the active list in an audio global; no script call sites. | third blind reading agrees: _IS_AUDIO_MIX_ACTIVE"
+ "evidence": "Compares a hash with the id (+0x18) of the current entry and the active list in an audio global; no script call sites. | third blind reading agrees: _IS_AUDIO_MIX_ACTIVE [RDR2 same native: _IS_BACKGROUND_SCRIPT] [RDR2 same native: _IS_BACKGROUND_SCRIPT] [RDR2 same native: _IS_BACKGROUND_SCRIPT] [RDR2 same native: _IS_B"
 }
 ```

@@ -20,6 +20,7 @@ void REGISTER_HATED_TARGETS_AROUND_PED(Ped p0, float p1, BOOL p2);
  "rva": "0x03CD57D0",
  "calls": 99,
  "arg_cells": 4,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x9222F300BF8354FE (REGISTER_HATED_TARGETS_AROUND_PED)"
 }
 ```

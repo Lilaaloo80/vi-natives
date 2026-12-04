@@ -1,7 +1,7 @@
 ---
 ns: MISC
 aliases: ["_TELEMETRY_SHOP_VIEW_ITEM"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _TELEMETRY_TRACKED_ACTIVITY_SWITCH
 
@@ -21,8 +21,6 @@ void _TELEMETRY_TRACKED_ACTIVITY_SWITCH(Entity p0, Any p1);
  "calls": 3,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "MISC::_TELEMETRY_TRACKED_ACTIVITY_SWITCH",
- "estimate_confidence": "low",
- "estimate_evidence": "1459b7200: 145ac0360 records it in the shop session, then stores the Guid as current item DAT_1476bcae0 (+id via 141d6d3b0), zero Guid clears; scripts store the same Guid as the viewed item"
+ "evidence": "(Guid,value) sets the context's tracked activity (145ac0360, same call STOP makes with zero) and caches the Guid + its event id as current; zero Guid clears; script helper calls it only when the new activity outranks the current one"
 }
 ```

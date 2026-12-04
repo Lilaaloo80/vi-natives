@@ -20,6 +20,7 @@ BOOL WAS_PED_KNOCKED_OUT(Ped p0);
  "rva": "0x04BDCE60",
  "calls": 1809,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x61767F73EACEED21 (WAS_PED_KNOCKED_OUT)"
 }
 ```

@@ -21,8 +21,6 @@ BOOL _IS_IN_VEHICLE_ACTION_TASK(Vehicle p0);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "TASK::_IS_IN_VEHICLE_ACTION_TASK",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_1444f45f0: vehicle intelligence +0x78 tree contains a specific vehicle task (FUN_144eb7510); story treats it like IS_VEHICLE_IN_BURNOUT when deciding a vehicle is moving; task unidentified"
+ "evidence": "LOW: vehicle intelligence +0x78 tree holds task 0x1F0 (unidentified); story ORs it with IS_VEHICLE_IN_BURNOUT for the player-driven vehicle before a speed < 0.25 test. Sorts after 0x28F0, inside HAS_STREAMED_TXD_LOADED..IS_MOVE_BLEND.."
 }
 ```

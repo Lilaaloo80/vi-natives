@@ -20,6 +20,7 @@ Hash GET_CARRIABLE_ENTITY_STATE(Entity p0);
  "rva": "0x03C08EC0",
  "calls": 113,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x61914209C36EFDDB (GET_CARRIABLE_ENTITY_STATE)"
 }
 ```

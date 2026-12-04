@@ -20,6 +20,7 @@ int NETWORK_GET_ENTITY_IS_NETWORKED(Entity p0);
  "rva": "0x04C14A70",
  "calls": 11,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xC7827959479DCC78 (NETWORK_GET_ENTITY_IS_NETWORKED)"
 }
 ```

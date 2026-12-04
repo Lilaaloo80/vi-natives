@@ -21,8 +21,6 @@ void _SET_SPORTS_PED_CONTROL_SCALE(Ped p0, BOOL p1, float p2);
  "calls": 6,
  "arg_cells": 4,
  "return_cells": 0,
- "estimate": "PED::_SET_SPORTS_PED_CONTROL_SCALE",
- "estimate_confidence": "low",
- "estimate_evidence": "(ped, bool, float): ped component 0x20043 (same as _SET_SPORTS_PED_FLAG, added via 14282f270 when enabling) +0x10 bit 20 = bool, notify 0x14, and +0xcb4 = float when enabling; called on the player with (1, value) / (0, -1.0)"
+ "evidence": "LOW: sports ped comp (created like _SET_SPORTS_PED_FLAG when enabling) +0x10 bit 20 = bool, notify 0x14, +0xcb4 = float when enabling; sports program calls (player,1,v) after _SET_SPORTS_PED_ENABLED and (ped,0,-1.0) on cleanup."
 }
 ```

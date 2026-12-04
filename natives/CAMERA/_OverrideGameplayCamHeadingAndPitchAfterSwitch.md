@@ -1,7 +1,7 @@
 ---
 ns: CAMERA
 aliases: ["_OVERRIDE_GAMEPLAY_CAM_HEADING_AFTER_SWITCH"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _OVERRIDE_GAMEPLAY_CAM_HEADING_AND_PITCH_AFTER_SWITCH
 
@@ -21,8 +21,6 @@ void _OVERRIDE_GAMEPLAY_CAM_HEADING_AND_PITCH_AFTER_SWITCH(float p0, float p1);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "CAMERA::_OVERRIDE_GAMEPLAY_CAM_HEADING_AND_PITCH_AFTER_SWITCH",
- "estimate_confidence": "low",
- "estimate_evidence": "Wraps the heading to -pi..pi and stores it and the second float at 1476d4cc4/cc8 inside the player switch manager block, read by camera code; one gamemodes call"
+ "evidence": "Wraps heading to -pi..pi and stores it plus the 2nd float at 0x1476d4cc4/cc8 in the player-switch block; gamemodes calls it right after _START_PLAYER_MULTI_SWITCH. Sibling of 0xAE5F (same pair of floats); < OVERRIDE_LODSCALE_THIS_FRAME"
 }
 ```

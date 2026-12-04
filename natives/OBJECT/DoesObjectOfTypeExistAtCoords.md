@@ -23,6 +23,7 @@ BOOL DOES_OBJECT_OF_TYPE_EXIST_AT_COORDS(Vector3 p0, float p1, Hash p2, BOOL p3)
  "rva": "0x04C12EB0",
  "calls": 1,
  "arg_cells": 5,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xBFA48E2FF417213F (DOES_OBJECT_OF_TYPE_EXIST_AT_COORDS)"
 }
 ```

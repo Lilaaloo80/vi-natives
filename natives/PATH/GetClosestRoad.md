@@ -27,6 +27,7 @@ BOOL GET_CLOSEST_ROAD(Vector3 p0, float p1, BOOL p2, Vector3* p3, Any* p4, Any* 
  "rva": "0x0445DB60",
  "calls": 18,
  "arg_cells": 10,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x132F52BBA570FE92 (GET_CLOSEST_ROAD)"
 }
 ```

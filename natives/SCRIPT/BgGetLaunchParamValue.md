@@ -1,7 +1,7 @@
 ---
 ns: SCRIPT
 aliases: ["_0x6D452DECAA3BF48A"]
-confidence: rage.tools exe-ghidra-official
+confidence: rage.tools hash-proven
 ---
 ## BG_GET_LAUNCH_PARAM_VALUE
 
@@ -23,6 +23,6 @@ int BG_GET_LAUNCH_PARAM_VALUE(int scriptIndex, Hash p1);
  "calls": 0,
  "arg_cells": 2,
  "return_cells": 1,
- "evidence": "Same lookup as BG_DOES_LAUNCH_PARAM_EXIST, returns the param's int value (+8) when its type bits are 0, else 0"
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x55C40B7592BAD213 (BG_GET_LAUNCH_PARAM_VALUE)"
 }
 ```

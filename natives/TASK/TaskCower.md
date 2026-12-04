@@ -21,6 +21,7 @@ void TASK_COWER(Ped p0, int p1, Ped p2, int p3);
  "rva": "0x044C4A80",
  "calls": 184,
  "arg_cells": 6,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x3EB1FE9E8E908E15 (TASK_COWER)"
 }
 ```

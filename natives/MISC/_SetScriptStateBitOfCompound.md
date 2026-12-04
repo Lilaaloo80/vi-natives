@@ -1,13 +1,13 @@
 ---
 ns: MISC
 aliases: ["_SET_SECTION_FLAG_OF_COMPOUND"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _SET_SCRIPT_STATE_BIT_OF_COMPOUND
 
 ```c
 // 0xBA025254EF860BBA
-void _SET_SCRIPT_STATE_BIT_OF_COMPOUND(int p0, int p1, BOOL p2);
+void _SET_SCRIPT_STATE_BIT_OF_COMPOUND(Hash p0, int p1, BOOL p2);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ void _SET_SCRIPT_STATE_BIT_OF_COMPOUND(int p0, int p1, BOOL p2);
  "calls": 11,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "MISC::_SET_SCRIPT_STATE_BIT_OF_COMPOUND",
- "estimate_confidence": "low",
- "estimate_evidence": "compound record (142afa5f0) sets/clears bit 0..4 of its first bitset (thunk 142afa6e0); 11 calls in one compound script"
+ "evidence": "Sets/clears bit n of the compound record bitset at +0 that _IS_SCRIPT_FLAG_OF_COMPOUND_SET (0xF526) reads; script sets bits 0/1 on local-player entry and submits an event. Must sort after SET_SCRIPT_GFX_DRAW_ORDER."
 }
 ```

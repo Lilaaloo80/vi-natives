@@ -23,8 +23,6 @@ BOOL IS_HELI_PART_BROKEN(Vehicle p0, BOOL p1, BOOL p2, BOOL p3);
  "rva": "0x04A88EF0",
  "calls": 4,
  "arg_cells": 5,
- "return_cells": 1,
- "scripthook_vi_guess": "IS_HELI_PART_BROKEN",
- "scripthook_vi_confidence": "inferred-medium"
+ "return_cells": 1
 }
 ```

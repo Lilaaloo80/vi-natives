@@ -25,6 +25,7 @@ void SET_OBJECT_PHYSICS_PARAMS(Object p0, float p1, float p2, Vector3 p3, Vector
  "rva": "0x04C17450",
  "calls": 13,
  "arg_cells": 11,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xF6DF6E90DE7DF90F (SET_OBJECT_PHYSICS_PARAMS)"
 }
 ```

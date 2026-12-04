@@ -1,6 +1,6 @@
 ---
 ns: TASK
-confidence: rage.tools exe-ghidra-consensus-3
+confidence: rage.tools iter1-medium
 ---
 ## _TASK_VEHICLE_DOOR_INTERACT
 
@@ -24,6 +24,6 @@ BOOL _TASK_VEHICLE_DOOR_INTERACT(Entity p0, Any* target, int doorIndex, BOOL ope
  "calls": 14,
  "arg_cells": 5,
  "return_cells": 1,
- "evidence": "FUN_1444dab90: ped (type 3) and an interaction-target struct resolving to a vehicle (type 2); the int picks the vehicle component, interaction 9 or 0xb, mode 2-bool; scripts pass 5 (boot) with 0 right after storing an item (0x4853): open/close a door | third blind reading agrees: _TASK_VEHICLE_DOOR_INTERACTION"
+ "evidence": "0x044C9020->0x044dab90: ScriptTaskTypes[0x31] SCRIPT_TASK_ENTITY_INTERACTION on vehicle door/boot (0x6BDEFB0C=boot_lock); ped(type 3)+vehicle target+doorIndex+open bool (mode 2-open, lock check when open=1); sorts CHASE..DRIVE_TO_COORD."
 }
 ```

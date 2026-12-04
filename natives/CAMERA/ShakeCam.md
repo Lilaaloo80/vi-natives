@@ -20,6 +20,7 @@ void SHAKE_CAM(Cam p0, int p1, float p2);
  "rva": "0x03CD8D50",
  "calls": 67,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xF9A7BCF5D050D4E7 (SHAKE_CAM)"
 }
 ```

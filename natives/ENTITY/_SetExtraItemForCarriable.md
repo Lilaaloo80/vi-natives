@@ -1,6 +1,6 @@
 ---
 ns: ENTITY
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _SET_EXTRA_ITEM_FOR_CARRIABLE
 
@@ -20,8 +20,6 @@ void _SET_EXTRA_ITEM_FOR_CARRIABLE(Entity p0, Any* p1);
  "calls": 3,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "ENTITY::_SET_EXTRA_ITEM_FOR_CARRIABLE",
- "estimate_confidence": "low",
- "estimate_evidence": "Entity + item struct: carriable component 0x21, acts when its item slots +0x230..+0x278 are filled; shared.cs calls it instead of 11F7 for the same item when the target is a carriable."
+ "evidence": "0x03C15150->143c25640 requires comp 0x21 (1450da490) with slots +0x230..+0x278 populated, builds UNK_1465a3d00 from itemData and calls 141bdfe70(ent,&d,0xff,0,1); shared.cs calls as 0x11F7 carriable twin; not SET_ENTITY_WATER_REFLECTION_FLAG."
 }
 ```

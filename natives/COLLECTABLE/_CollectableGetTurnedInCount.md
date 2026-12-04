@@ -22,6 +22,6 @@ int _COLLECTABLE_GET_TURNED_IN_COUNT(Hash collectable);
  "calls": 1,
  "arg_cells": 1,
  "return_cells": 1,
- "evidence": "Resolves the collectable record via the shared COLLECTABLE lookup (26 users) and returns its vtable+0x28 int; script tests result > 0. Sorts after _COLLECTABLE_GET_TIME_FOUND, so GET_NUM_TURNED_IN cannot hold; count noun kept. | blind second reading: _COLLECTABLE_GET_TURNED_IN_COUNT"
+ "evidence": "Resolves the collectable record via the shared COLLECTABLE lookup (26 users) and returns its vtable+0x28 int; script tests result > 0. Sorts after _COLLECTABLE_GET_TIME_FOUND, so GET_NUM_TURNED_IN cannot hold; count noun kept. | blind second reading: _COLLECTABLE_GET_TURNED_IN_COUNT [RDR2 same native: _COLLECTABLE_GET_"
 }
 ```

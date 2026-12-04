@@ -23,6 +23,7 @@ void TASK_LEAVE_VEHICLE(Ped p0, Vehicle p1, int p2, Ped p3, Any p4, int p5);
  "rva": "0x044C74A0",
  "calls": 243,
  "arg_cells": 9,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xD3DBCE61A490BE02 (TASK_LEAVE_VEHICLE)"
 }
 ```

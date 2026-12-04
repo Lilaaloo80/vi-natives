@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x03ED278E087DC09F
-void _LINK_ENTITIES_TO_ROBBERY_SITE(Hash p0, Any p1, BOOL p2);
+void _LINK_ENTITIES_TO_ROBBERY_SITE(Hash p0, Any* p1, BOOL p2);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ void _LINK_ENTITIES_TO_ROBBERY_SITE(Hash p0, Any p1, BOOL p2);
  "calls": 6,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "SCRIPT::_LINK_ENTITIES_TO_ROBBERY_SITE",
- "estimate_confidence": "low",
- "estimate_evidence": "14446c280 copies the 2-cell handles and queues job 14446c4c0: site from DAT_14ab76980, no list -> every entity in site +0xf0, else each; 142dfe2a0 links it to each site member and marks 0x2000 in site +0x438; robberbankjob, moneypartyhard"
+ "evidence": "LOW: job 14446c4c0: site by hash in DAT_14ab76980; each listed entity (or all of site +0xf0 when empty) goes to 142dfe2a0(site,entity,toggle), which adds/removes it on every member ped. Scripts hide a prop then call (site,[prop],1)."
 }
 ```

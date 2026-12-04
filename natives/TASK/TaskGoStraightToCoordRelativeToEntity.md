@@ -23,6 +23,7 @@ void TASK_GO_STRAIGHT_TO_COORD_RELATIVE_TO_ENTITY(Ped p0, Entity p1, Vector3 p2,
  "rva": "0x044C5B20",
  "calls": 11,
  "arg_cells": 9,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x61E360B7E040D12E (TASK_GO_STRAIGHT_TO_COORD_RELATIVE_TO_ENTITY)"
 }
 ```

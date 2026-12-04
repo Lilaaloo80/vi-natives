@@ -1,12 +1,12 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _GET_DEEPLINK_ARG_BOOL
 
 ```c
 // 0x9887ABBBBA8F8913
-BOOL _GET_DEEPLINK_ARG_BOOL(int p0, Any p1);
+BOOL _GET_DEEPLINK_ARG_BOOL(Hash p0, Any* p1);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ BOOL _GET_DEEPLINK_ARG_BOOL(int p0, Any p1);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "MISC::_GET_DEEPLINK_ARG_BOOL",
- "estimate_confidence": "low",
- "estimate_evidence": "143ce2eb0: if the launch-argument manager (14154c9a0) holds the key (141dfa490), lower-cases its text and parses true/yes/1 vs false/no/0 into *out; returns found. shared.cs tries it in a chain of typed argument getters."
+ "evidence": "2/1: if the pending deeplink record (singleton 14154c9a0 +0) holds key argName, lower-cases its text and maps true/yes/1 vs false/no/0 into *out; returns found. First of 4 typed getters BOOL<GUID<HASH<INT; GetDay..<GetDe..<GetDi.. window."
 }
 ```

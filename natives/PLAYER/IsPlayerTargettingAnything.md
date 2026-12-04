@@ -20,6 +20,7 @@ BOOL IS_PLAYER_TARGETTING_ANYTHING(int p0);
  "rva": "0x04503370",
  "calls": 11,
  "arg_cells": 1,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x4605C66E0F935F83 (IS_PLAYER_TARGETTING_ANYTHING)"
 }
 ```

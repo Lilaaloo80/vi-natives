@@ -24,6 +24,7 @@ Entity FIND_SCENARIO_OF_TYPE_HASH(Vector3 p0, Hash p1, float p2, BOOL p3, BOOL p
  "rva": "0x0445D790",
  "calls": 71,
  "arg_cells": 6,
- "return_cells": 2
+ "return_cells": 2,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xF533D68FF970D190 (FIND_SCENARIO_OF_TYPE_HASH)"
 }
 ```

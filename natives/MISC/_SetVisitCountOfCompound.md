@@ -1,12 +1,12 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _SET_VISIT_COUNT_OF_COMPOUND
 
 ```c
 // 0xDA0EE192961DB6EA
-void _SET_VISIT_COUNT_OF_COMPOUND(int p0, int p1);
+void _SET_VISIT_COUNT_OF_COMPOUND(Hash p0, int p1);
 ```
 
 ## Parameters
@@ -20,8 +20,6 @@ void _SET_VISIT_COUNT_OF_COMPOUND(int p0, int p1);
  "calls": 2,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "MISC::_SET_VISIT_COUNT_OF_COMPOUND",
- "estimate_confidence": "low",
- "estimate_evidence": "143c23410 stores int at compound record +0x34; the only caller writes getter 0x1D8CEC47A52B0F48(compound)+1 once under a guard flag, i.e. a counter; noun VISIT is a guess"
+ "evidence": "143c23410: compound record (142afa5f0) int +0x34 = value on change; setter twin of _GET_VISIT_COUNT_OF_COMPOUND (reads +0x34); only caller writes getter+1 once per activation. Sorts after _SET_VALUE_OF_GPS_SETTING. VISIT noun kept from the getter."
 }
 ```

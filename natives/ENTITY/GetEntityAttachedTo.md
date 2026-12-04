@@ -20,6 +20,7 @@ Entity GET_ENTITY_ATTACHED_TO(Entity p0);
  "rva": "0x03C09A90",
  "calls": 73,
  "arg_cells": 2,
- "return_cells": 2
+ "return_cells": 2,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x56D713888A566481 (GET_ENTITY_ATTACHED_TO)"
 }
 ```

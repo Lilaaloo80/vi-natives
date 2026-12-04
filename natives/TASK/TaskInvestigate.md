@@ -21,6 +21,7 @@ void TASK_INVESTIGATE(Ped p0, Vector3 p1, Any p2, int p3);
  "rva": "0x044C6D90",
  "calls": 8,
  "arg_cells": 6,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x5C8514540D27FBFB (TASK_INVESTIGATE)"
 }
 ```

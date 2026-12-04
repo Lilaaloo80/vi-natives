@@ -20,6 +20,7 @@ BOOL DOES_GROUP_EXIST(Entity p0);
  "rva": "0x04BC9780",
  "calls": 24,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x7C6B0C22F9F40BBE (DOES_GROUP_EXIST)"
 }
 ```

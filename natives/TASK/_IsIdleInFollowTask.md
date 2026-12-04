@@ -21,8 +21,6 @@ BOOL _IS_IDLE_IN_FOLLOW_TASK(Ped p0);
  "calls": 5,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "TASK::_IS_IDLE_IN_FOLLOW_TASK",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_1444f46f0: ped intelligence trees +0x650/+0x660 hold task 0xDD; true when its state ((+0xd0<<7)>>25) is 10..12; scripts then measure the ped's distance to the player"
+ "evidence": "LOW: finds task 0xDD (follow-and-converse, cf _IS_PED_WITHIN_CONVERSE_AREA) in ped trees +0x650/+0x660, true when its state is 10..12; scripts then check partner distance to player. _IS_HANDOVER_POSSIBLE<x<_IS_IN_SCRIPTED_ACTION."
 }
 ```

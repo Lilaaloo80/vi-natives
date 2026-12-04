@@ -22,6 +22,6 @@ BOOL IS_PED_WANTING_TO_USE_ACTION_MODE(Ped p0);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 1,
- "evidence": "ped -> FUN_144be6db0: MOV DL,1; JMP 0x140394fb0, the action-mode core that IS_PED_USING_ACTION_MODE (0x4bd1c70) also reaches via 0x140394fa0 (MOV DL,1) and that reads the move-blend component FUN_144d9f7c0; same subsystem as the GTA V command (WantsToUseActionMode); IS_PED_WEARING_HELMET reads no helmet; medium because the GTA V name is dev-only and the two handlers are now identical"
+ "evidence": "ped -> FUN_144be6db0: MOV DL,1; JMP 0x140394fb0, the action-mode core that IS_PED_USING_ACTION_MODE (0x4bd1c70) also reaches via 0x140394fa0 (MOV DL,1) and that reads the move-blend component FUN_144d9f7c0; same subsystem as the GTA V command (WantsToUseActionMode); IS_PED_WEARING_HELMET reads no helmet; medium because"
 }
 ```

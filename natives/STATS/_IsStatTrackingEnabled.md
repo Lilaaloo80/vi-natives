@@ -1,6 +1,6 @@
 ---
 ns: STATS
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _IS_STAT_TRACKING_ENABLED
 
@@ -18,8 +18,6 @@ BOOL _IS_STAT_TRACKING_ENABLED();
  "calls": 9,
  "arg_cells": 0,
  "return_cells": 1,
- "estimate": "STATS::_IS_STAT_TRACKING_ENABLED",
- "estimate_confidence": "low",
- "estimate_evidence": "Returns byte 1485687c0, the same flag the metrics queue dispatch reads before sending a metric (see 0x76FB); scripts gate building metric payloads and _STATS_ACTIVATE_GAME_MODE on it"
+ "evidence": "Returns byte 1485687c0, the gate _STAT_MISSION_START/_STOP/_STAT_POOL_GAME_RESET and the metric queue test before sending. Scripts build metric payloads only when true. Window IS_POINT_ON_ROAD..IS_SWITCH_READY, after scenario natives."
 }
 ```

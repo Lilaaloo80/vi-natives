@@ -32,6 +32,7 @@ The only two scripts that call it set `true` right after the player activates an
  "rva": "0x03E906E0",
  "calls": 18,
  "arg_cells": 1,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xFAEC088D28B1DE4A (SET_GAME_PAUSED)"
 }
 ```

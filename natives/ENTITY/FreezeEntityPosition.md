@@ -19,6 +19,7 @@ void FREEZE_ENTITY_POSITION(Entity p0, BOOL p1);
  "rva": "0x03C08A00",
  "calls": 4102,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x7D9EFB7AD6B19754 (FREEZE_ENTITY_POSITION)"
 }
 ```

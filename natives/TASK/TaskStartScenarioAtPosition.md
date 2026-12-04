@@ -27,6 +27,7 @@ void TASK_START_SCENARIO_AT_POSITION(Ped p0, Hash p1, Vector3 p2, float p3, int 
  "rva": "0x044C8540",
  "calls": 724,
  "arg_cells": 12,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x4D1F61FC34AF3CD1 (TASK_START_SCENARIO_AT_POSITION)"
 }
 ```

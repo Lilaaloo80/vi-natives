@@ -20,6 +20,7 @@ int GET_PED_COMBAT_MOVEMENT(Ped p0);
  "rva": "0x03CD2B20",
  "calls": 14,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xDEA92412FCAEB3F5 (GET_PED_COMBAT_MOVEMENT)"
 }
 ```

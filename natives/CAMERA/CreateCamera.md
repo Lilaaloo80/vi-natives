@@ -21,6 +21,7 @@ Cam CREATE_CAMERA(Hash p0, BOOL p1);
  "rva": "0x03CCFE80",
  "calls": 89,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x57CDF879EA466C46 (CREATE_CAMERA)"
 }
 ```

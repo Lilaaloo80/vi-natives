@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xC76FC0DF746C020C
-BOOL _IS_WEAPON_SUBLETHAL(int p0);
+BOOL _IS_WEAPON_SUBLETHAL(Hash p0);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ BOOL _IS_WEAPON_SUBLETHAL(int p0);
  "calls": 38,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "WEAPON::_IS_WEAPON_SUBLETHAL",
- "estimate_confidence": "low",
- "estimate_evidence": "Weapon info lookup (shared with IS_WEAPON_MELEE_WEAPON/_IS_WEAPON_LAUNCHER) returns info+0x362 bit 0x20; scripts test it beside knife/throwable checks and return !this, treating flagged weapons as non-harmful; exact noun guessed."
+ "evidence": "LOW: returns weapon info data +0x362 bit 0x20, the bit _IS_WEAPON_NON_THROWN and 0xFE84 exclude; scripts give it the lowest threat class (1) and a loadout slot of its own. Between 0x265C and _IS_WEAPON_TASER; noun a guess."
 }
 ```

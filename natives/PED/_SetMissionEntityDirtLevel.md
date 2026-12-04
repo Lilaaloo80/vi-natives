@@ -64,8 +64,6 @@ print(applied)
  "calls": 1,
  "arg_cells": 4,
  "return_cells": 1,
- "estimate": "PED::_SET_MISSION_ENTITY_DIRT_LEVEL",
- "estimate_confidence": "low",
- "estimate_evidence": "needs zone < 8 and level < 12; looks the float for zone*12+level up in the table the PERSCHAR dirt natives use (per ped +0x294 bit 2) and writes it to the ped shader component +0x30; true when found; native.cs wrapper only"
+ "evidence": "LOW: zone < 8, level < 12; dirt table float at zone*12+level (per archetype +0x294 bit 2) written to ped dirt component +0x30 (getter shared with _GET_PED_DIRT_LEVEL); true when found. Window MaxWanted..MissionFlag after _SET_MISSION_ENTITY_BEHAVIOUR."
 }
 ```

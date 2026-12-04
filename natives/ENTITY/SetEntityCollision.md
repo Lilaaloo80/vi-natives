@@ -21,6 +21,7 @@ void SET_ENTITY_COLLISION(Entity p0, BOOL p1, BOOL p2, BOOL p3);
  "rva": "0x03C134D0",
  "calls": 2092,
  "arg_cells": 5,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xF66F820909453B8C (SET_ENTITY_COLLISION)"
 }
 ```

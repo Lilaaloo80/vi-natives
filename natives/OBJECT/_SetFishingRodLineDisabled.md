@@ -1,7 +1,7 @@
 ---
 ns: OBJECT
 aliases: ["_SET_FISHING_LINE_DISABLED"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _SET_FISHING_ROD_LINE_DISABLED
 
@@ -21,8 +21,6 @@ void _SET_FISHING_ROD_LINE_DISABLED(Entity p0, BOOL p1);
  "calls": 6,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "OBJECT::_SET_FISHING_ROD_LINE_DISABLED",
- "estimate_confidence": "low",
- "estimate_evidence": "(rod object or ped, bool): weapon object (or ped's current weapon), extension 0xF8C4FCF4 (fishing rod, same as _SET_FISHING_BAIT) +0x28 bit 13 = bool; a cleanup calls it with 1 on two stored rods."
+ "evidence": "0x04A8F550 (3/0): resolves Object or Ped weapon via 0x144a98e00, finds fishing-rod ext 0xF8C4FCF4 (shared with _SET_FISHING_BAIT/_TENSION/_STATE_FLAGS), sets +0x28 bit 13=bool. hangoutpartnerkeyscookout cleanup sets 1 on stored rods; sits before _LINE_TENSION."
 }
 ```

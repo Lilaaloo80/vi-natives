@@ -20,6 +20,7 @@ Hash GET_PED_CAUSE_OF_DEATH(Ped p0);
  "rva": "0x04BCC0F0",
  "calls": 14,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x16FFE42AB2D2DC59 (GET_PED_CAUSE_OF_DEATH)"
 }
 ```

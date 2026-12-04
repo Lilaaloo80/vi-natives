@@ -1,6 +1,6 @@
 ---
 ns: CAMERA
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _SET_DIRECTOR_HINT_PED
 
@@ -20,8 +20,6 @@ void _SET_DIRECTOR_HINT_PED(int p0, Ped p1);
  "calls": 5,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "CAMERA::_SET_DIRECTOR_HINT_PED",
- "estimate_confidence": "low",
- "estimate_evidence": "On the gameplay camera director (145073c10) writes u16 +0xbfc and swaps the tracked ped ref at +0xc08; every site calls it (0, null) when IS_GAMEPLAY_HINT_ACTIVE."
+ "evidence": "Gameplay camera director (145073c10): u16 mode at +0xbfc, ped ref at +0xc08 swapped, changed flag +0xc2a; scripts call (0,null) when IS_GAMEPLAY_HINT_ACTIVE and (mode,ped) for a nearby same-interior entity. Window SET_COMBAT_FLOAT..SET_FAR_DRAW_VEHICLES."
 }
 ```

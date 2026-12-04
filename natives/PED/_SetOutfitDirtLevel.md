@@ -40,8 +40,6 @@ SetOutfitDirtLevel(ped, 0.0)
  "calls": 12,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "PED::_SET_OUTFIT_DIRT_LEVEL",
- "estimate_confidence": "low",
- "estimate_evidence": "(ped,float): FUN_144be2760 writes clamp(v,0,1) to +0x97c of ped component FUN_144f12500 (the blood/decoration component); grooming/wake-up scripts set 0 or 0.5 together with 0xF035/0xFD9C after a wash. Noun guessed."
+ "evidence": "LOW: clamp(v,0,1) to +0x97c of the appearance comp; _SET_PED_HAIR_WETNESS's blend uses +0x97c as floor while it decays. Wake-up sets 0.5 with 0x10128/FD9C/F035; washing sets 0. Exec order forces SetM..SetOutfitW."
 }
 ```

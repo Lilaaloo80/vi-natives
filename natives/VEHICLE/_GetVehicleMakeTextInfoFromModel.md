@@ -1,13 +1,13 @@
 ---
 ns: VEHICLE
 aliases: ["GET_VEHICLE_ITEM_HAS_TAG"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _GET_VEHICLE_MAKE_TEXT_INFO_FROM_MODEL
 
 ```c
 // 0x71BAF6DA5F71A88F
-BOOL _GET_VEHICLE_MAKE_TEXT_INFO_FROM_MODEL(Any p0, Any* p1, Any* p2);
+BOOL _GET_VEHICLE_MAKE_TEXT_INFO_FROM_MODEL(Hash p0, Any* p1, Any* p2);
 ```
 
 ## Parameters
@@ -24,8 +24,6 @@ BOOL _GET_VEHICLE_MAKE_TEXT_INFO_FROM_MODEL(Any p0, Any* p1, Any* p2);
  "calls": 1,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "VEHICLE::_GET_VEHICLE_MAKE_TEXT_INFO_FROM_MODEL",
- "estimate_confidence": "low",
- "estimate_evidence": "Model -> make record (DAT_14a922f38): writes record +0x10 via text helper and +0x18 hash to the two out pointers, returns true when found. Only a native.cs wrapper."
+ "evidence": "Model table 14a922f30 +0xb4 make key -> make table 14a922f38 (shared with _GET_VEHICLE_MAKE_TEXT/LOGO_FROM_MODEL): writes record +0x10 text and +0x18 hash, true when found. Narrow window MakeTextFromModel<x<MakeTexture."
 }
 ```

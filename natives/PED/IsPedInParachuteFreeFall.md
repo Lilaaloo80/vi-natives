@@ -20,6 +20,7 @@ BOOL IS_PED_IN_PARACHUTE_FREE_FALL(Ped p0);
  "rva": "0x04BD0BF0",
  "calls": 16,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x7DCE8BDA0F1C1200 (IS_PED_IN_PARACHUTE_FREE_FALL)"
 }
 ```

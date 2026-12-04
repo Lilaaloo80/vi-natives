@@ -1,13 +1,13 @@
 ---
 ns: PLAYER
 aliases: ["_ADD_TARGET_FOR_PLAYER_ACTION_HASH"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-high
 ---
 ## _ALTER_PLAYER_ACTION_CLEAR_LABEL
 
 ```c
 // 0x9CC36EC490BF8052
-void _ALTER_PLAYER_ACTION_CLEAR_LABEL(Vector3* p0, Any p1, Any* p2, Any p3, Any p4, Any p5);
+void _ALTER_PLAYER_ACTION_CLEAR_LABEL(Hash p0, Entity p1, Any p2, Vector3 p3);
 ```
 
 ## Parameters
@@ -15,8 +15,6 @@ void _ALTER_PLAYER_ACTION_CLEAR_LABEL(Vector3* p0, Any p1, Any* p2, Any p3, Any 
 * **p1**:
 * **p2**:
 * **p3**:
-* **p4**:
-* **p5**:
 
 ## Research
 ```json
@@ -25,8 +23,6 @@ void _ALTER_PLAYER_ACTION_CLEAR_LABEL(Vector3* p0, Any p1, Any* p2, Any p3, Any 
  "calls": 11,
  "arg_cells": 6,
  "return_cells": 0,
- "estimate": "PLAYER::_ALTER_PLAYER_ACTION_CLEAR_LABEL",
- "estimate_confidence": "low",
- "estimate_evidence": "6-cell {hash, entity, coords}: an empty target erases the hash's record from library map 0x14a9b3e18+0x7CD0 (freeing it), else builds a target descriptor and calls FUN_1436d7ee0; scripts call it with vehicle/ped targets during cleanup."
+ "evidence": "(6-cell target): resets the label string at override record +0x60 (FUN_1436d1cd0), the field _ALTER_PLAYER_ACTION_SET_LABEL writes; frees the record when empty; 11 cleanup calls with tagged items/vehicles"
 }
 ```

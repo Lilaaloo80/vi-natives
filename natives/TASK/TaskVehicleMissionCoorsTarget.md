@@ -26,6 +26,7 @@ void TASK_VEHICLE_MISSION_COORS_TARGET(Ped p0, Vehicle p1, Vector3 p2, int p3, f
  "rva": "0x044C99C0",
  "calls": 29,
  "arg_cells": 12,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xF0AF20AA7731F8C3 (TASK_VEHICLE_MISSION_COORS_TARGET)"
 }
 ```

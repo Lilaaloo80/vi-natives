@@ -20,8 +20,6 @@ void _SET_FORCE_BOAT_SPEED(Vehicle p0, float p1);
  "calls": 3,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "VEHICLE::_SET_FORCE_BOAT_SPEED",
- "estimate_confidence": "low",
- "estimate_evidence": "(vehicle,float): boat handling block (boat comp +0x170 or amphibious +0x1590) +0x444 = value, dirty bit 0x20 of +0x4a0; introboatchase passes 0 on the chase boat right after 0x0FD5071A3B9FCF98."
+ "evidence": "LOW: (vehicle, float): boat handling block (boat +0x170 or amphibious +0x1590, helper shared with _REQUEST_BOAT_MOTION_RESET) +0x444 = value, dirty bit 0x20 of +0x4a0; introboatchase passes 0 right after the motion reset. Meaning of +0x444 unread."
 }
 ```

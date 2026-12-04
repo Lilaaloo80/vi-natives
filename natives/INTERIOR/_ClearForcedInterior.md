@@ -1,12 +1,12 @@
 ---
 ns: INTERIOR
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-stub
 ---
 ## _CLEAR_FORCED_INTERIOR
 
 ```c
 // 0x8CD770D90B402AE8
-void _CLEAR_FORCED_INTERIOR(Any p0, BOOL p1);
+void _CLEAR_FORCED_INTERIOR(int p0, BOOL p1);
 ```
 
 ## Parameters
@@ -20,8 +20,6 @@ void _CLEAR_FORCED_INTERIOR(Any p0, BOOL p1);
  "calls": 5,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "INTERIOR::_CLEAR_FORCED_INTERIOR",
- "estimate_confidence": "low",
- "estimate_evidence": "stub: the handler takes the script lock and does nothing else; scripts call it with an interior id and 1 beside PIN_INTERIOR_IN_MEMORY / IS_VALID_INTERIOR; noun from call sites only"
+ "evidence": "Stub: handler takes the script lock and returns. Scripts call (interior, 1) beside PIN_INTERIOR_IN_MEMORY/IS_VALID_INTERIOR; name only keeps order CLEAR_FORCED_EVENT < x < CLEAR_GENERATED_POPULATION_*."
 }
 ```

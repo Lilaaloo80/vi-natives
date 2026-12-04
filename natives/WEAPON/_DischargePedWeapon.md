@@ -1,6 +1,6 @@
 ---
 ns: WEAPON
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _DISCHARGE_PED_WEAPON
 
@@ -21,8 +21,6 @@ BOOL _DISCHARGE_PED_WEAPON(Ped p0);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "WEAPON::_DISCHARGE_PED_WEAPON",
- "estimate_confidence": "low",
- "estimate_evidence": "Resolves the ped, needs its weapon component (1450e1520), then 1425571c0(ped,0,0,0) takes the equipped weapon object, checks clip ammo and builds a use-weapon task (shared with TASK_RELOAD_WEAPON/_TASK_USE_WEAPON); motelambulance fires it on a timer, ignoring the result."
+ "evidence": "Needs the weapon manager, then 1425571c0(ped,0,0,0) takes the equipped weapon, checks clip ammo and starts a use-weapon task (shared with TASK_RELOAD_WEAPON/_TASK_USE_WEAPON), returns success; motelambulance fires it on a timer. Sorts DisableWeapon..DoAny"
 }
 ```

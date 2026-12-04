@@ -46,6 +46,7 @@ print(('flag %d: %s -> %s -> %s'):format(flag, tostring(before), tostring(toggle
  "rva": "0x04BF95F0",
  "calls": 1724,
  "arg_cells": 4,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xBA8818212633500A (SET_TRANSPORT_CONFIG_FLAG)"
 }
 ```

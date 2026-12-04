@@ -19,6 +19,7 @@ void SET_PED_OFF_TRANSPORT_SEAT(Ped p0, int p1);
  "rva": "0x04BF8F90",
  "calls": 40,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x8886D83A430537FD (SET_PED_OFF_TRANSPORT_SEAT)"
 }
 ```

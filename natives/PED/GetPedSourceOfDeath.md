@@ -20,6 +20,7 @@ Entity GET_PED_SOURCE_OF_DEATH(Ped p0);
  "rva": "0x04BCD860",
  "calls": 11,
  "arg_cells": 2,
- "return_cells": 2
+ "return_cells": 2,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x93C8B64DEB84728C (GET_PED_SOURCE_OF_DEATH)"
 }
 ```

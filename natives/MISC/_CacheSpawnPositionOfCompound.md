@@ -1,7 +1,7 @@
 ---
 ns: MISC
 aliases: ["_CACHE_COMPOUND_SPAWN_POSITION"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _CACHE_SPAWN_POSITION_OF_COMPOUND
 
@@ -21,8 +21,6 @@ void _CACHE_SPAWN_POSITION_OF_COMPOUND(int p0, Vector3 p1);
  "calls": 3,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "MISC::_CACHE_SPAWN_POSITION_OF_COMPOUND",
- "estimate_confidence": "low",
- "estimate_evidence": "(compound, Vector3): appends the 16-byte position to the growable list +0x68/+0x6c/+0x70 of the compound record. Scripts pass a tagged ped's GET_ENTITY_COORDS after _ADD_ENTITY_TAG."
+ "evidence": "(compound, Vector3): finds compound record (142afa5f0, table 147bd1c80) and appends the 16-byte position to the growable list +0x68/+0x6c/+0x70 that _CLEAR_SPAWN_POSITIONS_OF_COMPOUND frees; scripts pass a tagged ped's coords after _ADD_ENTITY_TAG."
 }
 ```

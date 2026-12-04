@@ -22,6 +22,6 @@ int _NETWORK_GET_ENTITY_OWNER(Entity p0);
  "calls": 27,
  "arg_cells": 2,
  "return_cells": 1,
- "evidence": "Stub: entity argument ignored, returns 0xFF (invalid player index); scripts compare an event's player byte with it on PLAYER_PED_ID; between NETWORK_GET_ENTITY_IS_NETWORKED and NETWORK_GET_LOCAL_HANDLE. | blind second reading: _NETWORK_GET_ENTITY_OWNER_PLAYER_INDEX"
+ "evidence": "Stub: entity argument ignored, returns 0xFF (invalid player index); scripts compare an event's player byte with it on PLAYER_PED_ID; between NETWORK_GET_ENTITY_IS_NETWORKED and NETWORK_GET_LOCAL_HANDLE. | blind second reading: _NETWORK_GET_ENTITY_OWNER_PLAYER_INDEX [RDR2 same native: _NETWORK_GET_PLAYER_OWNER_OF_NETWOR"
 }
 ```

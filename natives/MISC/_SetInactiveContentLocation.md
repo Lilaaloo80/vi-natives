@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x87417DE2610632F0
-void _SET_INACTIVE_CONTENT_LOCATION(int p0, BOOL p1);
+void _SET_INACTIVE_CONTENT_LOCATION(Hash p0, BOOL p1);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ void _SET_INACTIVE_CONTENT_LOCATION(int p0, BOOL p1);
  "calls": 124,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "MISC::_SET_INACTIVE_CONTENT_LOCATION",
- "estimate_confidence": "low",
- "estimate_evidence": "as 0x4B59 but sets flag 3 of the content-location entry (0x142f69140); billionaireconfront toggles a dozen ammunation_* location hashes together, hangout script resets three. Flag meaning guessed."
+ "evidence": "LOW: as _SET_HIDDEN_CONTENT_LOCATION but bit 3 of the content-location bitset (141622710(entry,3,b,2)); billionaireconfront toggles a dozen ammunation location hashes together. Bit-3 meaning guessed; sorts _SET_HOURS_ < x < _SET_LENS_."
 }
 ```

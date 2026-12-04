@@ -1,6 +1,6 @@
 ---
 ns: TASK
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _REMOVE_TASK_CARRIABLE
 
@@ -19,8 +19,6 @@ void _REMOVE_TASK_CARRIABLE(Entity p0);
  "calls": 61,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "TASK::_REMOVE_TASK_CARRIABLE",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_1444f1f30(entity): CDynamicEntity -> FUN_145d27df0(e,0) sets +0x7fa bits and aborts a task; reaches the function MAKE_OBJECT_NOT_CARRIABLE/DETACH_CARRIABLE_ENTITY use; scripts call it on props not attached"
+ "evidence": "Dynamic entity -> helper shared with DETACH_CARRIABLE_ENTITY/MAKE_OBJECT_NOT_CARRIABLE finds carriable task 0x15c (ped tree or object +0x70) and aborts it (140481d80, priority 1); scripts then clear carrying flags. Undoes TASK_CARRIABLE."
 }
 ```

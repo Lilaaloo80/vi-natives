@@ -25,6 +25,7 @@ void TASK_GO_TO_COORD_AND_AIM_AT_HATED_ENTITIES_NEAR_COORD(Ped p0, Vector3 p1, V
  "rva": "0x044C5C60",
  "calls": 136,
  "arg_cells": 11,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xA55547801EB331FC (TASK_GO_TO_COORD_AND_AIM_AT_HATED_ENTITIES_NEAR_COORD)"
 }
 ```

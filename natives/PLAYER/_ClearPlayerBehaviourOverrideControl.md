@@ -17,8 +17,6 @@ void _CLEAR_PLAYER_BEHAVIOUR_OVERRIDE_CONTROL();
  "calls": 1,
  "arg_cells": 0,
  "return_cells": 0,
- "estimate": "PLAYER::_CLEAR_PLAYER_BEHAVIOUR_OVERRIDE_CONTROL",
- "estimate_confidence": "low",
- "estimate_evidence": "(): same local player behaviour record byte +5 &= ~0x02, sibling of 0xCC6B (bit 0x04); the one call site picks it over 0xCC6B on a script flag before clearing 0x54A7 masks; meaning of bit 2 guessed"
+ "evidence": "LOW: same record byte +5 &= ~0x02; billionairefun picks it over 0xCC6B on a script flag, then clears 0x54A7 masks 1/2/4. No setter of bit 0x02 found among natives; noun guessed."
 }
 ```

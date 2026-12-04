@@ -21,8 +21,6 @@ void _SET_VEHICLE_CAN_START_ENGINE(Vehicle p0, BOOL p1);
  "calls": 5,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "VEHICLE::_SET_VEHICLE_CAN_START_ENGINE",
- "estimate_confidence": "low",
- "estimate_evidence": "Component 0x26 flags +0x10 bit 0 = !bool; scripts pass 0 with SET_VEHICLE_UNDRIVEABLE, engine off, doors locked and vehicle-proofing setups; meaning guessed from those call sites"
+ "evidence": "LOW: +0x9c record +0x10 bit 0 = !toggle; 0 passed with SET_VEHICLE_UNDRIVEABLE, doors locked, engine off; 1 passed with KEEP_ENGINE_ON_WHEN_ABANDONED. Sorts CAN_PULL_OVER..CAN_USE_TARGETING."
 }
 ```

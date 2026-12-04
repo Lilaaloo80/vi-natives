@@ -20,6 +20,7 @@ BOOL IS_INTERIOR_READY(Interior p0);
  "rva": "0x03E8BDF0",
  "calls": 21,
  "arg_cells": 1,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x941560D2D45DBFC8 (IS_INTERIOR_READY)"
 }
 ```

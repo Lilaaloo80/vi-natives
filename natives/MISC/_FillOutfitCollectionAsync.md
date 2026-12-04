@@ -46,8 +46,6 @@ Handle of the asynchronous task. Scripts await it.
  "calls": 16,
  "arg_cells": 7,
  "return_cells": 1,
- "estimate": "MISC::_FILL_OUTFIT_COLLECTION_ASYNC",
- "estimate_confidence": "low",
- "estimate_evidence": "(collection handle, array of item hashes, two arrays of type_DBE8A30D filters, bool, token, task type) -> awaited Task; same core as A490 with one more filter array; scripts then _ADD_INVENTORY_ITEM_TO_PED with the collection."
+ "evidence": "LOW: (collection, DynamicOutfitHandle[], two CharacterAppearanceHandle[], bool, token, type) -> Task; merges the other handles (skipping -1 and itself) into the collection; one more array than 0xA490. Window FADE_OUT..FIND_SCRIPT_AREA."
 }
 ```

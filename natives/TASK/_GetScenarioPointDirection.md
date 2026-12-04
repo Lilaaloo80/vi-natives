@@ -23,6 +23,6 @@ float _GET_SCENARIO_POINT_DIRECTION(Entity p0, BOOL p1);
  "calls": 51,
  "arg_cells": 3,
  "return_cells": 1,
- "evidence": "(point, bool) -> float: point from registry 14ab5d000 (14074a300); the bool picks 14075e560 (world) else 145456fd0(+0xc); used beside the point coords for TASK_START_SCENARIO_AT_POSITION; RDR GET_SCENARIO_POINT_HEADING fits too but must sort before 1682 = GET_SCENARIO_POINT_ENTITY"
+ "evidence": "(point, bool) -> float: point from registry 14ab5d000 (14074a300); the bool picks 14075e560 (world) else 145456fd0(+0xc); used beside the point coords for TASK_START_SCENARIO_AT_POSITION; RDR GET_SCENARIO_POINT_HEADING fits too but must sort before 1682 = GET_SCENARIO_POINT_ENTITY [RDR2 same native: _GET_SCENARIO_POINT"
 }
 ```

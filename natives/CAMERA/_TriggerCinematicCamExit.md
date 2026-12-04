@@ -1,6 +1,6 @@
 ---
 ns: CAMERA
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _TRIGGER_CINEMATIC_CAM_EXIT
 
@@ -16,8 +16,6 @@ void _TRIGGER_CINEMATIC_CAM_EXIT();
  "calls": 33,
  "arg_cells": 0,
  "return_cells": 0,
- "estimate": "CAMERA::_TRIGGER_CINEMATIC_CAM_EXIT",
- "estimate_confidence": "low",
- "estimate_evidence": "(): 0x143cdbc40 calls vfunc +0x48 of the camera singleton 0x144e76200 (also reached by IS_CINEMATIC_CAM_RENDERING/_SHAKING); 33 scripts call it only when IS_CINEMATIC_CAM_RENDERING is true."
+ "evidence": "(): calls vfunc +0x48 of the cinematic director interface 0x144e76200 whose +0x18/+0x28 are IS_CINEMATIC_(IDLE_)CAM_RENDERING; 29 of 33 call sites run it only when IS_CINEMATIC_CAM_RENDERING. Sits before _TRIGGER_GAMEPLAY_CAM_RESET"
 }
 ```

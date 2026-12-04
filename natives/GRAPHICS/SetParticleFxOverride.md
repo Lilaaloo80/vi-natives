@@ -19,6 +19,7 @@ void SET_PARTICLE_FX_OVERRIDE(int p0, int p1);
  "rva": "0x03C15A00",
  "calls": 13,
  "arg_cells": 2,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xBE711A169E9C7E95 (SET_PARTICLE_FX_OVERRIDE)"
 }
 ```

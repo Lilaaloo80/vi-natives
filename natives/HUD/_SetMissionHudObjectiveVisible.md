@@ -19,8 +19,6 @@ void _SET_MISSION_HUD_OBJECTIVE_VISIBLE(BOOL p0);
  "calls": 16,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "HUD::_SET_MISSION_HUD_OBJECTIVE_VISIBLE",
- "estimate_confidence": "low",
- "estimate_evidence": "gated mission-HUD model setter on DAT_149e24de0 (only when +0x1bc==1 and +0x1b8==0), writes byte +0x1a4; scripts mirror f_D8, set 1 after activating a player context, 0 on teardown; element guessed"
+ "evidence": "LOW: gated mission HUD model byte +0x1a4 with notify; set 1 when the model is registered and a player context activated, cleared by an 11 s script timer and teardown (mirror f_D8). Element guessed; order NOTIFICATION_VISIBLE < x < OFFSET_FOR_BLIP."
 }
 ```

@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x62B782D3EC007F84
-Any _CREATE_KEY_SET(Any p0, int p1);
+Any _CREATE_KEY_SET(Any* p0, int p1);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ Any _CREATE_KEY_SET(Any p0, int p1);
  "calls": 23,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "MISC::_CREATE_KEY_SET",
- "estimate_confidence": "low",
- "estimate_evidence": "140D6A0D0 allocates a 0x48-byte managed object from pool 0x1498FA550 and copies count 16-byte entries (hash pairs plus a type byte) into it, returning the handle; no order window."
+ "evidence": "LOW: 140d6a0d0 copies count 16-byte entries (64-bit hash with halves swapped plus a type byte), builds a 0x48-byte container and wraps it as a script object from pool 1498fa550; returns the handle. No window; 23 calls in one undecompiled program."
 }
 ```

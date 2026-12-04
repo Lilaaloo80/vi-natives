@@ -19,8 +19,6 @@ void _SET_SCRIPT_SEARCH_RANGE(float p0);
  "calls": 2,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "MISC::_SET_SCRIPT_SEARCH_RANGE",
- "estimate_confidence": "low",
- "estimate_evidence": "stores range*range in a global (default 4.0 = 2^2) read by one engine function; scripts pass 1.5 and 0.1; a squared distance threshold, subsystem unknown"
+ "evidence": "LOW: leaf, global 0x146b531f4 = range*range (default 4.0, i.e. 2 m), read by one engine function; scripts pass 1.5 and 0.1. Subsystem unknown; noun a guess."
 }
 ```

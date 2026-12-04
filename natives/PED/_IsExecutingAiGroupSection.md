@@ -1,7 +1,7 @@
 ---
 ns: PED
 aliases: ["_IS_AUDIO_GROUP_SLOT_ACTIVE"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _IS_EXECUTING_AI_GROUP_SECTION
 
@@ -23,8 +23,6 @@ BOOL _IS_EXECUTING_AI_GROUP_SECTION(Entity p0, int p1);
  "calls": 144,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "PED::_IS_EXECUTING_AI_GROUP_SECTION",
- "estimate_confidence": "low",
- "estimate_evidence": "Twin of 0x5CA5: resolves the 0x9E92 group handle, section < 4, returns byte +0x27E of section[idx] (stride 0x290, cleared by 0xBD6E); scripts redo a stage when it is false; order keeps it in IsEntityAudio..IsFrontend"
+ "evidence": "0x04BF5770/0x04C077E0 (3/1): resolves 0x9E92 AI group handle, checks sectionIndex<4 and returns section[idx]+0x27E (stride 0x290, twin of _IS_AI_GROUP_SECTION_COMPLETE +0x27C); 144 calls; not RDR3 IS_EVENT_IN_QUEUE."
 }
 ```

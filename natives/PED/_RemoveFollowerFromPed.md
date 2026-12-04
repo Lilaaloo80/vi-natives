@@ -23,8 +23,6 @@ void _REMOVE_FOLLOWER_FROM_PED(Ped p0, Ped p1, BOOL p2, BOOL p3);
  "calls": 100,
  "arg_cells": 6,
  "return_cells": 0,
- "estimate": "PED::_REMOVE_FOLLOWER_FROM_PED",
- "estimate_confidence": "low",
- "estimate_evidence": "needs one ped flagged player (144e238f0); buddy comp (SharedBy29_SetBuddyState) 1439a7210 detaches the other, 142db39b0, group role 0x2000e/0x20010 updates; scripts call (playerPed, ped, 1, 1) unless it is the active switch partner"
+ "evidence": "LOW: inverse of 0xC753: needs one player ped, detaches the other from the player's Buddy component (1439a7210 with both bools) and updates group roles 0x2000E/0x20010; scripts call (player, ped,1,1) unless switch partner; window REMOVE_E..REMOVE_G"
 }
 ```

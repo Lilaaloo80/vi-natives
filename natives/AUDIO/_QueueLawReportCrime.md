@@ -1,6 +1,6 @@
 ---
 ns: AUDIO
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _QUEUE_LAW_REPORT_CRIME
 
@@ -22,8 +22,6 @@ BOOL _QUEUE_LAW_REPORT_CRIME(Hash p0, Ped p1);
  "calls": 7,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "AUDIO::_QUEUE_LAW_REPORT_CRIME",
- "estimate_confidence": "low",
- "estimate_evidence": "145750f80 builds a crime record (type, perpetrator ped), 145b3b830 wraps it as report type 5, 140365c60 posts it to the report queue (lock 14a9fbde8, as the _NOTIFY_LAW_REPORTS pair)"
+ "evidence": "0x04BF7630/0x04C056E0 (3/1): builds crime record (0x145834d60/0x145750f80), wraps as type-5 report (0x145b3b830), queues to law-report lock 0x14a9fbde8 via 0x140365c60; scripts pass crime_robbery/crime_theft_plane/crime_theft_vehicle; not PREPARE_SOUND."
 }
 ```

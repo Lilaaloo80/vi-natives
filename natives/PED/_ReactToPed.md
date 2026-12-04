@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xCB94482DD1E29278
-void _REACT_TO_PED(Entity p0, Entity p1, BOOL p2, BOOL p3);
+void _REACT_TO_PED(Ped p0, Ped p1, BOOL p2, BOOL p3);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ void _REACT_TO_PED(Entity p0, Entity p1, BOOL p2, BOOL p3);
  "calls": 46,
  "arg_cells": 6,
  "return_cells": 0,
- "estimate": "PED::_REACT_TO_PED",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_1444f20f0(ped,ped,bool,bool): both CPed; FUN_1444f2180 builds an event/response id 0x17BEF with 1500/3000 ms windows; scripts call it right before TASK_FLEE_PED or TASK_LEAVE_ANY_VEHICLE against the same ped"
+ "evidence": "LOW: resolves two peds, builds a target descriptor for the second and queues response record 0x17BEF (1500/3000 ms) on the first ped's +0x3b0 list; p3 skips if one is pending; cell 4 unused. Called before TASK_FLEE_PED. Window PLAY_SOUND..REMOVE_BLIP."
 }
 ```

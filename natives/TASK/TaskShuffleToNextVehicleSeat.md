@@ -20,6 +20,7 @@ void TASK_SHUFFLE_TO_NEXT_VEHICLE_SEAT(Ped p0, Vehicle p1, int p2);
  "rva": "0x044C8410",
  "calls": 65,
  "arg_cells": 5,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x7AA80209BDA643EB (TASK_SHUFFLE_TO_NEXT_VEHICLE_SEAT)"
 }
 ```

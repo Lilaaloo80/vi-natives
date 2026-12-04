@@ -26,6 +26,7 @@ ScrHandle START_SHAPE_TEST_BOX(Vector3 p0, Vector3 p1, Vector3 p2, int p3, int p
  "rva": "0x044630A0",
  "calls": 42,
  "arg_cells": 11,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xFE466162C4401D18 (START_SHAPE_TEST_BOX)"
 }
 ```

@@ -19,8 +19,6 @@ void _SET_GLOBAL_ENTITY_LIMIT(int p0);
  "calls": 6,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "MISC::_SET_GLOBAL_ENTITY_LIMIT",
- "estimate_confidence": "low",
- "estimate_evidence": "(int): global 146bce960 = min(n,256), or the default 24 when negative; airportheistarmouredtruck sets 32 after _0xEF835089D65467A5(32) and -1 on cleanup; 0xCFC7 sets the same global to 32/default."
+ "evidence": "LOW: global 146bce960 = min(n,256), 24 when negative; 141a442b0 lets a per-frame counter run up to it before activating (vfunc +0x180). Heist sets 32, cleanup -1; _SET_GLOBAL_RACE_MODE calls the same setter with 32/-1. Noun guessed."
 }
 ```

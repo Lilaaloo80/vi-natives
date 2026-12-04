@@ -23,8 +23,6 @@ BOOL _IS_PED_RIDING_ON_ENTITY(Ped p0, BOOL p1);
  "calls": 3,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "PED::_IS_PED_RIDING_ON_ENTITY",
- "estimate_confidence": "low",
- "estimate_evidence": "Resolves the physical a ped stands on/is attached to via the same helper as IS_PED_ON_SPECIFIC_VEHICLE/IS_PED_STOPPED (+0x234,+0xb30); with the flag, a type-2 object also gets a bounding-box test. Story scripts test a perschar ped with 0."
+ "evidence": "LOW: true when the ped has a ground/attach physical (helper shared with IS_PED_STOPPED, +0x234/+0xb30); with the bool, a type-2 physical also needs the ped inside its bounding box. Window IS_PED_RESPONDING_TO_THREAT..IS_PED_RUNNING_*."
 }
 ```

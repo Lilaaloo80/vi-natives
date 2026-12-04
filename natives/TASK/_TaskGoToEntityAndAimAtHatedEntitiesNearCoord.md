@@ -1,12 +1,12 @@
 ---
 ns: TASK
-confidence: rage.tools exe-behaviour
+confidence: rage.tools iter1-high
 ---
 ## _TASK_GO_TO_ENTITY_AND_AIM_AT_HATED_ENTITIES_NEAR_COORD
 
 ```c
 // 0x2532048ECA2A8720
-void _TASK_GO_TO_ENTITY_AND_AIM_AT_HATED_ENTITIES_NEAR_COORD(Entity p0, Entity p1, Vector3 p2, float p3, float p4, int p5, int p6, Hash p7);
+void _TASK_GO_TO_ENTITY_AND_AIM_AT_HATED_ENTITIES_NEAR_COORD(Ped p0, Entity p1, Vector3 p2, float p3, float p4, int p5, int p6, Hash p7);
 ```
 
 ## Parameters
@@ -26,6 +26,6 @@ void _TASK_GO_TO_ENTITY_AND_AIM_AT_HATED_ENTITIES_NEAR_COORD(Entity p0, Entity p
  "calls": 4,
  "arg_cells": 11,
  "return_cells": 0,
- "evidence": "proved: the handler starts script task 0x58, and the GTA VI parser schema ScriptTaskTypes 0x58 is 0x5D5637FC = case-kept joaat of SCRIPT_TASK_GO_TO_ENTITY_AND_AIM_AT_HATED_ENTITIES_NEAR_COORD. (ped, entity, vector, float, float, int, int, firing pattern) = 11 cells, script task 0x58: GO_TO_COORD_AND_AIM_AT_HATED_ENTITIES_NEAR_COORD is 0x50, ANY_MEANS 0x51, EXTRA_PARAMS 0x52, GO_TO_ENTITY 0x57, so 0x58 is the next GO_TO_ENTITY_* name; scripts pass the target entity, its coords, 2.0, 25.0, 2, 4 and 0xD6FF6D61, the same shape as the 11-cell COORD variant; sorts before TASK_GO_TO_ENTITY_WHI"
+ "evidence": "0x044C6160->0x044e6290: builds goto-entity-and-aim task via SharedBy6_TaskGoToCoordWhileAimingAtCoord and dispatches ScriptTaskTypes[0x58]=0x5D5637FC=joaat(\"SCRIPT_TASK_GO_TO_ENTITY_AND_AIM_AT_HATED_ENTITIES_NEAR_COORD\"); fits 1-span window."
 }
 ```

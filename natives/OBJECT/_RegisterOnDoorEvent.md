@@ -1,12 +1,12 @@
 ---
 ns: OBJECT
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _REGISTER_ON_DOOR_EVENT
 
 ```c
 // 0x8D486C72956C89A0
-void _REGISTER_ON_DOOR_EVENT(Any p0, Any p1);
+void _REGISTER_ON_DOOR_EVENT(int p0, Any p1);
 ```
 
 ## Parameters
@@ -20,8 +20,6 @@ void _REGISTER_ON_DOOR_EVENT(Any p0, Any p1);
  "calls": 49,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "OBJECT::_REGISTER_ON_DOOR_EVENT",
- "estimate_confidence": "low",
- "estimate_evidence": "(door, delegate): same door callback machinery, counter +0x27, list 0x147c229c8; callbacks switch on an event int 0..9; scripts pass _GET_DOOR_FROM_HASH doors."
+ "evidence": "(door, delegate) bumps door count +0x27 and appends to list 0x147c229d0, the list _UNREGISTER_DOOR_EVENT_HANDLER clears; callbacks switch on an event int 0..10. Sorts after 0xF095 (+0x28) and before _REGISTER_ON_DOOR_FLAG_CHANGED (+0x26)."
 }
 ```

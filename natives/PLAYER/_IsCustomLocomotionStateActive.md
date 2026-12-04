@@ -19,8 +19,6 @@ BOOL _IS_CUSTOM_LOCOMOTION_STATE_ACTIVE();
  "calls": 13,
  "arg_cells": 0,
  "return_cells": 1,
- "estimate": "PLAYER::_IS_CUSTOM_LOCOMOTION_STATE_ACTIVE",
- "estimate_confidence": "low",
- "estimate_evidence": "local player ped (DAT_14ab56e38) +0x9c id -> component int property 0xDD068F98 (via the FakeSetPedLocoInjured helper) is any of 1..10; scripts holster the weapon or read the left stick while it holds; which states 1..10 are is unknown"
+ "evidence": "LOW: local player ped int property 0xDD068F98 (also read by _IS_PED_DOING_FORCED_ENTRY when on a vehicle) is any of 1..10; criminalfail holsters the gun while true. Twin 0xC7F3 tests 5/6. IsCore..IsDirection order."
 }
 ```

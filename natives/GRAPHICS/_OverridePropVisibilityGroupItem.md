@@ -1,6 +1,6 @@
 ---
 ns: GRAPHICS
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _OVERRIDE_PROP_VISIBILITY_GROUP_ITEM
 
@@ -21,8 +21,6 @@ void _OVERRIDE_PROP_VISIBILITY_GROUP_ITEM(Hash p0, Hash p1, BOOL p2);
  "calls": 2,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "GRAPHICS::_OVERRIDE_PROP_VISIBILITY_GROUP_ITEM",
- "estimate_confidence": "low",
- "estimate_evidence": "finds the item in the 0x20-byte table DAT_1475289a0, the group via 141616bc0 in DAT_147528990, and sets bit 0 of byte +0x14 of the group's matching 0x18-byte entries; clubtowerblock toggles two items of one group"
+ "evidence": "Finds item in 1475289a0, group via 141616bc0, sets bit0 of +0x14 of the group's 0x18-byte entries for that item, recursing child groups; per-item twin of _OVERRIDE_PROP_VISIBILITY_GROUP (same tables), sorts just before it."
 }
 ```

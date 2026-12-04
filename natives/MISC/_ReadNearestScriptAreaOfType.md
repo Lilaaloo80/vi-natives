@@ -1,13 +1,13 @@
 ---
 ns: MISC
 aliases: ["_QUERY_SCRIPT_AREA_AT_COORDS"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _READ_NEAREST_SCRIPT_AREA_OF_TYPE
 
 ```c
 // 0x10117A64433BD4FA
-BOOL _READ_NEAREST_SCRIPT_AREA_OF_TYPE(Vector3 p0, int p1, Any p2);
+BOOL _READ_NEAREST_SCRIPT_AREA_OF_TYPE(Vector3 p0, int p1, Any* p2);
 ```
 
 ## Parameters
@@ -24,8 +24,6 @@ BOOL _READ_NEAREST_SCRIPT_AREA_OF_TYPE(Vector3 p0, int p1, Any p2);
  "calls": 22,
  "arg_cells": 4,
  "return_cells": 1,
- "estimate": "MISC::_READ_NEAREST_SCRIPT_AREA_OF_TYPE",
- "estimate_confidence": "low",
- "estimate_evidence": "For type < 10 finds the nearest script area at the coords whose extension 0x91 has that type, writes its id (+0x14) and extension data to the out struct and returns true; scripts query types 1, 7, 8 at the player's coords."
+ "evidence": "type<10: area query at coords, nearest area whose extension 0x91 +0x20 == type; writes {id,name hash,0,type} via 1413be3e0 shared with _GET_CURRENT_PLAYER_SCRIPT_AREA_OF_TYPE. QUERY sorts before _QUEUE_*, so READ: _QUEUE_PED_*<x<_REENABLE_*."
 }
 ```

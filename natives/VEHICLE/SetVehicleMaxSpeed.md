@@ -19,8 +19,6 @@ void SET_VEHICLE_MAX_SPEED(Vehicle p0, float p1);
  "rva": "0x04A93D30",
  "calls": 6,
  "arg_cells": 3,
- "return_cells": 0,
- "scripthook_vi_guess": "SET_VEHICLE_MAX_SPEED",
- "scripthook_vi_confidence": "inferred-medium"
+ "return_cells": 0
 }
 ```

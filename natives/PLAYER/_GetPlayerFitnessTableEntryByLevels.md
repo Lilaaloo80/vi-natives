@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x2F989D7004B07C3F
-Any _GET_PLAYER_FITNESS_TABLE_ENTRY_BY_LEVELS(int p0, int p1, int p2, Any* p3);
+Any _GET_PLAYER_FITNESS_TABLE_ENTRY_BY_LEVELS(Hash p0, int p1, int p2, Any* p3);
 ```
 
 ## Parameters
@@ -25,8 +25,6 @@ Any _GET_PLAYER_FITNESS_TABLE_ENTRY_BY_LEVELS(int p0, int p1, int p2, Any* p3);
  "calls": 14,
  "arg_cells": 4,
  "return_cells": 1,
- "estimate": "PLAYER::_GET_PLAYER_FITNESS_TABLE_ENTRY_BY_LEVELS",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_142b312c0 searches another record set of the 0x149E24FD8 character record, default 0x149e24e18; gamemodes, after setting a \"weight\" parameter, writes its int +12 with _SET_CHARACTER_STAT_VALUE(stat 14)"
+ "evidence": "LOW: same +0x5C/+0x60 list of the 0x149E24FD8 record, matched on the int pair +0x10/+0x14; gamemodes calls it after _STAT_HUMAN_ATTRIBUTE_CHANGED('weight') and writes int +12 with _SET_CHARACTER_STAT_VALUE."
 }
 ```

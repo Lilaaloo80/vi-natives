@@ -22,6 +22,7 @@ BOOL IS_PLAYER_TARGETTING_ENTITY(int p0, Entity p1, BOOL p2);
  "rva": "0x045033D0",
  "calls": 7,
  "arg_cells": 4,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x27F89FDC16688A7A (IS_PLAYER_TARGETTING_ENTITY)"
 }
 ```

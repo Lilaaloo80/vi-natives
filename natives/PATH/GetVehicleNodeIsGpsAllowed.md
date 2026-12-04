@@ -20,8 +20,6 @@ BOOL GET_VEHICLE_NODE_IS_GPS_ALLOWED(int p0);
  "rva": "0x0445F510",
  "calls": 1,
  "arg_cells": 1,
- "return_cells": 1,
- "scripthook_vi_guess": "GET_VEHICLE_NODE_IS_GPS_ALLOWED",
- "scripthook_vi_confidence": "inferred-medium"
+ "return_cells": 1
 }
 ```

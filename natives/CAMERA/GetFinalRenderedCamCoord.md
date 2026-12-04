@@ -17,6 +17,7 @@ Vector3 GET_FINAL_RENDERED_CAM_COORD();
  "rva": "0x03CD2F10",
  "calls": 99,
  "arg_cells": 0,
- "return_cells": 2
+ "return_cells": 2,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x5352E025EC2B416F (GET_FINAL_RENDERED_CAM_COORD)"
 }
 ```

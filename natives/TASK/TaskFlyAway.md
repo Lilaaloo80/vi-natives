@@ -19,6 +19,7 @@ void TASK_FLY_AWAY(Ped p0, Ped p1);
  "rva": "0x044C52D0",
  "calls": 2,
  "arg_cells": 4,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xE86A537B5A3C297C (TASK_FLY_AWAY)"
 }
 ```

@@ -1,12 +1,12 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _TRY_GET_LOCATION_DISPLAY_INFO
 
 ```c
 // 0x6C86541175C8A400
-BOOL _TRY_GET_LOCATION_DISPLAY_INFO(int p0, int p1, Any p2);
+BOOL _TRY_GET_LOCATION_DISPLAY_INFO(int p0, int p1, Any* p2);
 ```
 
 ## Parameters
@@ -23,8 +23,6 @@ BOOL _TRY_GET_LOCATION_DISPLAY_INFO(int p0, int p1, Any p2);
  "calls": 4,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "MISC::_TRY_GET_LOCATION_DISPLAY_INFO",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_14450dff0: map 0 of 0x149e24e78 by location hash, then a 0x210-stride sub-table by variant, copies 0x18 bytes (3 cells); scripts pass variant from 0xAD99F2BEBF0B1BA8 (location state) and retry with variant 0."
+ "evidence": "Map 0 of 149e24e78, then a per-state sub-map; copies 3 cells whose +8/+12 are name/description text labels (DOES_TEXT_LABEL_EXIST, _CREATE_LOCALIZED_TEXT). Scripts pass _GET_CONTENT_LOCATION_STATE, retry with 0."
 }
 ```

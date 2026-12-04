@@ -24,6 +24,7 @@ BOOL IS_ENTRY_POINT_FOR_SEAT_CLEAR(Ped p0, Vehicle p1, int p2, BOOL p3, BOOL p4)
  "rva": "0x04A88D10",
  "calls": 55,
  "arg_cells": 7,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x80DDCCB2F4A3EB57 (IS_ENTRY_POINT_FOR_SEAT_CLEAR)"
 }
 ```

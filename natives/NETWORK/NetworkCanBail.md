@@ -17,6 +17,7 @@ int NETWORK_CAN_BAIL();
  "rva": "0x04C148A0",
  "calls": 1,
  "arg_cells": 0,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x580CE4438479CC61 (NETWORK_CAN_BAIL)"
 }
 ```

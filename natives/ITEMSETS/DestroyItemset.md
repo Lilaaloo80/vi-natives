@@ -28,6 +28,7 @@ The code read does not show what happens when the handle is 0 or already destroy
  "rva": "0x03E83B00",
  "calls": 1448,
  "arg_cells": 1,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x712BC69F10549B92 (DESTROY_ITEMSET)"
 }
 ```

@@ -21,6 +21,7 @@ BOOL IS_PED_EVASIVE_DIVING(Ped p0, Any* p1);
  "rva": "0x04BD0360",
  "calls": 6,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x414641C26E105898 (IS_PED_EVASIVE_DIVING)"
 }
 ```

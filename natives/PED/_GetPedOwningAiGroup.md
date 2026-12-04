@@ -1,7 +1,7 @@
 ---
 ns: PED
 aliases: ["_GET_PED_PAIRED_ENTITY"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _GET_PED_OWNING_AI_GROUP
 
@@ -22,8 +22,6 @@ Entity _GET_PED_OWNING_AI_GROUP(Ped p0);
  "calls": 2,
  "arg_cells": 2,
  "return_cells": 2,
- "estimate": "PED::_GET_PED_OWNING_AI_GROUP",
- "estimate_confidence": "low",
- "estimate_evidence": "Scans pool DAT_14aa552d8 (the objects 0x9E92 creates) for a live one whose member list holds the ped and returns its 2-cell handle +0x1C8; scripts pass it to 0x4209 (valid), 0xBD6E and 0xEC9C on PLAYER_PED_ID"
+ "evidence": "Same pool scan as _IS_PED_PART_OF_AI_GROUP (live group whose member list holds the ped) but returns that group's handle +0x1C8; scripts pass it to _ADD_ITEM_TO_AI_GROUP_SECTION; GetAiGroupOfPed would fail the GetNum..GetPlayer window"
 }
 ```

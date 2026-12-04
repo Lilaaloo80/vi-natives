@@ -17,8 +17,6 @@ BOOL IS_GAMEPLAY_HINT_ACTIVE();
  "rva": "0x03CD4300",
  "calls": 6,
  "arg_cells": 0,
- "return_cells": 1,
- "scripthook_vi_guess": "IS_GAMEPLAY_HINT_ACTIVE",
- "scripthook_vi_confidence": "inferred-medium"
+ "return_cells": 1
 }
 ```

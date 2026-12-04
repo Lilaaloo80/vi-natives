@@ -15,6 +15,7 @@ void STOP_PLAYER_TELEPORT();
  "rva": "0x045093D0",
  "calls": 29,
  "arg_cells": 0,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x0858B86146601BE8 (STOP_PLAYER_TELEPORT)"
 }
 ```

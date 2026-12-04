@@ -21,6 +21,7 @@ void STOP_ANIM_TASK(Entity p0, int p1, int p2, float p3);
  "rva": "0x044C41A0",
  "calls": 15,
  "arg_cells": 5,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x97FF36A1D40EA00A (STOP_ANIM_TASK)"
 }
 ```

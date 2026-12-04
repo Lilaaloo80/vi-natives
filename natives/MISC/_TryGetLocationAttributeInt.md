@@ -1,13 +1,13 @@
 ---
 ns: MISC
 aliases: ["_TRY_GET_LOCATION_ATTRIBUTE"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _TRY_GET_LOCATION_ATTRIBUTE_INT
 
 ```c
 // 0xC6396759E4A85D45
-BOOL _TRY_GET_LOCATION_ATTRIBUTE_INT(int p0, int p1, Any* p2);
+BOOL _TRY_GET_LOCATION_ATTRIBUTE_INT(int p0, Hash p1, Any* p2);
 ```
 
 ## Parameters
@@ -24,8 +24,6 @@ BOOL _TRY_GET_LOCATION_ATTRIBUTE_INT(int p0, int p1, Any* p2);
  "calls": 2,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "MISC::_TRY_GET_LOCATION_ATTRIBUTE_INT",
- "estimate_confidence": "low",
- "estimate_evidence": "Store 0x149e25720 via FUN_145ec2f10: binary search by attribute key then by int location id in the table at +int table, 4 bytes; Method_4, also called with key 0xCED85689. Same typed-table layout as the 4-arg instance twins; suffix from width/default."
+ "evidence": "Store *0x149e25720+0x30 table +0x08: bsearch attribute key then int id, writes 4 bytes (also key 0xCED85689) to out, true if found; script Method_4 returns it or default. Int-keyed twin of _TRY_GET_INSTANCE_ATTRIBUTE_*; type order matches rva."
 }
 ```

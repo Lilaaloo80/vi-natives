@@ -1,7 +1,7 @@
 ---
 ns: MISC
 aliases: ["_GET_CURRENT_WEATHER_IS_BLENDING"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _GET_CURRENT_TEMPERATURE_IS_COLD
 
@@ -19,8 +19,6 @@ BOOL _GET_CURRENT_TEMPERATURE_IS_COLD();
  "calls": 18,
  "arg_cells": 0,
  "return_cells": 1,
- "estimate": "MISC::_GET_CURRENT_TEMPERATURE_IS_COLD",
- "estimate_confidence": "low",
- "estimate_evidence": "Returns weather float 14ab49f68 < 0; siblings 8633 (== 0) and 9587 (> 0). Scripts treat (<0 or ==0) with a value < 22 as cool weather and gate ambient lines on it."
+ "evidence": "Leaf: returns weather float 14ab49f68 < 0; twins 0x8633 (== 0, _IS_NORMAL) and 0x9587 (> 0). Scripts gate cool-weather ambient lines on it beside SET_WEATHER_TYPE. Sorts after _GET_CRIME_DISPATCH_TYPE_FOR_PLAYER, Cold<Normal<Warm."
 }
 ```

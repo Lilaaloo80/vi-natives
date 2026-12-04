@@ -21,6 +21,7 @@ BOOL GET_CLOSEST_FIRE_POS(Vector3* p0, Vector3 p1);
  "rva": "0x03C08F80",
  "calls": 23,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xB646FB657F448261 (GET_CLOSEST_FIRE_POS)"
 }
 ```

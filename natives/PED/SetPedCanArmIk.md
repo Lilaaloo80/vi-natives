@@ -19,6 +19,7 @@ void SET_PED_CAN_ARM_IK(Ped p0, BOOL p1);
  "rva": "0x04BD7EF0",
  "calls": 2,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x6C3B4D6D13B4C841 (SET_PED_CAN_ARM_IK)"
 }
 ```

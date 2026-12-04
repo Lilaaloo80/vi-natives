@@ -22,8 +22,6 @@ BOOL _GET_IS_PED_SPOTTED_BY_LAW(Ped p0, int p1);
  "calls": 11,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "LAW::_GET_IS_PED_SPOTTED_BY_LAW",
- "estimate_confidence": "low",
- "estimate_evidence": "(ped, jurisdiction) -> bool: ped law component 14053c150, law record 140081740 -> incident flag +0xb26e bit 2, else further law checks. Exact predicate is a guess."
+ "evidence": "LOW: (ped, jurisdiction from Hash(\"law\")): wanted component; true if global law flag +0xb26e bit2, else dispatch response for jurisdiction has a unit with flag 0x40. Scripts gate on _GET_WANTED_INCIDENT_FOR_PED!=-1 then _SET_MISSION_DISPATCH_ENABLED."
 }
 ```

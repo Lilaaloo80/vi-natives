@@ -20,8 +20,6 @@ void _SET_HORN_WITH_NO_DRIVER(Vehicle p0, BOOL p1);
  "calls": 2,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "VEHICLE::_SET_HORN_WITH_NO_DRIVER",
- "estimate_confidence": "low",
- "estimate_evidence": "(vehicle, bool) -> get-or-add audio component 0x3000a (141991b20) byte +0x3e27 = bool; coppatdown calls it with 1 right after AUDIO.SET_SIREN_WITH_NO_DRIVER(veh, 1)"
+ "evidence": "LOW: get-or-add scripted vehicle component 0x3000a byte +0x3E27 = bool; read only by 1421392c0, a driver-AI (0x30011) check it bypasses. coppatdown sets 1 right after SET_SIREN_WITH_NO_DRIVER. Noun not proven."
 }
 ```

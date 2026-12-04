@@ -22,8 +22,6 @@ BOOL _CLEAR_CURRENT_AUDIO_SETTINGS_FOR_ENTITY(Entity p0);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "AUDIO::_CLEAR_CURRENT_AUDIO_SETTINGS_FOR_ENTITY",
- "estimate_confidence": "low",
- "estimate_evidence": "Resolves the entity's audio entity (emitter or by type) and posts a context-8 clear to its speech items; returns true when an audio entity was found; called on a vehicle after setup."
+ "evidence": "LOW: removes this script's entry (stride 0x18, count +0x5c) from the entity radio emitter's +0x58 override stack, the stack 0xFCBF pushes the 0x121 object onto; true when an audio entity exists. Window ClearConversationLineHistory..ClearDialogueHistory."
 }
 ```

@@ -21,8 +21,6 @@ BOOL _GET_IS_CARRYING_ENTITY(Entity p0);
  "calls": 176,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "ENTITY::_GET_IS_CARRYING_ENTITY",
- "estimate_confidence": "low",
- "estimate_evidence": "Dynamic entity -> carry component (shared with _HAS_ENTITY_TAG/GET_CARRIABLE_FROM_ENTITY) byte +0x134. Scripts call it on PLAYER_PED_ID after hiding weapons and break when false; on true they build an itemset of carried things."
+ "evidence": "LOW: dynamic entity -> ped carry/attachment component (shared with _GET_FIRST_ENTITY_PED_IS_CARRYING) byte +0x134. Scripts test PLAYER_PED_ID, then read the carried entity. Sorts after _GET_IS_CARRIABLE_ENTITY_BLOCKED, before 0xC422."
 }
 ```

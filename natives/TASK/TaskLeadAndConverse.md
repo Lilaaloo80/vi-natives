@@ -1,6 +1,6 @@
 ---
 ns: TASK
-confidence: rage.tools exe-behaviour+list-signature-differs
+confidence: rage.tools hash-proven
 ---
 ## TASK_LEAD_AND_CONVERSE
 
@@ -42,6 +42,6 @@ void TASK_LEAD_AND_CONVERSE(Entity p0, Ped p1, Any* p2, Any p3, Any p4, Any p5, 
  "calls": 89,
  "arg_cells": 26,
  "return_cells": 0,
- "evidence": "(ped, ped, route struct, ...) 26 cells -> FUN_1444e2bf0, script task 0x74 (TASK_KNOCKED_OUT 0x71 < 0x74), calls FUN_144b78800, the task-0xde setter 0xEA9D shares with the converse family; only TASK_LEAD_AND_CONVERSE and TASK_LEAD_HORSE sort here and the target is a ped"
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xAA19711D33C6708C (TASK_LEAD_AND_CONVERSE)"
 }
 ```

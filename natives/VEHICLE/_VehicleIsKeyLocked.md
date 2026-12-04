@@ -21,8 +21,6 @@ BOOL _VEHICLE_IS_KEY_LOCKED(Vehicle p0);
  "calls": 2,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "VEHICLE::_VEHICLE_IS_KEY_LOCKED",
- "estimate_confidence": "low",
- "estimate_evidence": "145e8b2c0: component 1450572a0 byte +0x11 & 0x30 (bits 12/13 of flags +0x10, bit 13 the needs-keys bit); scripts refuse entry/hotwire with a reason code when true."
+ "evidence": "LOW: true when comp 0x12 flags bit 12 or 13 set (the 0xEF71/0xE0EF bits); story000 refuses entry with reason 0x217F22E3 or 18 when true. Noun follows _SET_VEHICLE_NEEDS_KEYS. Window USE_WAYPOINT..VEHICLE_IS_TOW_TRUCK."
 }
 ```

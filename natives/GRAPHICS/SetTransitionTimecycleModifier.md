@@ -19,6 +19,7 @@ void SET_TRANSITION_TIMECYCLE_MODIFIER(int p0, float p1);
  "rva": "0x03C16820",
  "calls": 10,
  "arg_cells": 2,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xFF927A09F481D80C (SET_TRANSITION_TIMECYCLE_MODIFIER)"
 }
 ```

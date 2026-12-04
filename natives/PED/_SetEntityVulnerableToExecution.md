@@ -21,8 +21,6 @@ void _SET_ENTITY_VULNERABLE_TO_EXECUTION(Ped p0, BOOL p1);
  "calls": 19,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "PED::_SET_ENTITY_VULNERABLE_TO_EXECUTION",
- "estimate_confidence": "low",
- "estimate_evidence": "Writes byte +0x41 of the ped's damage-modifier record (created when true, looked up when false); scripts set 1 before _REACTIVATE_PED_HEADSHOT_EXECUTE_SLOWCAM and on peds left at 99 health."
+ "evidence": "LOW: writes byte +0x41 of the ped damage-modifier record (created when TRUE, looked up when FALSE); scripts set 1 near _REACTIVATE_PED_HEADSHOT_EXECUTE_SLOWCAM and on peds left at 99 health; sorts before _SET_FACTION_ENABLED"
 }
 ```

@@ -24,6 +24,7 @@ FireId START_SCRIPT_FIRE(Vector3 p0, float p1, const char* p2, float p3, int p4)
  "rva": "0x03C170A0",
  "calls": 3,
  "arg_cells": 6,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x6B83617E04503888 (START_SCRIPT_FIRE)"
 }
 ```

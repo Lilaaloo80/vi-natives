@@ -21,6 +21,7 @@ void SET_ENTITY_ROTATION(Entity p0, Vector3 p1, int p2, BOOL p3);
  "rva": "0x03C14D00",
  "calls": 665,
  "arg_cells": 6,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x9CC8314DFEDE441E (SET_ENTITY_ROTATION)"
 }
 ```

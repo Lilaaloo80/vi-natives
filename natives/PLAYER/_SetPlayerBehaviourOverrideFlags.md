@@ -20,8 +20,6 @@ void _SET_PLAYER_BEHAVIOUR_OVERRIDE_FLAGS(int p0, BOOL p1);
  "calls": 53,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "PLAYER::_SET_PLAYER_BEHAVIOUR_OVERRIDE_FLAGS",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_144510e30: same local player record byte +4 |= mask or &= ~mask; calls pass masks 1, 2, 4, 8 and clear all four at cleanup; meaning of the flags unknown"
+ "evidence": "LOW: same local-player record byte +4 |= mask or &= ~mask; scripts pass masks 1,2,4,8 during scripted vehicle cams and clear them at cleanup; 0xEB7F zeroes the byte. Flag meanings unknown."
 }
 ```

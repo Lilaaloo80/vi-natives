@@ -19,6 +19,7 @@ void TASK_VEHICLE_AIM_AT_COORD(Ped p0, Vector3 p1);
  "rva": "0x044CBF90",
  "calls": 13,
  "arg_cells": 4,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x447C1E9EF844BC0F (TASK_VEHICLE_AIM_AT_COORD)"
 }
 ```

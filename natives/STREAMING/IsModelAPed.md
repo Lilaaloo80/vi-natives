@@ -20,6 +20,7 @@ BOOL IS_MODEL_A_PED(Hash p0);
  "rva": "0x044604E0",
  "calls": 4,
  "arg_cells": 1,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xC3F09DE9D6D17DDA (IS_MODEL_A_PED)"
 }
 ```

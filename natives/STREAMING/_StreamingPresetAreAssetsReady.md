@@ -18,8 +18,6 @@ BOOL _STREAMING_PRESET_ARE_ASSETS_READY();
  "calls": 4,
  "arg_cells": 0,
  "return_cells": 1,
- "estimate": "STREAMING::_STREAMING_PRESET_ARE_ASSETS_READY",
- "estimate_confidence": "low",
- "estimate_evidence": "14587b2f0: true when preset manager DAT_14875b5a0 has a current preset (+0x58) and its state +0x568 != 8; scripts test it after requesting preset_onthefly_render_characters (0x50A8)"
+ "evidence": "LOW: 14587b2f0: preset manager DAT_14875b5a0 has a current preset (+0x58) and state +0x568 != 8; gamemodes calls it after _STREAMING_PRESET_REQUEST(preset_onthefly_render_characters) to gate _RENDER_CHARACTER. Sorts before _STREAMING_PRESET_DOES_EXIST."
 }
 ```

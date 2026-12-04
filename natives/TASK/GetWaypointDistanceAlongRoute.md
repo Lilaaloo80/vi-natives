@@ -21,6 +21,7 @@ float GET_WAYPOINT_DISTANCE_ALONG_ROUTE(int p0, int p1);
  "rva": "0x04A87A10",
  "calls": 42,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xA5B769058763E497 (GET_WAYPOINT_DISTANCE_ALONG_ROUTE)"
 }
 ```

@@ -19,6 +19,7 @@ void SET_PLAYER_TARGETING_MODE(int p0, BOOL p1);
  "rva": "0x04508580",
  "calls": 3,
  "arg_cells": 2,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xD66A941F401E7302 (SET_PLAYER_TARGETING_MODE)"
 }
 ```

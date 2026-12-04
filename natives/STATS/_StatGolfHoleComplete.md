@@ -1,12 +1,12 @@
 ---
 ns: STATS
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _STAT_GOLF_HOLE_COMPLETE
 
 ```c
 // 0x27AE1A7DF77AC763
-void _STAT_GOLF_HOLE_COMPLETE(int p0, int p1, BOOL p2, int p3, int p4, int p5);
+void _STAT_GOLF_HOLE_COMPLETE(Hash p0, Hash p1, BOOL p2, int p3, int p4, int p5);
 ```
 
 ## Parameters
@@ -24,8 +24,6 @@ void _STAT_GOLF_HOLE_COMPLETE(int p0, int p1, BOOL p2, int p3, int p4, int p5);
  "calls": 1,
  "arg_cells": 6,
  "return_cells": 0,
- "estimate": "STATS::_STAT_GOLF_HOLE_COMPLETE",
- "estimate_confidence": "low",
- "estimate_evidence": "Posts message 0xb6 (143333af0) with a final flag 1; golf program 0x9EDAAB12 picks the hole hash from an 18-case switch and sets the hole's completed bit after the call"
+ "evidence": "Posts golf hole message 0xb6 with final flag 1; golf program passes the hole hash from an 18-case switch, strokes f_1CC, then sets the hole's completed bit. Twin of _STAT_GOLF_STROKES_FOR_HOLE (same message, flag 0). Sorts FISH_WEIGHED<x<ROUND"
 }
 ```

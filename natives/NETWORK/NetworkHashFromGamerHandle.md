@@ -20,6 +20,7 @@ Hash NETWORK_HASH_FROM_GAMER_HANDLE(Any* p0);
  "rva": "0x04C14F30",
  "calls": 43,
  "arg_cells": 1,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x58575AC3CF2CA8EC (NETWORK_HASH_FROM_GAMER_HANDLE)"
 }
 ```

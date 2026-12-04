@@ -21,6 +21,7 @@ void SET_MOUNTED_WEAPON_TARGET(Ped p0, Ped p1, Vehicle p2, Vector3 p3);
  "rva": "0x04BF8D10",
  "calls": 47,
  "arg_cells": 8,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xCCD892192C6D2BB9 (SET_MOUNTED_WEAPON_TARGET)"
 }
 ```

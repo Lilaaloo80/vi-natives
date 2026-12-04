@@ -15,6 +15,7 @@ void CLEAR_OVERRIDE_WEATHER();
  "rva": "0x03E830B0",
  "calls": 18,
  "arg_cells": 0,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x80A398F16FFE3CC3 (CLEAR_OVERRIDE_WEATHER)"
 }
 ```

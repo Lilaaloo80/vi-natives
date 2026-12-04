@@ -1,7 +1,7 @@
 ---
 ns: PED
 aliases: ["_CREATE_AI_GROUP"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _CREATE_EMPTY_AI_GROUP
 
@@ -19,8 +19,6 @@ Entity _CREATE_EMPTY_AI_GROUP();
  "calls": 433,
  "arg_cells": 0,
  "return_cells": 2,
- "estimate": "PED::_CREATE_EMPTY_AI_GROUP",
- "estimate_confidence": "low",
- "estimate_evidence": "Allocates a 0x1F0 object from its pool, constructs it, registers it with the running script and returns a 2-cell handle; scripts then add PLAYER_PED_ID at index 0 (0x4ADB) and reset section 0 (0xBD6E)."
+ "evidence": "Allocates an object from pool 0x14aa552d8 (the AI-group pool of _ADD_MEMBER_TO_AI_GROUP/_IS_PED_PART_OF_AI_GROUP), registers it with the script, returns a 2-cell handle; scripts then _ADD_MEMBER_TO_AI_GROUP(h,0,PLAYER_PED_ID); CreateAi fails window"
 }
 ```

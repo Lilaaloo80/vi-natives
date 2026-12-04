@@ -18,6 +18,7 @@ void STOP_GAMEPLAY_CAM_SHAKING(BOOL p0);
  "rva": "0x03CD9380",
  "calls": 69,
  "arg_cells": 1,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xE0DE43D290FB65F9 (STOP_GAMEPLAY_CAM_SHAKING)"
 }
 ```

@@ -19,8 +19,6 @@ void _DISCARD_CRIMES_OF_PED(Ped p0);
  "calls": 92,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "LAW::_DISCARD_CRIMES_OF_PED",
- "estimate_confidence": "low",
- "estimate_evidence": "resolves ped, resets its law component (stamps game time, 0x141abea90), then calls 0x141abe910(manager, ped) for every manager in 0x14ab767f0; scripts call it right after CLEAR_PLAYER_WANTED_LEVEL and before _SET_CUSTOM_LAW_DISPATCH_RESPONSE"
+ "evidence": "LOW: (ped) resets the ped law component (helper shared with CLEAR_PLAYER_WANTED_LEVEL) then 141abe910(site, ped) on every robbery site 0x14ab767f0 (drops ped, posts 0x11F803DE); scripts call it after CLEAR_PLAYER_WANTED_LEVEL; window Disable..DoesItem."
 }
 ```

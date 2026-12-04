@@ -24,6 +24,7 @@ void TASK_CLIMB_LADDER(Ped p0, float p1, BOOL p2, BOOL p3, float p4, BOOL p5, Ve
  "rva": "0x044C4690",
  "calls": 2,
  "arg_cells": 9,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xB6C987F9285A3814 (TASK_CLIMB_LADDER)"
 }
 ```

@@ -1,6 +1,6 @@
 ---
 ns: ENTITY
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _SET_ENTITY_INTERACTION_TYPE
 
@@ -21,8 +21,6 @@ void _SET_ENTITY_INTERACTION_TYPE(Entity p0, int p1, Hash p2);
  "calls": 52,
  "arg_cells": 4,
  "return_cells": 0,
- "estimate": "ENTITY::_SET_ENTITY_INTERACTION_TYPE",
- "estimate_confidence": "low",
- "estimate_evidence": "Dynamic entity, slot<4: stores a hash at +0x188+slot*4 of component 0x22 (0 clears); called right after PLAYER::_REGISTER_ENTITY_INTERACTION and with _SET_ENTITY_CARRYING_FLAG, slots 0..2."
+ "evidence": "slot<4: hash +0x188+slot*4 of interaction comp 0x22 (0 clears) - the field _CLEAR_ENTITY_INTERACTION_SLOT_TYPE zeroes, its setter twin; 52 calls after _REGISTER_ENTITY_INTERACTION; sorts TRIGGER_DISTANCE..VARIANT_ENABLED."
 }
 ```

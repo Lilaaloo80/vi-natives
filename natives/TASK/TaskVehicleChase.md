@@ -20,6 +20,7 @@ void TASK_VEHICLE_CHASE(Ped p0, Entity p1, int p2);
  "rva": "0x044C8F40",
  "calls": 71,
  "arg_cells": 5,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x3C08A8E30363B353 (TASK_VEHICLE_CHASE)"
 }
 ```

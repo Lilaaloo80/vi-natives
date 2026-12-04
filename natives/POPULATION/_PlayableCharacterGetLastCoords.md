@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x42FA75E5B4CCD887
-Entity _PLAYABLE_CHARACTER_GET_LAST_COORDS(Any p0);
+Vector3 _PLAYABLE_CHARACTER_GET_LAST_COORDS(Any* p0);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ Entity _PLAYABLE_CHARACTER_GET_LAST_COORDS(Any p0);
  "calls": 1,
  "arg_cells": 1,
  "return_cells": 2,
- "estimate": "POPULATION::_PLAYABLE_CHARACTER_GET_LAST_COORDS",
- "estimate_confidence": "low",
- "estimate_evidence": "pop manager DAT_14a4b9c50: returns vec +0x270 (slot 1) and writes +0x2a4 to the out arg; 0x09A6 is the slot-0 twin (+0x260/+0x2a0); story000 partner placement"
+ "evidence": "LOW: placement manager DAT_14a4b9c50 slot 1 (facing slot of 0x306A/0xBAC8): returns vec +0x270, writes int +0x2a4 to out; slot-1 twin of 0x09A6. story000 partner placement. Prefix kept, must sort before POPULATION_*."
 }
 ```

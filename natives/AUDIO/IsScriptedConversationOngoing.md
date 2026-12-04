@@ -22,9 +22,6 @@ BOOL IS_SCRIPTED_CONVERSATION_ONGOING(int conversation);
  "calls": 1318,
  "arg_cells": 1,
  "return_cells": 1,
- "evidence": "144c06360: conversation lookup, flag +0x218 bit 4 and state +0x19c == 7; sole official name in the window LOADED<x<PLAYING; 1318 script calls gating restart/pause of conversations (GTA V version takes no arg)",
- "estimate": "AUDIO::_IS_SCRIPTED_CONVERSION_ONGOING",
- "estimate_confidence": "medium",
- "estimate_evidence": "order-audit: local: odd one out among IS_PED_TRYING_TO_ENTER_A_LOCKED_VEHICLE < IS_RADIO_RETUNING < IS_SCRIPTED_CONVERSATION_CREATED < IS_SCRIPTED_CONVERSATION_LOADED < IS_SCRIPTED_CONVERSION_ONGOING < IS_SCRIPTED_CONVERSATION_PLAYING < IS_SCRIPTED_SPEECH_PLAYING < IS_VEHICLE_RADIO_ON < IS_TRANSPORT_SEAT_OCCUPIED; "
+ "evidence": "144c06360: conversation lookup, flag +0x218 bit 4 and state +0x19c == 7; sole official name in the window LOADED<x<PLAYING; 1318 script calls gating restart/pause of conversations (GTA V version takes no arg) [RDR2 same native: _IS_SCRIPTED_CONVERSION_ONGOING] [RDR2 same native: _IS_SCRIPTED_CONVERSION_ONGOING] [RDR2 s"
 }
 ```

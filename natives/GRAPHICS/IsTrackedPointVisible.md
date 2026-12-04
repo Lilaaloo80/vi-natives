@@ -20,6 +20,7 @@ BOOL IS_TRACKED_POINT_VISIBLE(int p0);
  "rva": "0x03C0F3F0",
  "calls": 166,
  "arg_cells": 1,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xCBB056BA159FB48D (IS_TRACKED_POINT_VISIBLE)"
 }
 ```

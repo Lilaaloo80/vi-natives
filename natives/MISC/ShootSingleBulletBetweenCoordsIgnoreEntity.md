@@ -28,6 +28,7 @@ void SHOOT_SINGLE_BULLET_BETWEEN_COORDS_IGNORE_ENTITY(Vector3 p0, Vector3 p1, in
  "rva": "0x03E843B0",
  "calls": 1,
  "arg_cells": 16,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xE3A7742E0B7A2F8B (SHOOT_SINGLE_BULLET_BETWEEN_COORDS_IGNORE_ENTITY)"
 }
 ```

@@ -22,8 +22,6 @@ BOOL _HAS_SEAT_FREE_IN_VEHICLE(Vehicle p0, BOOL p1);
  "calls": 4,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "VEHICLE::_HAS_SEAT_FREE_IN_VEHICLE",
- "estimate_confidence": "low",
- "estimate_evidence": "seat count from layout (144eb3780, 144db6280), true when a seat passes 143847520 and (unless the bool) 1413f8170; scripts fall back to another seat before TASK_ENTER_VEHICLE when false"
+ "evidence": "LOW: loops layout seats (144eb3780); true if a seat has seat-info +0x30 bit15 and, unless the bool, not +0x34 bit7. No occupant test seen, so 'free' may mean usable. Armoured truck falls back to entry point 7/8 when false."
 }
 ```

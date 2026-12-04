@@ -20,6 +20,7 @@ BOOL DOES_PARTICLE_FX_LOOPED_EXIST(int p0);
  "rva": "0x03C07810",
  "calls": 220,
  "arg_cells": 1,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x9DD5AFF561E88F2A (DOES_PARTICLE_FX_LOOPED_EXIST)"
 }
 ```

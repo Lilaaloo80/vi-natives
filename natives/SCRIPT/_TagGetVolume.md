@@ -22,8 +22,6 @@ int _TAG_GET_VOLUME(Hash p0);
  "calls": 15907,
  "arg_cells": 1,
  "return_cells": 1,
- "evidence": "FUN_1419b3170 -> FUN_1419b3310: name map at mgr+0x13050 -> index -> FUN_141fbcec0 int handle; results go to GET_VOLUME_COORDS, _CLEAR_VOLUME_AREA, IS_POINT_IN_VOLUME (15.9k calls)",
- "scripthook_vi_guess": "VI_GET_SCRIPT_INDEX_BY_NAME",
- "scripthook_vi_confidence": "verified-descriptive"
+ "evidence": "FUN_1419b3170 -> FUN_1419b3310: name map at mgr+0x13050 -> index -> FUN_141fbcec0 int handle; results go to GET_VOLUME_COORDS, _CLEAR_VOLUME_AREA, IS_POINT_IN_VOLUME (15.9k calls)"
 }
 ```

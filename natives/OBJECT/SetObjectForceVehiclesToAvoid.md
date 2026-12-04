@@ -19,6 +19,7 @@ void SET_OBJECT_FORCE_VEHICLES_TO_AVOID(Object p0, BOOL p1);
  "rva": "0x04C17250",
  "calls": 1,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x77F33F2CCF64B3AA (SET_OBJECT_FORCE_VEHICLES_TO_AVOID)"
 }
 ```

@@ -16,8 +16,6 @@ void _CLEAR_ACTIVE_SCENE_AUDIO();
  "calls": 5,
  "arg_cells": 0,
  "return_cells": 0,
- "estimate": "AUDIO::_CLEAR_ACTIVE_SCENE_AUDIO",
- "estimate_confidence": "low",
- "estimate_evidence": "no args -> 1457f5a00: DAT_14aaf3d1c = 0 and clears the four maps 0x14aaf3d20/da0/e20 and the buffers at 0x14aaf3ec0..f08 that 0x19DE's hash gates; storyhubs calls it right after STOP_ALL_SCRIPTED_CONVERSIONS, moneyescort in cleanup."
+ "evidence": "LOW: zeroes DAT_14aaf3d1c (set by 0x19DE) and clears slot maps 0x14aaf3d20/da0/e20 and buffers 0x14aaf3ec0..f08; storyhubs calls it after _STOP_ALL_SCRIPTED_CONVERSIONS, moneyescort in cleanup."
 }
 ```

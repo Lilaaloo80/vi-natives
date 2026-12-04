@@ -28,6 +28,7 @@ void TASK_PUT_PED_DIRECTLY_INTO_COVER(Ped p0, Vector3 p1, int p2, BOOL p3, float
  "rva": "0x044C7CF0",
  "calls": 46,
  "arg_cells": 13,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x4172393E6BE1FECE (TASK_PUT_PED_DIRECTLY_INTO_COVER)"
 }
 ```

@@ -25,6 +25,7 @@ BOOL GET_NTH_CLOSEST_VEHICLE_NODE_FAVOUR_DIRECTION(Vector3 p0, Vector3 p1, int p
  "rva": "0x0445E470",
  "calls": 6,
  "arg_cells": 9,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x2FAC235A6062F14A (GET_NTH_CLOSEST_VEHICLE_NODE_FAVOUR_DIRECTION)"
 }
 ```

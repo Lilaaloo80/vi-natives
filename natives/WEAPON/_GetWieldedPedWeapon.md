@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x16960EE3286DA07D
-int _GET_WIELDED_PED_WEAPON(Ped p0, BOOL p1);
+Hash _GET_WIELDED_PED_WEAPON(Ped p0, BOOL p1);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ int _GET_WIELDED_PED_WEAPON(Ped p0, BOOL p1);
  "calls": 1,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "WEAPON::_GET_WIELDED_PED_WEAPON",
- "estimate_confidence": "low",
- "estimate_evidence": "CPed + filter struct (bool at +6) -> 142565fb0/141323950 (shared with GET_BEST_PED_WEAPON) picks an inventory entry, returns entry +0x78 -> +0x20 weapon hash; story000 stores it for a perschar ped"
+ "evidence": "LOW: 3/1. Fills a weapon filter (bool at +6 = p1) and runs the GET_BEST_PED_WEAPON chooser 141323950; returns entry +0x78->+0x20 weapon hash or 0. story000 stores it for a perschar ped. Window GET_WEAPONTYPE_GROUP..GIVE_LOADOUT_TO_PED; noun guessed."
 }
 ```

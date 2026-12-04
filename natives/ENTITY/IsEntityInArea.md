@@ -25,6 +25,7 @@ BOOL IS_ENTITY_IN_AREA(Entity p0, Vector3 p1, Vector3 p2, BOOL p3, BOOL p4, int 
  "rva": "0x03C0DF30",
  "calls": 1,
  "arg_cells": 9,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x0C2634C40A16193E (IS_ENTITY_IN_AREA)"
 }
 ```

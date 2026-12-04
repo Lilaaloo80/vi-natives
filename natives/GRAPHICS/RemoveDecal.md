@@ -18,6 +18,7 @@ void REMOVE_DECAL(int p0);
  "rva": "0x03C10C00",
  "calls": 9,
  "arg_cells": 1,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x49A720552EB0BB88 (REMOVE_DECAL)"
 }
 ```

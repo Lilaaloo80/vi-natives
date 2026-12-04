@@ -1,13 +1,13 @@
 ---
 ns: MISC
 aliases: ["_CLEAR_FACTION_RETALIATION"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _CLEAR_RETALIATION_FOR_FACTION
 
 ```c
 // 0x22F9E65651D3EEE8
-void _CLEAR_RETALIATION_FOR_FACTION(int p0);
+void _CLEAR_RETALIATION_FOR_FACTION(Hash p0);
 ```
 
 ## Parameters
@@ -20,8 +20,6 @@ void _CLEAR_RETALIATION_FOR_FACTION(int p0);
  "calls": 9,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "MISC::_CLEAR_RETALIATION_FOR_FACTION",
- "estimate_confidence": "low",
- "estimate_evidence": "(faction hash): zeroes +4/+8/+0xc of the faction's compound-manager record when set and posts event 0x228(1, faction). Driveby and vehicle hit-squad scripts call it with \"san4san\"/0x15EC0179 when the attack ends."
+ "evidence": "0x03C064D0->0x03c36020 zeroes +4/+8/+0xc of faction record (shared w/ _SET_FOUND_FACTION_TIME_CLEARED) and posts event 0x228(1,faction,0); drivebyplayer/hopoutambush pass Hash(\"san4san\"). Not CLEAR_POPSCHEDULE_OVERRIDE_VEHICLE_MODEL; fits CLEAR_ENTITY..CLEAR_TIMECYCLE win."
 }
 ```

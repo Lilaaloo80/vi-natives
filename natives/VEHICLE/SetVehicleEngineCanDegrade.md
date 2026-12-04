@@ -19,6 +19,7 @@ void SET_VEHICLE_ENGINE_CAN_DEGRADE(Vehicle p0, BOOL p1);
  "rva": "0x04A930A0",
  "calls": 37,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x48E4C137A71C2688 (SET_VEHICLE_ENGINE_CAN_DEGRADE)"
 }
 ```

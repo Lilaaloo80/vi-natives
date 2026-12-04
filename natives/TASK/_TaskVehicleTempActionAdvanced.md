@@ -1,12 +1,12 @@
 ---
 ns: TASK
-confidence: rage.tools exe-behaviour-medium
+confidence: rage.tools iter1-high
 ---
 ## _TASK_VEHICLE_TEMP_ACTION_ADVANCED
 
 ```c
 // 0x393BD1B3CEC6C703
-void _TASK_VEHICLE_TEMP_ACTION_ADVANCED(Entity p0, Entity p1, int p2, int p3, BOOL p4, BOOL p5);
+void _TASK_VEHICLE_TEMP_ACTION_ADVANCED(Ped p0, Vehicle p1, int p2, int p3, BOOL p4, BOOL p5);
 ```
 
 ## Parameters
@@ -24,6 +24,6 @@ void _TASK_VEHICLE_TEMP_ACTION_ADVANCED(Entity p0, Entity p1, int p2, int p3, BO
  "calls": 14,
  "arg_cells": 8,
  "return_cells": 0,
- "evidence": "(ped, vehicle, action, time, bool, bool) -> FUN_1444d6470 -> FUN_1444d6230, the builder TASK_VEHICLE_TEMP_ACTION reaches through FUN_1444d61f0 with both bools false (script task 0xdb); scripts pass actions 4/5 and 3000 ms; sorts just before TASK_VEHICLE_TEMP_ACTION"
+ "evidence": "0x044CA330->FUN_1444d6470->SharedBy3_TaskVehicleTempAction with ScriptTaskTypes[0xdb]=SCRIPT_TASK_VEHICLE_TEMP_ACTION; exposes task+0x128 flag bits 0/1 that TASK_VEHICLE_TEMP_ACTION hardcodes 0; airportheistarmouredtruck.cs passes (ped,veh,6,3000,1,1); fits window."
 }
 ```

@@ -1,12 +1,12 @@
 ---
 ns: SCRIPT
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _TRIGGER_ROBBERY_ALERT_PEDS
 
 ```c
 // 0x7D3B78487CB9A23B
-void _TRIGGER_ROBBERY_ALERT_PEDS(Hash p0, Any p1);
+void _TRIGGER_ROBBERY_ALERT_PEDS(Hash p0, Any* p1);
 ```
 
 ## Parameters
@@ -20,8 +20,6 @@ void _TRIGGER_ROBBERY_ALERT_PEDS(Hash p0, Any p1);
  "calls": 52,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "SCRIPT::_TRIGGER_ROBBERY_ALERT_PEDS",
- "estimate_confidence": "low",
- "estimate_evidence": "site by hash in DAT_14ab76980, copies a script array of ped refs onto the site; scripts pass [PLAYER_PED_ID] before TASK_COMBAT_PED/rel group enemy, i.e. the site turns on those peds"
+ "evidence": "Job 14446aeb0: site by hash in DAT_14ab76980, sets site state to 2 (twin _TRIGGER_ROBBERY_CALM_PEDS sets 1), then 142dfe7c0(site,ped) for each listed ped or every site entity; robbery scripts pass [PLAYER_PED_ID]. lo_only window."
 }
 ```

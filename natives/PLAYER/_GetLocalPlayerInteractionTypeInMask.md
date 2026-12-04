@@ -1,7 +1,7 @@
 ---
 ns: PLAYER
 aliases: ["_GET_LOCAL_PLAYER_IS_USING_ANY_ACTION_IN_MASK"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _GET_LOCAL_PLAYER_INTERACTION_TYPE_IN_MASK
 
@@ -22,8 +22,6 @@ BOOL _GET_LOCAL_PLAYER_INTERACTION_TYPE_IN_MASK(int p0);
  "calls": 1,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "PLAYER::_GET_LOCAL_PLAYER_INTERACTION_TYPE_IN_MASK",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_144517ad0 tests six hashes (bits 1..0x20) in the action library set +0xBF4/+0xBF8 via FUN_140bc3240 (entry +0x24 == hash, vtable +0x4A8 active); script passes mask 63 and bails out when true"
+ "evidence": "Bits 1..0x20 of mask each select one of six action hashes; true if that action in the local player's action set (+0xBF4/+0xBF8) is active (vtable +0x4A8). Script passes 63 and bails when true. Noun inferred."
 }
 ```

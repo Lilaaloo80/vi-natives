@@ -20,6 +20,7 @@ void SET_ATTRIBUTE_BASE_RANK(Ped p0, int p1, int p2);
  "rva": "0x04BF8600",
  "calls": 4,
  "arg_cells": 4,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x5DA12E025D47D4E5 (SET_ATTRIBUTE_BASE_RANK)"
 }
 ```

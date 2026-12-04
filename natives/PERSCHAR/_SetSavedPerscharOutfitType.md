@@ -44,8 +44,6 @@ SetSavedPerscharOutfitType(perschar, outfit, 0xCBE62F7C)
  "calls": 5,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "PERSCHAR::_SET_SAVED_PERSCHAR_OUTFIT_TYPE",
- "estimate_confidence": "low",
- "estimate_evidence": "Same perschar/outfit lookup as 0x5DEA but writes entry+0x8; scripts reset it to 0 after re-requesting the outfit collection with _SET_HANDLE_OF_PERSCHAR_OUTFIT. Field meaning unknown."
+ "evidence": "LOW: same perschar/outfit lookup as 0x5DEA but writes entry +0x8; scripts zero it right after re-requesting the outfit collection. Must sort after 0x5DEA and before _SET_SCRIPTED_ENVIRONMENT_*. Field meaning guessed."
 }
 ```

@@ -21,6 +21,7 @@ void TASK_PERFORM_SEQUENCE_FROM_PROGRESS(Ped p0, int p1, int p2, int p3);
  "rva": "0x044C7790",
  "calls": 2,
  "arg_cells": 5,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x89221B16730234F0 (TASK_PERFORM_SEQUENCE_FROM_PROGRESS)"
 }
 ```

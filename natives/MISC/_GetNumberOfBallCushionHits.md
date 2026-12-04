@@ -1,13 +1,13 @@
 ---
 ns: MISC
 aliases: ["GET_PERSCHAR_ITEM_HASH"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _GET_NUMBER_OF_BALL_CUSHION_HITS
 
 ```c
 // 0x8BAC713CC3A0E4B8
-Hash _GET_NUMBER_OF_BALL_CUSHION_HITS(int p0, int p1);
+int _GET_NUMBER_OF_BALL_CUSHION_HITS(int p0, int p1);
 ```
 
 ## Parameters
@@ -23,8 +23,6 @@ Hash _GET_NUMBER_OF_BALL_CUSHION_HITS(int p0, int p1);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "MISC::_GET_NUMBER_OF_BALL_CUSHION_HITS",
- "estimate_confidence": "low",
- "estimate_evidence": "pool manager 0x149dc5d20 (shared with _SET_POOL_BALL_POSITION): per-ball record (stride 0xbb90), filters contact events (0x90 each) and counts zero contact lanes over all events; script counts balls with a non-zero result (rail rule)."
+ "evidence": "Pool manager 149dc5d20, per-ball record stride 0xbb90: filters contact events (0x90 each) and counts zero contact lanes over all; script counts balls with result>0 (break rail rule). Siblings _GET_BALLS_HIT_FIRST_BY_BALL, _GET_BALL_FIRST_CONTACT_EVENT."
 }
 ```

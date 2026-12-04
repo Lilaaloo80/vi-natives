@@ -1,13 +1,13 @@
 ---
 ns: UIEVENTS
 aliases: ["_REQUEST_UI_VIDEO"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _EVENTS_UI_LOAD_ASSET
 
 ```c
 // 0x1F7F71FFDCAB856A
-BOOL _EVENTS_UI_LOAD_ASSET(int p0);
+BOOL _EVENTS_UI_LOAD_ASSET(Hash p0);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ BOOL _EVENTS_UI_LOAD_ASSET(int p0);
  "calls": 2,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "UIEVENTS::_EVENTS_UI_LOAD_ASSET",
- "estimate_confidence": "low",
- "estimate_evidence": "(hash) -> bool: 1444d1550 on the UI asset manager (1422d3380, sibling of the EVENTS_UI getter 1422d3360) creates the hash entry when missing and returns whether it is loaded; scripts poll it until true, then 0x9083, release with 0xD4B7. Sort window forces EVENTS_UI_."
+ "evidence": "UI asset manager 1422d3380 (shared only with _UI_IS_ASSET_READY/0xD4B7): finds or creates the hash entry, adds the calling thread's ref, true unless the hash is invalid; scripts then poll 0x9083 and release with 0xD4B7. Window forces EventsUiIs<x<EventsUiN."
 }
 ```

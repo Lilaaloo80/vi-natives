@@ -1,7 +1,7 @@
 ---
 ns: STATS
 aliases: ["_STATS_SET_DEBUG_ENABLED"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-stub
 ---
 ## _STAT_SET_GOAL_CONTEXT_ACTIVE
 
@@ -20,8 +20,6 @@ void _STAT_SET_GOAL_CONTEXT_ACTIVE(BOOL p0);
  "calls": 7,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "STATS::_STAT_SET_GOAL_CONTEXT_ACTIVE",
- "estimate_confidence": "low",
- "estimate_evidence": "stub: handler only takes and releases the script lock (body compiled out in retail, likely debug); shared.cs calls it with 1 and 0 around goal-context code; name is a placeholder"
+ "evidence": "Stub: handler only takes and releases the script lock; shared.cs calls it with 0 and 1 beside _REGISTER_GOAL_CONTEXT_CALLBACKS. Window STAT_SET_CHEAT_IS_ACTIVE..STOP_PLAYER_SWITCH, before _STATS_ACTIVITY_CANCEL; noun a placeholder."
 }
 ```

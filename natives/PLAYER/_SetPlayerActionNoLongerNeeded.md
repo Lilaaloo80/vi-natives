@@ -1,6 +1,6 @@
 ---
 ns: PLAYER
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _SET_PLAYER_ACTION_NO_LONGER_NEEDED
 
@@ -19,8 +19,6 @@ void _SET_PLAYER_ACTION_NO_LONGER_NEEDED(int p0);
  "calls": 3,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "PLAYER::_SET_PLAYER_ACTION_NO_LONGER_NEEDED",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_144511890 sets byte +0x94c = 1 on the class-0xD5CBB7E8 action, one way; scripts call it when a minigame interaction finishes, after IS_PLAYER_CONTROL_ON on the handle"
+ "evidence": "One-way: sets byte +0x94c=1 on the class-0xD5CBB7E8 action. Scripts call it when a minigame interaction finishes, after IS_PLAYER_CONTROL_ON on the handle. Between LABEL_FOR_HASH and PAUSED."
 }
 ```

@@ -1,13 +1,13 @@
 ---
 ns: MISC
 aliases: ["_SET_ATTACK_FLAG_OF_COMPOUND"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _SET_ATTRIBUTE_FLAG_OF_COMPOUND
 
 ```c
 // 0xE34666972583A6E1
-void _SET_ATTRIBUTE_FLAG_OF_COMPOUND(int p0, int p1, BOOL p2);
+void _SET_ATTRIBUTE_FLAG_OF_COMPOUND(Hash p0, int p1, BOOL p2);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ void _SET_ATTRIBUTE_FLAG_OF_COMPOUND(int p0, int p1, BOOL p2);
  "calls": 7,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "MISC::_SET_ATTRIBUTE_FLAG_OF_COMPOUND",
- "estimate_confidence": "low",
- "estimate_evidence": "(hash, bit, BOOL): FUN_142afa5f0 finds the compound record by hash and sets/clears bit `flag` of the bitset at +0x24 (same record as the compound setters); 0x36E7F7BD sets flag 6 on enter and clears it on exit."
+ "evidence": "Compound record (142afa5f0) bitset +0x24: sets/clears bit flag; the same word _CLEAR_COMPOUND_EVENT_FLAGS zeroes. Script sets flag 6 on enter, clears on exit. Window/neighbours force SetAt[m..]..SetBeing; noun inferred."
 }
 ```

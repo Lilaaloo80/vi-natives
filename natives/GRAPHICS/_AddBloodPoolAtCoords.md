@@ -21,6 +21,6 @@ void _ADD_BLOOD_POOL_AT_COORDS(Vector3 p0, BOOL p1);
  "calls": 6,
  "arg_cells": 3,
  "return_cells": 0,
- "evidence": "Default-params blood pool at coords via the shared adder 1457c46d0; scripts pass GET_PED_BONE_COORDS. Plain ADD_BLOOD_POOL is a prefix of ADD_BLOOD_POOLS_FOR_PED and would sort after it, but this handler lies before it"
+ "evidence": "Default-params blood pool at coords via the shared adder 1457c46d0; scripts pass GET_PED_BONE_COORDS. Plain ADD_BLOOD_POOL is a prefix of ADD_BLOOD_POOLS_FOR_PED and would sort after it, but this handler lies before it [RDR2 same native: _ADD_BLOOD_POOL] [RDR2 same native: _ADD_BLOOD_POOL] [RDR2 same native: _ADD_BLOOD"
 }
 ```

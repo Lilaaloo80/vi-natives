@@ -27,6 +27,7 @@ void APPLY_FORCE_TO_ENTITY(Entity p0, int p1, Vector3 p2, Vector3 p3, int p4, BO
  "rva": "0x03C05850",
  "calls": 33,
  "arg_cells": 13,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xF15E8F5D333F09C4 (APPLY_FORCE_TO_ENTITY)"
 }
 ```

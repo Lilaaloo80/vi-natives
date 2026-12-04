@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x971B9E922E84EFBD
-void _SET_UI_STATE_COLOUR(int p0);
+void _SET_UI_STATE_COLOUR(Hash p0);
 ```
 
 ## Parameters
@@ -20,8 +20,6 @@ void _SET_UI_STATE_COLOUR(int p0);
  "calls": 4,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "HUD::_SET_UI_STATE_COLOUR",
- "estimate_confidence": "low",
- "estimate_evidence": "(hash) stored at DAT_14ab73228+0x312c; shared.cs passes Hash(\"red\")/\"white\"/\"gray\" from the incident state switch; same struct as BCE5 (+0x3128) and A620 (+0x311c); noun guessed"
+ "evidence": "LOW: stores the hash at 14ab73228+0x312c beside BCE5 (+0x3128) and A620 (+0x311c); shared.cs passes Hash(gray/white/red) from the wanted state. SetUiStateColour < SetUiState, window SET_TRANSPORT_CONFIG_FLAG..SKIP_RADIO_FORWARD"
 }
 ```

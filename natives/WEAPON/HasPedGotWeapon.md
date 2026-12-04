@@ -23,6 +23,7 @@ BOOL HAS_PED_GOT_WEAPON(Ped p0, Hash p1, int p2, BOOL p3);
  "rva": "0x04A881D0",
  "calls": 324,
  "arg_cells": 5,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x8DECB02F88F428BC (HAS_PED_GOT_WEAPON)"
 }
 ```

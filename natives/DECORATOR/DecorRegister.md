@@ -19,6 +19,7 @@ void DECOR_REGISTER(int p0, int p1);
  "rva": "0x03CDA690",
  "calls": 38,
  "arg_cells": 2,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x0B253D644E3C36B3 (DECOR_REGISTER)"
 }
 ```

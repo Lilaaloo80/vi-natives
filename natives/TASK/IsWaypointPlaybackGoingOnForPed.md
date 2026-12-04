@@ -21,6 +21,7 @@ BOOL IS_WAYPOINT_PLAYBACK_GOING_ON_FOR_PED(Ped p0, int p1);
  "rva": "0x04A8ACF0",
  "calls": 77,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xE03B3F2D3DC59B64 (IS_WAYPOINT_PLAYBACK_GOING_ON_FOR_PED)"
 }
 ```

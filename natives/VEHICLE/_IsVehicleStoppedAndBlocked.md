@@ -22,8 +22,6 @@ BOOL _IS_VEHICLE_STOPPED_AND_BLOCKED(Vehicle p0);
  "calls": 5,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "VEHICLE::_IS_VEHICLE_STOPPED_AND_BLOCKED",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_1444f3b90: driver AI +0x1320 state check, else active vehicle task +0x334 bit 0, else its sub-object +0x298 > 2; scripts then TASK_VEHICLE_DRIVE_WANDER or abort a GPS leg"
+ "evidence": "LOW: TRUE when driver AI state machine +0x1320 is idle or in state 0xb, else the vehicle's active drive task +0x334 bit 0, else its subtask +0x298 > 2; policechopperhunt then gives TASK_VEHICLE_DRIVE_WANDER; window RunningScriptTask..StuckOnShore"
 }
 ```

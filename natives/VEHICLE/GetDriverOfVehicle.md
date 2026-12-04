@@ -20,6 +20,7 @@ Ped GET_DRIVER_OF_VEHICLE(Vehicle p0);
  "rva": "0x04A82E70",
  "calls": 569,
  "arg_cells": 2,
- "return_cells": 2
+ "return_cells": 2,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x2963B5C1637E8A27 (GET_DRIVER_OF_VEHICLE)"
 }
 ```

@@ -1,6 +1,6 @@
 ---
 ns: LAW
-confidence: rage.tools listing
+confidence: rage.tools hash-proven
 ---
 ## IS_LAW_INCIDENT_ACTIVE
 
@@ -22,6 +22,7 @@ BOOL IS_LAW_INCIDENT_ACTIVE(Ped p0, int p1, BOOL p2);
  "rva": "0x03E8BD00",
  "calls": 224,
  "arg_cells": 4,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xAD401C63158ACBAA (IS_LAW_INCIDENT_ACTIVE)"
 }
 ```

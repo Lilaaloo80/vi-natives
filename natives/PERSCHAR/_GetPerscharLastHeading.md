@@ -1,6 +1,6 @@
 ---
 ns: PERSCHAR
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _GET_PERSCHAR_LAST_HEADING
 
@@ -21,8 +21,6 @@ float _GET_PERSCHAR_LAST_HEADING(Entity p0);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "PERSCHAR::_GET_PERSCHAR_LAST_HEADING",
- "estimate_confidence": "low",
- "estimate_evidence": "Resolves the perschar handle (shared with _DELETE_PERSCHAR) and returns float +0xe0 of its spawned object (+0x38) or stored record (+0x40); the one script stores it after _CREATE_PERSISTENT_CHARACTER. Field meaning a guess."
+ "evidence": "Returns float +0xe0 of the spawned ped (+0x38) else stored record (+0x40), right after the +0xd0 vector _GET_PERSCHAR_POSITION reads from the same two objects. Script saves it as a float. Sorts _GET_PERSCHAR_INFO_HASH < x."
 }
 ```

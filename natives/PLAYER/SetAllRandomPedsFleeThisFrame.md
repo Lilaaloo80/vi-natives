@@ -18,6 +18,7 @@ void SET_ALL_RANDOM_PEDS_FLEE_THIS_FRAME(Ped p0);
  "rva": "0x03E90040",
  "calls": 97,
  "arg_cells": 2,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xD5C198A62F1DEB0A (SET_ALL_RANDOM_PEDS_FLEE_THIS_FRAME)"
 }
 ```

@@ -19,6 +19,7 @@ void SET_CAM_MOTION_BLUR_STRENGTH(Cam p0, float p1);
  "rva": "0x03CD6690",
  "calls": 18,
  "arg_cells": 2,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x45FD891364181F9E (SET_CAM_MOTION_BLUR_STRENGTH)"
 }
 ```

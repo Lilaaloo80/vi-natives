@@ -20,6 +20,7 @@ BOOL IS_VEHICLE_NODE_ID_VALID(int p0);
  "rva": "0x04460650",
  "calls": 26,
  "arg_cells": 1,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x5829A02AF4F0B3CB (IS_VEHICLE_NODE_ID_VALID)"
 }
 ```

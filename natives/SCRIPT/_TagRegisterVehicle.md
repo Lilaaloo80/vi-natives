@@ -23,8 +23,6 @@ BOOL _TAG_REGISTER_VEHICLE(Hash p0, Entity p1);
  "calls": 180,
  "arg_cells": 3,
  "return_cells": 1,
- "evidence": "(nameHash, Vehicle) -> bool via FUN_144470890; call sites pass a vehicle got from 0xEB4FCC8E8A932C82 under a new name, then SET_ENTITY_AS_MISSION_ENTITY",
- "scripthook_vi_guess": "VI_SET_SCRIPT_VEHICLE_BY_NAME",
- "scripthook_vi_confidence": "inferred-high"
+ "evidence": "(nameHash, Vehicle) -> bool via FUN_144470890; call sites pass a vehicle got from 0xEB4FCC8E8A932C82 under a new name, then SET_ENTITY_AS_MISSION_ENTITY"
 }
 ```

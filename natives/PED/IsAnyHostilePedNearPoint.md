@@ -22,6 +22,7 @@ BOOL IS_ANY_HOSTILE_PED_NEAR_POINT(Ped p0, Vector3 p1, float p2);
  "rva": "0x04BCF450",
  "calls": 2,
  "arg_cells": 5,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x68772DB2B2526F9F (IS_ANY_HOSTILE_PED_NEAR_POINT)"
 }
 ```

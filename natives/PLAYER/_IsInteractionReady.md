@@ -1,6 +1,6 @@
 ---
 ns: PLAYER
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _IS_INTERACTION_READY
 
@@ -22,8 +22,6 @@ BOOL _IS_INTERACTION_READY(int p0, BOOL p1);
  "calls": 30,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "PLAYER::_IS_INTERACTION_READY",
- "estimate_confidence": "low",
- "estimate_evidence": "interaction handle resolver; true when FUN_144f9fed0 passes, +0x78 == 1 (or bool false), +0x84 == 1 and the user object at +0x1f0 has +0xbd8 == 0; scripts test it with _IS_INTERACTION_GROUP_VALID before running the scene"
+ "evidence": "(interaction,bool): class-0xD5CBB7E8 interaction passes state check, +0x84==1 (and +0x78==1 if bool), user ped +0x1f0 has +0xbd8==0. Scripts gate scene start with it; sits after _IS_INTERACTION_INACTIVE, before IS_PLAYER_CONTROL_ON."
 }
 ```

@@ -20,8 +20,6 @@ void _STATSTRACKER_LOG_VEHICLE_ITEMS(Any* p0);
  "calls": 1,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "STATS::_STATSTRACKER_LOG_VEHICLE_ITEMS",
- "estimate_confidence": "low",
- "estimate_evidence": "(vehicle) -> ResolveVehicleRef, then 141c33280 walks the vehicle item (+0x140 hash) and vehicle inventory component 0x1E and posts them to the stats module; shared.cs calls it when p4 is 1 or 2"
+ "evidence": "LOW: resolves the vehicle ref, posts its vehicle item (+0x140, award-table check 0x43B7248B Awards) and every item of its inventory component (+0x304 list) to the stats queue 0x148568a78; shared.cs calls it when p4 is 1 or 2."
 }
 ```

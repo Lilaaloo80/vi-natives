@@ -1,7 +1,7 @@
 ---
 ns: HUD
 aliases: ["_UNHOOK_UI_EVENT_CALLBACK"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _UNHOOK_UI_MESSAGE_CALLBACK
 
@@ -20,8 +20,6 @@ void _UNHOOK_UI_MESSAGE_CALLBACK(int p0);
  "calls": 2,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "HUD::_UNHOOK_UI_MESSAGE_CALLBACK",
- "estimate_confidence": "low",
- "estimate_evidence": "1444d2670 -> 14225dc10 on the UI manager (shared with _REGISTER_UI_MESSAGE_CALLBACK) removes the calling thread's callback for the type; scripts pass 4/12 when clearing a stored registration flag"
+ "evidence": "Types 4/12 only: finds the calling thread (+0x348) in the UI manager's callback map and zeroes it; gamemodes calls it with 12 when clearing the flag set right after _REGISTER_UI_MESSAGE_CALLBACK(12,..). UNREGISTER is out of window (UncuffPed<x<Unload)."
 }
 ```

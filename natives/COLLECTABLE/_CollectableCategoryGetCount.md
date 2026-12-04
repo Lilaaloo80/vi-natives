@@ -23,6 +23,6 @@ int _COLLECTABLE_CATEGORY_GET_COUNT(Hash p0, Hash p1);
  "calls": 8,
  "arg_cells": 2,
  "return_cells": 1,
- "evidence": "(category, subcategory) -> int: 143cea4a0 finds the object 1412d1fc0(DAT_149dc62b8, cat, sub) and returns vfunc +0x48(0), the count _COLLECTABLE_CATEGORY_GET_COLLECTABLES makes before filling its array; must sort between GET_COLLECTABLES and the GET_DATA_ rows, so not GET_NUM_COLLECTABLES"
+ "evidence": "(category, subcategory) -> int: 143cea4a0 finds the object 1412d1fc0(DAT_149dc62b8, cat, sub) and returns vfunc +0x48(0), the count _COLLECTABLE_CATEGORY_GET_COLLECTABLES makes before filling its array; must sort between GET_COLLECTABLES and the GET_DATA_ rows, so not GET_NUM_COLLECTABLES [RDR2 same native: _COLLECTABL"
 }
 ```

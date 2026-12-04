@@ -22,8 +22,6 @@ BOOL _IS_VEHICLE_GRAPHICS_READY(Vehicle p0);
  "calls": 58,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "VEHICLE::_IS_VEHICLE_GRAPHICS_READY",
- "estimate_confidence": "low",
- "estimate_evidence": "Component 0x1E flag +0x4fc must be 0, physics/stream component 144e34680 active (145038660 +0xd9 under lock), then +0x4b0 == +0x4b4; scripts wait on it with 0x2A7D before HAS_COLLISION_LOADED_AROUND_ENTITY and SET_VEHICLE_ON_GROUND_PROPERLY."
+ "evidence": "LOW: item comp 0x1e +0x4fc clear, stream/draw comp 144e34680 loaded (145038660 +0xd9 under lock), and +0x4b0==+0x4b4 (requested==applied). Scripts wait on it with _IS_VEHICLE_READY_FOR_USE before collision/placement. Window GoingBackwards..HandbrakeOn."
 }
 ```

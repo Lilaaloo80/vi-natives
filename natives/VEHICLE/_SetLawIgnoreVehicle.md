@@ -20,8 +20,6 @@ void _SET_LAW_IGNORE_VEHICLE(Vehicle p0, BOOL p1);
  "calls": 30,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "VEHICLE::_SET_LAW_IGNORE_VEHICLE",
- "estimate_confidence": "low",
- "estimate_evidence": "(vehicle, bool) -> component 0x30011 (144e24670) flags +0x14 bit10, notify 0x2a; paired with 0x9C07 in waypoint-driven heist vehicles (0x3E3771A3, airportheistdrone); noun guessed"
+ "evidence": "LOW: vehicle AI component 0x30011 flags +0x14 bit 10, change notify 0x2a; twin bit 9 is _SET_IS_SCRIPT_CONTROLLED_VEHICLE, which scripts set 1 beside this 0. Sits between _SET_LANE_INDEX... and _SET_LEAVE_ENGINE_RUNNING. Noun guessed."
 }
 ```

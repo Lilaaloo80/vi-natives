@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x43F6C662AC4B7271
-void _CLEAR_ENABLED_LOCATION_GROUP(int p0);
+void _CLEAR_ENABLED_LOCATION_GROUP(Hash p0);
 ```
 
 ## Parameters
@@ -19,8 +19,6 @@ void _CLEAR_ENABLED_LOCATION_GROUP(int p0);
  "calls": 36,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "MISC::_CLEAR_ENABLED_LOCATION_GROUP",
- "estimate_confidence": "low",
- "estimate_evidence": "143cea8f0 -> 142f69b20 finds the hash in the group map 0x149e250b0 of the content-location manager and refreshes every location in it (140314900); scripts call it once when their enabled flag is set, then clear the flag."
+ "evidence": "LOW: looks the key up in map 0x149e250b0 (key -> location hash list that _TRY_APPLY_LOCATION_STATES fills), queues each listed location for update (140314900) and erases the key. Scripts pass 0xED9B520C once their added flag is set. Order forces ClearE.."
 }
 ```

@@ -21,8 +21,6 @@ void _CLEAR_VEHICLE_SMOULDERING(Vehicle p0, BOOL p1);
  "calls": 3,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "VEHICLE::_CLEAR_VEHICLE_SMOULDERING",
- "estimate_confidence": "low",
- "estimate_evidence": "Fire component (getter shared with STOP_ENTITY_FIRE) +0x244 = 0; when the bool is set walks the entity's effect entries and stops fire/smoke effects (paths shared with STOP_ENTITY_FIRE); scripts use it as the off branch of 0x3D3EFDBC5EF45AE0(veh, 10000.0)."
+ "evidence": "LOW: fire comp +0x244=0 (the _OVERRIDE_VEHICLE_PETROL_TANK_HEALTH field); with bool stops fire/smoke ptfx entries, clears +0x250 bit 0x40, resets damage state; used as else-branch of that override; sorts ROUTE_HISTORY..LANDING_GEAR"
 }
 ```

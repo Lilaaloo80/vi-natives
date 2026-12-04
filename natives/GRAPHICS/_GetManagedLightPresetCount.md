@@ -1,13 +1,13 @@
 ---
 ns: GRAPHICS
 aliases: ["_GET_MOVABLE_LIGHT_SELECTED"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _GET_MANAGED_LIGHT_PRESET_COUNT
 
 ```c
 // 0x93E605BB2CA1AE3F
-Hash _GET_MANAGED_LIGHT_PRESET_COUNT();
+int _GET_MANAGED_LIGHT_PRESET_COUNT();
 ```
 
 ## Return value
@@ -19,8 +19,6 @@ Hash _GET_MANAGED_LIGHT_PRESET_COUNT();
  "calls": 1,
  "arg_cells": 0,
  "return_cells": 1,
- "estimate": "GRAPHICS::_GET_MANAGED_LIGHT_PRESET_COUNT",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_144517750 returns the u16 DAT_14a02d000+0x18, the count of the preset array whose pointer is +0x10; gamemodes reads it when building the preset list (UI entry 39)"
+ "evidence": "Returns u16 light manager +0x18, count of preset array +0x10 that PRESET_ICON/TITLE/TEXTURE_DICT index; gamemodes reads it to build the preset list. Sorts POSITION < x < PRESET_ICON."
 }
 ```

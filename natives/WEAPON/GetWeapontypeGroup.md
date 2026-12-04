@@ -20,6 +20,7 @@ Hash GET_WEAPONTYPE_GROUP(Hash p0);
  "rva": "0x04A87C60",
  "calls": 184,
  "arg_cells": 1,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xEDCA14CA5199FF25 (GET_WEAPONTYPE_GROUP)"
 }
 ```

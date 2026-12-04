@@ -20,6 +20,7 @@ void SET_VEHICLE_INDIVIDUAL_DOORS_LOCKED(Vehicle p0, int p1, int p2);
  "rva": "0x04A93910",
  "calls": 231,
  "arg_cells": 4,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xA9F1D75195CC40F6 (SET_VEHICLE_INDIVIDUAL_DOORS_LOCKED)"
 }
 ```

@@ -36,6 +36,7 @@ print(('Script thread id: %d'):format(threadId))
  "rva": "0x04468FF0",
  "calls": 26528,
  "arg_cells": 0,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x55525C346BEF6960 (GET_ID_OF_THIS_THREAD)"
 }
 ```

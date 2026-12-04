@@ -20,6 +20,7 @@ void TASK_SHOCKING_EVENT_REACT(Ped p0, int p1, BOOL p2);
  "rva": "0x044C83B0",
  "calls": 20,
  "arg_cells": 4,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x452419CBD838065B (TASK_SHOCKING_EVENT_REACT)"
 }
 ```

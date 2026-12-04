@@ -31,6 +31,7 @@ print(('%02d:00, %s'):format(hour, night and 'night' or 'day'))
  "rva": "0x03CD0E10",
  "calls": 508,
  "arg_cells": 0,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xC82CF208C2B19199 (GET_CLOCK_HOURS)"
 }
 ```

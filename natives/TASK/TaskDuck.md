@@ -19,6 +19,7 @@ void TASK_DUCK(Ped p0, int p1);
  "rva": "0x044C4C30",
  "calls": 7,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xA14B5FBF986BAC23 (TASK_DUCK)"
 }
 ```

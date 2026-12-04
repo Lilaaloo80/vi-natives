@@ -23,9 +23,6 @@ int _GET_PLAYER_GROUP_OPTION_FROM_INDEX(int group, int index);
  "calls": 190,
  "arg_cells": 2,
  "return_cells": 1,
- "evidence": "FUN_144517120 bounds index against group +0xFC and returns child handle +0x248; scripts loop i < _GET_PLAYER_GROUP_NUM_ACTIONS(group) calling it",
- "estimate": "PLAYER::_GET_PLAYER_CHOICE_FROM_INDEX",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (interaction group, index) -> child handle +0x248 after bounds check against +0xFC (FUN_144517120); scripts pass 0; noun unsettled, same bracket as 0xE6BE/0xBBCC"
+ "evidence": "FUN_144517120 bounds index against group +0xFC and returns child handle +0x248; scripts loop i < _GET_PLAYER_GROUP_NUM_ACTIONS(group) calling it"
 }
 ```

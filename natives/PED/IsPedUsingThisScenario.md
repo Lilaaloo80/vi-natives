@@ -21,6 +21,7 @@ BOOL IS_PED_USING_THIS_SCENARIO(Ped p0, Entity p1);
  "rva": "0x0445FD30",
  "calls": 130,
  "arg_cells": 4,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x9C54041BB66BCF9E (IS_PED_USING_THIS_SCENARIO)"
 }
 ```

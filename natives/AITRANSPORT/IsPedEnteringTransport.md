@@ -22,6 +22,7 @@ BOOL IS_PED_ENTERING_TRANSPORT(Ped p0, Entity p1, BOOL p2);
  "rva": "0x04BF5A80",
  "calls": 234,
  "arg_cells": 5,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x619E63980BFC0096 (IS_PED_ENTERING_TRANSPORT)"
 }
 ```

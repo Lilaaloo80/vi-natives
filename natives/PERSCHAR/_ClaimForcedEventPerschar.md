@@ -23,8 +23,6 @@ void _CLAIM_FORCED_EVENT_PERSCHAR(int p0, Entity p1, BOOL p2, BOOL p3, BOOL p4);
  "calls": 26,
  "arg_cells": 6,
  "return_cells": 0,
- "estimate": "PERSCHAR::_CLAIM_FORCED_EVENT_PERSCHAR",
- "estimate_confidence": "low",
- "estimate_evidence": "Queues a 0x18-byte command (perschar id, flags) into a map keyed by the hash in the CHANGE_PLAYER_PED module; scripts call it per event case for player_lucia and player_jason via _QUERY_PERSCHAR_INDEX_FROM_HASH."
+ "evidence": "LOW: appends a perschar filter object (vtable 146622ff0, perschar id) to the per-hash list in robbery-module map 14ab76cf8 and posts a script event to the ped when newly added; 6768 removes a ped, AF22 tests one. Window CHANGE_PLAYER_PED..REQUEST_ADDITIONAL_*."
 }
 ```

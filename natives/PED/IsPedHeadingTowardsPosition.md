@@ -22,6 +22,7 @@ BOOL IS_PED_HEADING_TOWARDS_POSITION(Ped p0, Vector3 p1, float p2);
  "rva": "0x04BD08E0",
  "calls": 71,
  "arg_cells": 5,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xFCF37A457CB96DC0 (IS_PED_HEADING_TOWARDS_POSITION)"
 }
 ```

@@ -1,12 +1,12 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _PROCESS_GAME_MODE_REQUEST
 
 ```c
 // 0x505C1435D0F8B556
-Hash _PROCESS_GAME_MODE_REQUEST(int p0, int p1);
+int _PROCESS_GAME_MODE_REQUEST(Hash p0, BOOL p1);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ Hash _PROCESS_GAME_MODE_REQUEST(int p0, int p1);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "MISC::_PROCESS_GAME_MODE_REQUEST",
- "estimate_confidence": "low",
- "estimate_evidence": "on the game mode manager DAT_14aae3b70: 0 or the current hash keeps mode +0x40, else looks up and switches config (142afca30/142afcae0); runs the request state machine +0x74/+0x7c and returns 0..3; scripts switch on the result"
+ "evidence": "Game mode manager 14aae3b70: 0/current hash keeps mode +0x40, else looks up and switches config (142afca30/142afcae0); steps request state +0x74/+0x7c and returns 0..3, which shared.cs switches on. Traps on defaultgamemode."
 }
 ```

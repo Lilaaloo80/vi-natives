@@ -1,12 +1,12 @@
 ---
 ns: PED
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _SET_PED_MELEE_ABILITY
 
 ```c
 // 0x0B0B2E48F90A640D
-void _SET_PED_MELEE_ABILITY(Ped p0, int p1);
+void _SET_PED_MELEE_ABILITY(Ped p0, Hash p1);
 ```
 
 ## Parameters
@@ -20,8 +20,6 @@ void _SET_PED_MELEE_ABILITY(Ped p0, int p1);
  "calls": 18,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "PED::_SET_PED_MELEE_ABILITY",
- "estimate_confidence": "low",
- "estimate_evidence": "(ped,hash): FUN_144be0af0 stores the hash at +0x10850 of the melee component (created via the _SET_PED_BRAWLING_STYLE helper; 0 restores the default 0x0251DF52) with dirty bit 2 and updates an IK pose by it; scripts call it beside _SET_PED_BRAWLING_STYLE."
+ "evidence": "0x04BD9AE0->0x04BE0AF0->0x00D5D590 stores hash at melee comp +0x10850 (0->0x0251DF52), sets dirty bit 2 (+0x10DAC), updates IK key 0x64C90359 (DEFAULT/Weak/average/strong); sorts before _SET_PED_MELEE_ACTION_DISABLE_FLAG; not SET_PED_MIN_GROUND_TIME_FOR_STUNGUN."
 }
 ```

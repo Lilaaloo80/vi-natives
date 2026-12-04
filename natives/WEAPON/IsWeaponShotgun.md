@@ -20,6 +20,7 @@ BOOL IS_WEAPON_SHOTGUN(Hash p0);
  "rva": "0x04A8B790",
  "calls": 39,
  "arg_cells": 1,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xC75386174ECE95D5 (IS_WEAPON_SHOTGUN)"
 }
 ```

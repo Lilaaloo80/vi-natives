@@ -19,6 +19,7 @@ void SET_ALLOW_VEHICLE_EXPLODES_ON_CONTACT(Vehicle p0, BOOL p1);
  "rva": "0x04A8DFF0",
  "calls": 22,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x8D3230A0ED7DE39F (SET_ALLOW_VEHICLE_EXPLODES_ON_CONTACT)"
 }
 ```

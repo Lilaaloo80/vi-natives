@@ -19,8 +19,6 @@ BOOL _POPULATION_UPDATE_PERSCHAR_FACING_PLACEMENT();
  "calls": 1,
  "arg_cells": 0,
  "return_cells": 1,
- "estimate": "POPULATION::_POPULATION_UPDATE_PERSCHAR_FACING_PLACEMENT",
- "estimate_confidence": "low",
- "estimate_evidence": "needs +0x2ac != -1; selects slot 1 (+0x2b1=1), sums point distances up to index +0x2ac, sets slot+400 bit 0x10 and +0x194 index, writes the sum into the entity's entries; slot-1 twin of 0xCD61; renamed from PROTAGONIST_IS_SWITCHING (out of order)"
+ "evidence": "LOW: needs +0x2ac != -1; selects slot 1 (+0x2b1=1, the facing/reference slot of PLACE_PERSCHAR_AT_COORDS_FACING), sums point distances to the chosen index, marks slot+400 bit 0x10, writes it to the entity; slot-1 twin of 0xCD61"
 }
 ```

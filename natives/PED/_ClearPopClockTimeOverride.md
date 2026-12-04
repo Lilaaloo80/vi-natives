@@ -17,8 +17,6 @@ void _CLEAR_POP_CLOCK_TIME_OVERRIDE();
  "calls": 2,
  "arg_cells": 0,
  "return_cells": 0,
- "estimate": "PED::_CLEAR_POP_CLOCK_TIME_OVERRIDE",
- "estimate_confidence": "low",
- "estimate_evidence": "(): resets the {h,m,s,ms} time at 14926ac90 via the SET_CLOCK_TIME helper and clears its active byte 14926aca0; scripts call it right after CLEAR_POP_CONTROL_SPHERE"
+ "evidence": "LOW: resets the {h,m,s} time at 0x14926ac90 to 0 and clears enable byte 0x14926aca0, exactly what _SET_POP_CLOCK_TIME_OVERRIDE sets. Scripts call it right after CLEAR_POP_CONTROL_SPHERE; consumer not traced, POP noun inferred."
 }
 ```

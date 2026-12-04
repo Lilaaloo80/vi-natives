@@ -20,6 +20,7 @@ BOOL NETWORK_IS_PLAYER_ACTIVE(int p0);
  "rva": "0x04C15140",
  "calls": 5,
  "arg_cells": 1,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xB8DFD30D6973E135 (NETWORK_IS_PLAYER_ACTIVE)"
 }
 ```

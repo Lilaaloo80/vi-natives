@@ -22,8 +22,6 @@ int _ENTITY_GET_DAMAGE_STATE(Entity p0);
  "calls": 3,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "ENTITY::_ENTITY_GET_DAMAGE_STATE",
- "estimate_confidence": "low",
- "estimate_evidence": "entity -> component 1451e6790 (the damage tracker also used by HAS_ENTITY_BEEN_DAMAGED_BY_*) int +0x90; script compares the result with 3/4/5"
+ "evidence": "LOW: returns int +0x90 of the damage-tracker component (whose +0x80 _GET_ENTITY_MOST_RECENT_DAMAGER reads); shop script tests ==3/4/5 once on a tagged ped. Sorts _ENSURE_ENTITY_IS_HIGH_PRIORITY < x < _ENTITY_IS_IN_ANY_SCRIPTED_SCENE."
 }
 ```

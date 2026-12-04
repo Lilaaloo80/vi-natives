@@ -19,8 +19,6 @@ void _RELEASE_DEEPLINK(BOOL p0);
  "calls": 7,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "MISC::_RELEASE_DEEPLINK",
- "estimate_confidence": "low",
- "estimate_evidence": "Frees the current 0x28-byte record of singleton 0x147bb4f18, clears its flag byte when the bool is set and promotes a pending record; scripts call it (1) after 0xA9D50FC8EDC2D109 returns true."
+ "evidence": "LOW: frees the current 0x28-byte record of singleton 147bb4f18, clears its +0x10 flag (read by _IS_AWAITING_DEEPLINK) when the bool is set, promotes the pending record; scripts call (1) after _IS_PENDING_DEEPLINK. Noun from those peers."
 }
 ```

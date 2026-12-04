@@ -21,6 +21,7 @@ BOOL CAN_PED_IN_COMBAT_SEE_TARGET(Ped p0, Ped p1);
  "rva": "0x04BC71C0",
  "calls": 15,
  "arg_cells": 4,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xEAD42DE3610D0721 (CAN_PED_IN_COMBAT_SEE_TARGET)"
 }
 ```

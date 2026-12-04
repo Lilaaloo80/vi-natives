@@ -1,6 +1,6 @@
 ---
 ns: POPULATION
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _POPULATION_PLACE_PERSCHAR_AT_COORDS
 
@@ -21,8 +21,6 @@ BOOL _POPULATION_PLACE_PERSCHAR_AT_COORDS(Vector3 p0);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "POPULATION::_POPULATION_PLACE_PERSCHAR_AT_COORDS",
- "estimate_confidence": "low",
- "estimate_evidence": "same core 142865520(pos, zero) as 0xBAC8 without the reference position; story000 uses it when its flag 0x1000 is set"
+ "evidence": "same core 142865520(pos, zero ref) as 0xBAC8 without the facing position; story000 calls it in the branch without a reference; sorts after the _FACING form in the placed-perschar block"
 }
 ```

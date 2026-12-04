@@ -20,6 +20,7 @@ Hash GET_PED_RELATIONSHIP_GROUP_HASH(Ped p0);
  "rva": "0x04BCD6A0",
  "calls": 78,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x7DBDD04862D95F04 (GET_PED_RELATIONSHIP_GROUP_HASH)"
 }
 ```

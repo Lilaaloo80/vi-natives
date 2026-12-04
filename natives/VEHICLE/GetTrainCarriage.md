@@ -21,6 +21,7 @@ Vehicle GET_TRAIN_CARRIAGE(Vehicle p0, int p1);
  "rva": "0x04A85F50",
  "calls": 107,
  "arg_cells": 3,
- "return_cells": 2
+ "return_cells": 2,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xD0FB093A4CDB932C (GET_TRAIN_CARRIAGE)"
 }
 ```

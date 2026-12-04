@@ -23,6 +23,7 @@ float GET_ENTITY_HEIGHT(Entity p0, Vector3 p1, BOOL p2, BOOL p3);
  "rva": "0x03C0A020",
  "calls": 2,
  "arg_cells": 6,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x296DEBC84474B375 (GET_ENTITY_HEIGHT)"
 }
 ```

@@ -19,8 +19,6 @@ void _COMPLETE_POI_VISIT(Any p0);
  "calls": 2,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "MAP::_COMPLETE_POI_VISIT",
- "estimate_confidence": "low",
- "estimate_evidence": "thunk to 142b391b0: under lock 147bd78e0 finds the 64-bit key in POI map 147bd79a8 and removes/updates its entry; shared.cs calls it on stored POI keys"
+ "evidence": "LOW: under lock 147bd78e0 finds the 64-bit key in map 147bd79a8 and erases its entry, the remove twin of 0x24F4. shared.cs calls it on stored keys before _SYNC_STOP_* cleanup. Window COLLECTABLE_INCREMENT_NUM_TURNED_IN..CREATE_*; verb a guess."
 }
 ```

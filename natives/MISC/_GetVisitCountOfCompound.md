@@ -1,13 +1,13 @@
 ---
 ns: MISC
 aliases: ["_GET_WIN_COUNT_OF_TERRITORY"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _GET_VISIT_COUNT_OF_COMPOUND
 
 ```c
 // 0x1D8CEC47A52B0F48
-Hash _GET_VISIT_COUNT_OF_COMPOUND(int p0);
+int _GET_VISIT_COUNT_OF_COMPOUND(Hash p0);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ Hash _GET_VISIT_COUNT_OF_COMPOUND(int p0);
  "calls": 3,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "MISC::_GET_VISIT_COUNT_OF_COMPOUND",
- "estimate_confidence": "low",
- "estimate_evidence": "(compound hash) -> uint +0x34 of the compound record. Scripts read it, write n+1 back through 0xDA0EE192 once per activation, and use it as a System.Random seed and n % 3 variation. Noun a guess."
+ "evidence": "Reads int +0x34 of the compound record (lookup 142ace480); _SET_VISIT_COUNT_OF_COMPOUND writes the same field and scripts write getter+1 once per activation, also using it as a Random seed and n%3 variation. Sorts _GET_VALUE_OF_PHOTO_SETTING<x<GET_WORLD_POS.."
 }
 ```

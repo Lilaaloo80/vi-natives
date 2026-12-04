@@ -1,12 +1,12 @@
 ---
 ns: TASK
-confidence: rage.tools exe-behaviour-medium
+confidence: rage.tools iter1-high
 ---
 ## _TASK_SHARK_ATTACK_PED
 
 ```c
 // 0x590A808DDABEEE4A
-void _TASK_SHARK_ATTACK_PED(Entity p0, Ped p1, BOOL p2, float p3);
+void _TASK_SHARK_ATTACK_PED(Ped p0, Ped p1, BOOL p2, float p3);
 ```
 
 ## Parameters
@@ -22,6 +22,6 @@ void _TASK_SHARK_ATTACK_PED(Entity p0, Ped p1, BOOL p2, float p3);
  "calls": 4,
  "arg_cells": 6,
  "return_cells": 0,
- "evidence": "(shark ped, target ped, bool, float) -> FUN_1444de860, script task 0xae; TASK_SHARK_CIRCLE_COORD is 0xac and 0x42DF is 0xad; scripts send the shark (0xFA3CAE7F) at the player or another ped after circling; sorts before TASK_SHARK_CIRCLE_COORD, though its task number sorts after CIRCLE_PED"
+ "evidence": "0x044C81F0->0x044de860: ScriptTaskTypes[0xae] (0x5FA1DD74=SCRIPT_TASK_SHARK_ATTACK); sends shark ped at resolved targetPed (boatdisaster.cs, drugplaneaftermath.cs) with bool+float; sits directly before TASK_SHARK_CIRCLE_COORD."
 }
 ```

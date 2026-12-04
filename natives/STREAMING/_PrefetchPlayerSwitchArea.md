@@ -1,7 +1,7 @@
 ---
 ns: STREAMING
 aliases: ["_PREFETCH_SWITCH_DESTINATION"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _PREFETCH_PLAYER_SWITCH_AREA
 
@@ -20,8 +20,6 @@ void _PREFETCH_PLAYER_SWITCH_AREA(Vector3 p0);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "STREAMING::_PREFETCH_PLAYER_SWITCH_AREA",
- "estimate_confidence": "low",
- "estimate_evidence": "Only while no player switch runs (1451ed070 false, flag 1476d4d68 clear) calls the switch manager's 14265d0f0 with the position; story000 calls it once on a timer"
+ "evidence": "Only when no player switch runs (shared check with IS_PLAYER_SWITCH_IN_PROGRESS) and flag 1476d4d68 (set by _START_*_SWITCH) is clear, hands the position to the switch manager 14265d0f0; story000 calls it on a timer. Verb inferred."
 }
 ```

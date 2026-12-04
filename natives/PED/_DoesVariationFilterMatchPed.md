@@ -64,8 +64,6 @@ print(('male filter %s, female filter %s'):format(tostring(maleFilter), tostring
  "calls": 2,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "PED::_DOES_VARIATION_FILTER_MATCH_PED",
- "estimate_confidence": "low",
- "estimate_evidence": "builds a query from a script struct (+8 gender 0/1, +0xc enum 1..5, +0x10 index, hash lists +0x18/+0x20/+0x28) and tests the ped's info against it; scripts fill gender from IS_PED_MALE and tags like 'shouter'"
+ "evidence": "Script struct is PedMethods.PedFilter: +8 gender (from IS_PED_MALE), +0xC enum 1..5, +0x10 index, hash lists +0x18/+0x20/+0x28 (e.g. 'shouter'); builds a query and tests the ped's info. Noun 'variation' inferred; sorts after _DOES_TRACKED_TARGET_MATCH_ENTITY."
 }
 ```

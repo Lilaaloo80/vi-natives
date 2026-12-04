@@ -20,6 +20,7 @@ int IS_PED_AIMING_FROM_COVER(Ped p0);
  "rva": "0x04BCFC10",
  "calls": 12,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x3998B1276A3300E5 (IS_PED_AIMING_FROM_COVER)"
 }
 ```

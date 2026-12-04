@@ -19,6 +19,7 @@ void SET_ENTITY_ONLY_DAMAGED_BY_PLAYER(Entity p0, BOOL p1);
  "rva": "0x03C14980",
  "calls": 726,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x473598683095D430 (SET_ENTITY_ONLY_DAMAGED_BY_PLAYER)"
 }
 ```

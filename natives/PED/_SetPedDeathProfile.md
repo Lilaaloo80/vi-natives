@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x762C1D88D60CAC6E
-void _SET_PED_DEATH_PROFILE(Ped p0, int p1);
+void _SET_PED_DEATH_PROFILE(Ped p0, Hash p1);
 ```
 
 ## Parameters
@@ -20,8 +20,6 @@ void _SET_PED_DEATH_PROFILE(Ped p0, int p1);
  "calls": 4,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "PED::_SET_PED_DEATH_PROFILE",
- "estimate_confidence": "low",
- "estimate_evidence": "(ped,hash): FUN_144be17a0 stores the hash at +0x528 of incapacitation component 0x15 (created when missing), accepted only if found in a 0xd8-byte record table (or 0); prologue passes Hash(\"player\") and 0x683AE888 with _SET_TOTAL_PED_DAMAGE_FROM_AI."
+ "evidence": "LOW: stores the hash at +0x528 of ped injury comp 0x15 (made if missing) when 0 or found in a 0xd8-byte record table; introprologue passes Hash(\"player\") and 0x683AE888 with _SET_TOTAL_PED_DAMAGE_FROM_AI. Sorts _SET_PED_DAMAGE_RULE < x < SET_PED_DENSITY_*."
 }
 ```

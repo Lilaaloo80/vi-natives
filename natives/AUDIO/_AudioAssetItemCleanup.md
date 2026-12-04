@@ -20,8 +20,6 @@ void _AUDIO_ASSET_ITEM_CLEANUP(int item);
  "calls": 1,
  "arg_cells": 1,
  "return_cells": 0,
- "evidence": "FUN_1421468b0: index<32 into the item pool (stride 0x60, used by the _AUDIO_ASSET_ITEM_ natives), decrements its refcount chain; called from a dispose Method_0 that then sets the handle to -1; sorts between ITEM_ACTIVATE_FROM_POSITION and ITEM_CREATE",
- "estimate": "AUDIO::AUDIO_SOUND_STOP",
- "estimate_confidence": "low"
+ "evidence": "FUN_1421468b0: index<32 into the item pool (stride 0x60, used by the _AUDIO_ASSET_ITEM_ natives), decrements its refcount chain; called from a dispose Method_0 that then sets the handle to -1; sorts between ITEM_ACTIVATE_FROM_POSITION and ITEM_CREATE"
 }
 ```

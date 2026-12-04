@@ -21,8 +21,6 @@ void _SET_PED_MOTION_FOCUS_ENTITY(Ped p0, Entity p1);
  "calls": 17,
  "arg_cells": 4,
  "return_cells": 0,
- "estimate": "PED::_SET_PED_MOTION_FOCUS_ENTITY",
- "estimate_confidence": "low",
- "estimate_evidence": "Motion component (FUN_144d9f7c0): stores the entity handle at +0x1fb8 and clears heading state +0x1f90..+0x1fc0; a null entity sets mode 5 and clears it. Scripts set it on the player with a scene ped and clear it with default."
+ "evidence": "LOW: (ped,entity): ped motion/intelligence comp target struct +0x1f90: handle +0x1fb8 = entity, null resets mode 5. Player + scene item/ped, beside TASK_CLEAR_LOOK_AT/SET_PLAYER_FORCED_ZOOM. Window SET_PED_MONEY..PATH_CLIMB"
 }
 ```

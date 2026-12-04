@@ -23,8 +23,6 @@ BOOL _GET_ENTITY_INTERACTION_ACTIVE(Entity p0, int p1);
  "calls": 29,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "ENTITY::_GET_ENTITY_INTERACTION_ACTIVE",
- "estimate_confidence": "low",
- "estimate_evidence": "142084dc0: index<4, item component 144fa4e80, ORs +0x10 and +0x108 via the helper _GET_ENTITY_INTERACTION_ENABLED also uses and tests bit index. Scripts poll it with index 0 before advancing an interaction."
+ "evidence": "LOW: slot<4; item comp (144fa4e80) mask +0x10|+0x108 bit slot, the mask that vetoes _GET_ENTITY_INTERACTION_ENABLED on attached children; scripts poll (e,0) then disable slot 0. Sorts _GET_ENTITY_INTERACTING_ENTITY < x < ..._ENABLED."
 }
 ```

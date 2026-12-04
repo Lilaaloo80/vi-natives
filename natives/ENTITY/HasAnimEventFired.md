@@ -21,6 +21,7 @@ BOOL HAS_ANIM_EVENT_FIRED(Entity p0, Hash p1);
  "rva": "0x03C0CDE0",
  "calls": 553,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x5851CC48405F4A07 (HAS_ANIM_EVENT_FIRED)"
 }
 ```

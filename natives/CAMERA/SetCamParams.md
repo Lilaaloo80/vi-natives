@@ -27,6 +27,7 @@ void SET_CAM_PARAMS(Cam p0, Vector3 p1, Vector3 p2, float p3, int p4, int p5, in
  "rva": "0x03CD6730",
  "calls": 65,
  "arg_cells": 12,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xA47BBFFFB83D4D0A (SET_CAM_PARAMS)"
 }
 ```

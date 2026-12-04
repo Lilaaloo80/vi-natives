@@ -19,6 +19,7 @@ void REMOVE_ENTITY_FROM_AUDIO_MIX_GROUP(Entity p0, float p1);
  "rva": "0x04BF7D50",
  "calls": 1,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x18EB48CFC41F2EA0 (REMOVE_ENTITY_FROM_AUDIO_MIX_GROUP)"
 }
 ```

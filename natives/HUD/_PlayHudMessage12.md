@@ -1,13 +1,13 @@
 ---
 ns: HUD
 aliases: ["_POST_UI_MESSAGE_12"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _PLAY_HUD_MESSAGE_12
 
 ```c
 // 0xDEC439A6D9502CAB
-Hash _PLAY_HUD_MESSAGE_12(Any p0);
+int _PLAY_HUD_MESSAGE_12(Any* p0);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ Hash _PLAY_HUD_MESSAGE_12(Any p0);
  "calls": 12,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "HUD::_PLAY_HUD_MESSAGE_12",
- "estimate_confidence": "low",
- "estimate_evidence": "0xC8-byte message (FUN_1423c08e0) posted as type 12, returns request id; scripts (discoverables, drone racing) fill style 0xFDECCF42, a localized text, duration and position bytes"
+ "evidence": "Posts a type-12 request on the UI message manager queue +0x1418, returns request id. 0xC8-byte message; discoverables/drone racing fill style 0xFDECCF42, text, duration. Type number kept."
 }
 ```

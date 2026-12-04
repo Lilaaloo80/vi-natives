@@ -1,13 +1,13 @@
 ---
 ns: ENTITY
 aliases: ["_GET_LINKED_ITEM_HASH_OF_ENTITY"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _GET_LINKED_INTERACTION_HASH_OF_ENTITY
 
 ```c
 // 0x3BFBC0CDD9318DB2
-int _GET_LINKED_INTERACTION_HASH_OF_ENTITY(Entity p0);
+Hash _GET_LINKED_INTERACTION_HASH_OF_ENTITY(Entity p0);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ int _GET_LINKED_INTERACTION_HASH_OF_ENTITY(Entity p0);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "ENTITY::_GET_LINKED_INTERACTION_HASH_OF_ENTITY",
- "estimate_confidence": "low",
- "estimate_evidence": "Entity -> world-item/interaction component (shared with _GET_ENTITY_ITEM_USE_COUNT, _GET_ENTITY_INTERACTION_ENABLED) int +0x208; the only caller returns unless it equals Hash(\"vault\")."
+ "evidence": "0x03C0B790->0x03c2e6a0 reads Hash +0x208 of entity interaction comp 0x144fa4e80 (shared w/ _GET_ENTITY_INTERACTION_ENABLED); story000.cs:174234 checks ==Hash(\"vault\") in robbery handler. Not GET_LAST_MATERIAL_HIT_BY_ENTITY; fits GetLevel..GetList micro-window."
 }
 ```

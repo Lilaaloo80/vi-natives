@@ -20,8 +20,6 @@ void _SET_VEHICLE_NEEDS_KEYS(Vehicle p0, BOOL p1);
  "calls": 65,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "VEHICLE::_SET_VEHICLE_NEEDS_KEYS",
- "estimate_confidence": "low",
- "estimate_evidence": "Vehicle access component (index 0x12) flags +0x10 bit 13 with notify 0xd; set 1 beside SET_VEHICLE_ALARM and SET_VEHICLE_DOORS_LOCKED(5), 0 when handing the vehicle to the player; sibling of 0xEF71 (bit 12)"
+ "evidence": "LOW: vehicle comp 0x12 (owner/fuel/nitrous comp) flags +0x10 bit 13, notify 0xd; _GET_VEHICLE_PED_WOULD_STEAL masks bit 13 (0x2000); set 1 with DOORS_LOCKED/alarm/_SET_ENTITY_OWNER. 'keys' noun guessed. Window MODEL_IS_SUPPRESSED..NO_EXPLOSION."
 }
 ```

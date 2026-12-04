@@ -20,6 +20,7 @@ void SET_PED_INTO_VEHICLE(Ped p0, Vehicle p1, int p2);
  "rva": "0x04BF8EA0",
  "calls": 1961,
  "arg_cells": 5,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xF75B0D629E1C063D (SET_PED_INTO_VEHICLE)"
 }
 ```

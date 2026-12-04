@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x2A3EF9B7C56C783A
-BOOL _IS_MOD_INSTALLED_ON_VEHICLE(Vehicle p0, int p1);
+BOOL _IS_MOD_INSTALLED_ON_VEHICLE(Vehicle p0, Hash p1);
 ```
 
 ## Parameters
@@ -23,8 +23,6 @@ BOOL _IS_MOD_INSTALLED_ON_VEHICLE(Vehicle p0, int p1);
  "calls": 1,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "VEHICLE::_IS_MOD_INSTALLED_ON_VEHICLE",
- "estimate_confidence": "low",
- "estimate_evidence": "vehicle component 0x1e +0x2e0 item key looked up in item table DAT_14a922f20 (item +0x19==1), then 1432ec820 tests the hash; one shared.cs wrapper returns it as a bool"
+ "evidence": "LOW: vehicle item comp (0x1e) +0x2e0 key binary-searched in item table 14a922f20; if item +0x19==1 its list is tested (1432ec820) against the hash. shared.cs wraps it as a bool after a nonzero hash check. Sorts before _IS_MOD_ITEM_FOR_CHASSIS_SLOT."
 }
 ```

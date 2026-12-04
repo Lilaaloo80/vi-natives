@@ -19,8 +19,6 @@ Entity _GET_STANDALONE_INTERACTION_ENTITY();
  "calls": 1,
  "arg_cells": 0,
  "return_cells": 2,
- "estimate": "PLAYER::_GET_STANDALONE_INTERACTION_ENTITY",
- "estimate_confidence": "low",
- "estimate_evidence": "() -> entity: resolves handle at player action library DAT_14a9b3e18 +0x1bc4 in an entity pool and returns a script ref; gamemodes checks DOES_ENTITY_EXIST on it. Noun kept from the earlier estimate."
+ "evidence": "LOW: () resolves the handle at player-action library 0x14A9B3E18 +0x1BC4 in the entity pool and returns a script ref (2 cells); gamemodes tests DOES_ENTITY_EXIST. Sorts _GET_SPOT_LIGHT_OUTER_ANGLE < x < _GET_STANDARD_NAME_HASH.."
 }
 ```

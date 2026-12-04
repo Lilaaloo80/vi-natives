@@ -1,7 +1,7 @@
 ---
 ns: STREAMING
 aliases: ["NEW_LOAD_SCENE_START"]
-confidence: rage.tools listing
+confidence: rage.tools hash-proven
 ---
 ## LOAD_SCENE_START
 
@@ -24,6 +24,7 @@ BOOL LOAD_SCENE_START(Vector3 p0, Vector3 p1, float p2, int p3);
  "rva": "0x044607C0",
  "calls": 1,
  "arg_cells": 6,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x387AD749E3B69B70 (LOAD_SCENE_START)"
 }
 ```

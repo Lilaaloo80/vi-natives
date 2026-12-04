@@ -1,6 +1,6 @@
 ---
 ns: PED
-confidence: rage.tools listing
+confidence: rage.tools hash-proven
 ---
 ## IS_PED_ON_SPECIFIC_VEHICLE
 
@@ -21,6 +21,7 @@ BOOL IS_PED_ON_SPECIFIC_VEHICLE(Ped p0, Vehicle p1);
  "rva": "0x04BF5BF0",
  "calls": 182,
  "arg_cells": 4,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xEC5F66E459AF3BB2 (IS_PED_ON_SPECIFIC_VEHICLE)"
 }
 ```

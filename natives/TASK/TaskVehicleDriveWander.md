@@ -22,6 +22,7 @@ void TASK_VEHICLE_DRIVE_WANDER(Ped p0, Vehicle p1, float p2, Hash p3, BOOL p4);
  "rva": "0x044C9430",
  "calls": 369,
  "arg_cells": 7,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x480142959D337D00 (TASK_VEHICLE_DRIVE_WANDER)"
 }
 ```

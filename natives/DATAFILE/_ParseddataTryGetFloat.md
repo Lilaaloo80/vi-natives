@@ -25,8 +25,6 @@ BOOL _PARSEDDATA_TRY_GET_FLOAT(int fileId, Hash key, float* outValue, int node);
  "calls": 2,
  "arg_cells": 4,
  "return_cells": 1,
- "evidence": "Same lookup, then 1418062e0 writes a float: float entry (type 2) or int entry (type 3) converted; scripts read Hash(\"val\") into it with a 0 default",
- "estimate": "DATAFILE::PARSEDDATA_TRY_GET_HASH",
- "estimate_confidence": "low"
+ "evidence": "Same lookup, then 1418062e0 writes a float: float entry (type 2) or int entry (type 3) converted; scripts read Hash(\"val\") into it with a 0 default"
 }
 ```

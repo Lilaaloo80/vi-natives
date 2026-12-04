@@ -22,6 +22,7 @@ int PIN_CLOSEST_MAP_ENTITY(Hash p0, Vector3 p1, int p2);
  "rva": "0x03C0FA70",
  "calls": 270,
  "arg_cells": 4,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x6F3068258A499E52 (PIN_CLOSEST_MAP_ENTITY)"
 }
 ```

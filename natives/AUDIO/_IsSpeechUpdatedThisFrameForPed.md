@@ -1,6 +1,6 @@
 ---
 ns: AUDIO
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _IS_SPEECH_UPDATED_THIS_FRAME_FOR_PED
 
@@ -21,8 +21,6 @@ BOOL _IS_SPEECH_UPDATED_THIS_FRAME_FOR_PED(Ped p0);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "AUDIO::_IS_SPEECH_UPDATED_THIS_FRAME_FOR_PED",
- "estimate_confidence": "low",
- "estimate_evidence": "144c062e0: true when no ped/no speech component, else frame counter 14abbef44 - component +0x90 < 2; called after _GET_STATUS_OF_SCRIPTED_PED_AMBIENT_SPEECH == 3"
+ "evidence": "0x04BF6AB0/0x04C062E0 (2/1): resolves ped (not vehicle, ruling out IS_VEHICLE_AUDIBLY_DAMAGED), gets ped speech component and checks (frameCounter 0x14abbef44 - comp+0x90) < 2; 0xCEACCD56.cs checks after scripted ambient speech status==3."
 }
 ```

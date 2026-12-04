@@ -20,6 +20,7 @@ void PREVENT_COLLECTION_OF_PORTABLE_PICKUP(Object p0, BOOL p1, BOOL p2);
  "rva": "0x04C160F0",
  "calls": 32,
  "arg_cells": 4,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x92AEFB5F6E294023 (PREVENT_COLLECTION_OF_PORTABLE_PICKUP)"
 }
 ```

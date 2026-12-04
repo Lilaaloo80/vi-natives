@@ -24,6 +24,6 @@ int _ITEMDATABASE_GET_ITEM_MAX_COUNT_IN_SLOT(int p0, Hash p1, Hash p2);
  "calls": 7,
  "arg_cells": 3,
  "return_cells": 1,
- "evidence": "Item def lookup, scans (value, hash) pairs at def+0x48/+0x40 for the slot hash, falling back to the 0xD7E2D44A default entry; scripts call it per compatible slot and treat <0 as no limit. _GET_ITEM_SLOT_MAX_COUNT sorts outside the window"
+ "evidence": "Item def lookup, scans (value, hash) pairs at def+0x48/+0x40 for the slot hash, falling back to the 0xD7E2D44A default entry; scripts call it per compatible slot and treat <0 as no limit. _GET_ITEM_SLOT_MAX_COUNT sorts outside the window [RDR2 same native: _GET_ITEM_SLOT_MAX_COUNT] [RDR2 same native: _GET_ITEM_SLOT_MAX"
 }
 ```

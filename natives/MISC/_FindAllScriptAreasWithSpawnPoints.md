@@ -1,13 +1,13 @@
 ---
 ns: MISC
 aliases: ["_FIND_ALL_SCRIPT_AREAS_OF_TYPE"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _FIND_ALL_SCRIPT_AREAS_WITH_SPAWN_POINTS
 
 ```c
 // 0xDF64CD687F057374
-Hash _FIND_ALL_SCRIPT_AREAS_WITH_SPAWN_POINTS(Any* p0);
+int _FIND_ALL_SCRIPT_AREAS_WITH_SPAWN_POINTS(Any* p0);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ Hash _FIND_ALL_SCRIPT_AREAS_WITH_SPAWN_POINTS(Any* p0);
  "calls": 3,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "MISC::_FIND_ALL_SCRIPT_AREAS_WITH_SPAWN_POINTS",
- "estimate_confidence": "low",
- "estimate_evidence": "Walks registry kind 0x93 (the spawn-point extension that 0x0915 counts), copies area ids into a new script array, returns the count; callers loop the ids with 0x0915/0xF450."
+ "evidence": "Walks registry kind 0x93 (the spawn-point extension _GET_SCRIPT_AREA_NUM_SPAWN_POINTS/_GET_SCRIPT_AREA_SPAWN_POINT read), copies area ids into a new script array, returns the count; callers loop the ids into _GET_SCRIPT_AREA_SPAWN_POINT"
 }
 ```

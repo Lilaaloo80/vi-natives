@@ -22,8 +22,6 @@ BOOL _SLOT_HAS_VALID_SAVEGAME(int p0);
  "calls": 13,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "MISC::_SLOT_HAS_VALID_SAVEGAME",
- "estimate_confidence": "low",
- "estimate_evidence": "Returns 0 for slot > 1, else a per-slot byte at 0x1478b2678 for the mapped save state; scripts queue _QUEUE_SAVEGAME_OPERATION(slot) when it is false. Sorts after 0xBD00 and before _START_SCRIPT_TIMER."
+ "evidence": "LOW: false for slot > 1, else maps the slot (helper of _GET_STATUS_OF_SAVEGAME_OPERATION) and reads a per-slot byte at 1478b2678; scripts cancel _PLM savegame operations for the slot when it is false. Sorts after _SIGNAL_SCRIPT_SHUTDOWN_COMPLETE."
 }
 ```

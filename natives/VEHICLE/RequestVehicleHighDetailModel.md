@@ -18,6 +18,7 @@ void REQUEST_VEHICLE_HIGH_DETAIL_MODEL(Vehicle p0);
  "rva": "0x04A8D690",
  "calls": 9,
  "arg_cells": 2,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x84B81EF78BD22357 (REQUEST_VEHICLE_HIGH_DETAIL_MODEL)"
 }
 ```

@@ -1,7 +1,7 @@
 ---
 ns: STREAMING
 aliases: ["_GET_MANAGED_PLAYER_SWITCH_STATE"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _GET_INTER_CHARACTER_SWITCH_STATE
 
@@ -19,8 +19,6 @@ int _GET_INTER_CHARACTER_SWITCH_STATE();
  "calls": 21,
  "arg_cells": 0,
  "return_cells": 1,
- "estimate": "STREAMING::_GET_INTER_CHARACTER_SWITCH_STATE",
- "estimate_confidence": "low",
- "estimate_evidence": "() -> int at 1476d4cac = switch type-4 manager +0xac; scripts test it while IS_PLAYER_SWITCH_IN_PROGRESS (== 3, < 4, != 7), one beside player_jason; which switch kind type 4 is is a guess"
+ "evidence": "0x0445E170->0x044849f0 returns int at 0x1476d4cac (type-4 switch mgr +0xac, not float GET_LODSCALE). gamemodes.story000.cs:67571 pairs with GET_PLAYER_SWITCH_TYPE()==4; motelmudclub.cs:4345 switches 1..7 swapping Lucia/Jason at 3. Sorts in GET_IDEAL..GET_NAME."
 }
 ```

@@ -21,6 +21,7 @@ BOOL IS_PED_ARMED(Ped p0, int p1);
  "rva": "0x04A89230",
  "calls": 229,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xCB690F680A3EA971 (IS_PED_ARMED)"
 }
 ```

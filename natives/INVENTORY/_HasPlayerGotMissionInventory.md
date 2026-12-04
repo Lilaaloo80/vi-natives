@@ -1,7 +1,7 @@
 ---
 ns: INVENTORY
 aliases: ["_HAS_LOCAL_PLAYER_CHARACTER_INVENTORY"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _HAS_PLAYER_GOT_MISSION_INVENTORY
 
@@ -19,8 +19,6 @@ BOOL _HAS_PLAYER_GOT_MISSION_INVENTORY();
  "calls": 58,
  "arg_cells": 0,
  "return_cells": 1,
- "estimate": "INVENTORY::_HAS_PLAYER_GOT_MISSION_INVENTORY",
- "estimate_confidence": "low",
- "estimate_evidence": "True when inventory manager +0x7794 == 1 and the local player's inventory id (vfunc +8) is 0xC0000006..0xC0000008 (callees shared with _INVENTORY_USE_MISSION_INVENTORY); 57 call sites gate mission inventory restores on it."
+ "evidence": "True when manager 0x14a922bd8 +0x7794==1 and the local player's inventory id (vfunc +8) is a reserved id 0xC0000006..8 (_INVENTORY_IS_RESERVED_INVENTORY_ID test); 57 sites gate mission inventory restores; window HAS_PED_RECENT..HAS_RESERVED."
 }
 ```

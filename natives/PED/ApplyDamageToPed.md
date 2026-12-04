@@ -23,6 +23,7 @@ void APPLY_DAMAGE_TO_PED(Ped p0, int p1, int p2, Entity p3, BOOL p4, Hash p5);
  "rva": "0x04BD88B0",
  "calls": 75,
  "arg_cells": 8,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x697157CED63F18D4 (APPLY_DAMAGE_TO_PED)"
 }
 ```

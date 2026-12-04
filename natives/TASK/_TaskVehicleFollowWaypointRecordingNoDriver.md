@@ -39,6 +39,6 @@ void _TASK_VEHICLE_FOLLOW_WAYPOINT_RECORDING_NO_DRIVER(Entity p0, int p1, int p2
  "calls": 102,
  "arg_cells": 23,
  "return_cells": 0,
- "evidence": "(vehicle, 21 flat params) -> FUN_144a9a090 builds the same waypoint struct and calls FUN_1459b17d0 with a null ped and the vehicle; the vehicle-only sibling of 0x24E30812CEDC0559, between the ADVANCED and flat forms in handler order"
+ "evidence": "(vehicle, 21 flat params) -> FUN_144a9a090 builds the same waypoint struct and calls FUN_1459b17d0 with a null ped and the vehicle; the vehicle-only sibling of 0x24E30812CEDC0559, between the ADVANCED and flat forms in handler order [RDR2 same native: _TASK_VEHICLE_FOLLOW_WAYPOINT_RECORDING_2] [RDR2 same native: _TASK_"
 }
 ```

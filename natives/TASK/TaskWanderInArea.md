@@ -23,6 +23,7 @@ void TASK_WANDER_IN_AREA(Ped p0, Vector3 p1, float p2, float p3, float p4, BOOL 
  "rva": "0x044CA610",
  "calls": 36,
  "arg_cells": 8,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xE054346CA3A0F315 (TASK_WANDER_IN_AREA)"
 }
 ```

@@ -19,8 +19,6 @@ BOOL _IS_SWITCH_LOADING_COMPLETE();
  "calls": 12,
  "arg_cells": 0,
  "return_cells": 1,
- "estimate": "STREAMING::_IS_SWITCH_LOADING_COMPLETE",
- "estimate_confidence": "low",
- "estimate_evidence": "True only while a player switch of type 4 runs (1476d4a40), its state byte is 1, sub-state 4 with flag 4 and all 0x5f ready bits set; scripts wait on it before continuing after a switch"
+ "evidence": "LOW: true when a switch runs with type 4 (multi, 1476d4a40), manager active, inter-character state 4, halt bit 0x4 still set and all 0x5f ready bits of 1476d4c58; scripts wait on it, then clear the halt. Before IS_SWITCH_READY_FOR_DESCENT."
 }
 ```

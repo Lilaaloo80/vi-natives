@@ -21,6 +21,7 @@ void REMOVE_MODEL_HIDE(Vector3 p0, float p1, Hash p2, BOOL p3);
  "rva": "0x03C11140",
  "calls": 72,
  "arg_cells": 5,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x3F38A98576F6213A (REMOVE_MODEL_HIDE)"
 }
 ```

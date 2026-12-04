@@ -1,7 +1,7 @@
 ---
 ns: POPULATION
 aliases: ["_CLEAR_AMBIENT_POPULATION_TYPE"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _CLEAR_ALL_AMBIENT_POPULATION_OF_TYPE
 
@@ -20,8 +20,6 @@ void _CLEAR_ALL_AMBIENT_POPULATION_OF_TYPE(int p0);
  "calls": 85,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "POPULATION::_CLEAR_ALL_AMBIENT_POPULATION_OF_TYPE",
- "estimate_confidence": "low",
- "estimate_evidence": "(type<4): sets one of four global request bytes 0x149E2566C..F, zeroed at the end of the population update; scripts call (0) beside _ENABLE_AMBIENT_POPULATION_TYPE-estimated 0xBEF1(0,0) and a helicopter/plane list; one-shot clear assumed"
+ "evidence": "(type<4) sets pending-clear byte 0x149E2566C+type that _ENABLE_AMBIENT_POPULATION_TYPE (same 0..3 enum) clears; scripts call it after disabling road population/type 0. Sorts _CLEAR_ACTIVE_PLAYER_ENTRIES < x < _CLEAR_ALL_AMBIENT_SPAWN_GROUPS."
 }
 ```

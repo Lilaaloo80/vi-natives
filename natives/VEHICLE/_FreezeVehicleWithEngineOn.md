@@ -20,8 +20,6 @@ void _FREEZE_VEHICLE_WITH_ENGINE_ON(Vehicle p0, BOOL p1);
  "calls": 9,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "VEHICLE::_FREEZE_VEHICLE_WITH_ENGINE_ON",
- "estimate_confidence": "low",
- "estimate_evidence": "Sets bit 18 of +0x10 of the vehicle component shared with TASK_HELI_CHASE; scripts set it to 1 on a parked vehicle next to SET_VEHICLE_KEEP_ENGINE_ON_WHEN_ABANDONED and 0 on cleanup."
+ "evidence": "LOW: sets bit 18 of +0x10 of the vehicle's +0x9c record; world events set 1 on a parked vehicle with SET_VEHICLE_KEEP_ENGINE_ON_WHEN_ABANDONED and visibility tracking, 0 at cleanup. Noun guessed."
 }
 ```

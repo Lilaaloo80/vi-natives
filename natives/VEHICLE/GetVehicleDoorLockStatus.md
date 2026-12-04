@@ -20,6 +20,7 @@ int GET_VEHICLE_DOOR_LOCK_STATUS(Vehicle p0);
  "rva": "0x04A86480",
  "calls": 39,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xC867FD144F2469D3 (GET_VEHICLE_DOOR_LOCK_STATUS)"
 }
 ```

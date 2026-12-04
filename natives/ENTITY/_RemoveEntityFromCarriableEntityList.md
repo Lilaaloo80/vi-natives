@@ -1,7 +1,7 @@
 ---
 ns: ENTITY
 aliases: ["_REMOVE_ENTITY_FROM_ENTITY_IGNORE_LIST"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _REMOVE_ENTITY_FROM_CARRIABLE_ENTITY_LIST
 
@@ -22,8 +22,6 @@ void _REMOVE_ENTITY_FROM_CARRIABLE_ENTITY_LIST(Entity p0, Entity p1, BOOL p2);
  "calls": 3,
  "arg_cells": 5,
  "return_cells": 0,
- "estimate": "ENTITY::_REMOVE_ENTITY_FROM_CARRIABLE_ENTITY_LIST",
- "estimate_confidence": "low",
- "estimate_evidence": "Gets a component of the first entity, finds the second in its handle list (+0x58, count +0x14), marks dirty and releases the slot; robberbankjob loops _GET_CARRIABLE_ENTITY_LIST_FROM_PED items through it."
+ "evidence": "0x03C10EF0->0x03C29B60: gets comp 0x140548400 (shared with _IS_ENTITY_TIED_DOWN) on parent, removes carriableEntity from 0x90-stride list (+0x14/+0x18), marks dirty & posts event; robberbankjob loops _GET_CARRIABLE_ENTITY_LIST_FROM_PED. Not REMOVE_FORCED_OBJECT."
 }
 ```

@@ -18,6 +18,7 @@ void VEHICLE_WAYPOINT_PLAYBACK_RESUME(Vehicle p0);
  "rva": "0x04A97000",
  "calls": 8,
  "arg_cells": 2,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xDC04FCAA7839D492 (VEHICLE_WAYPOINT_PLAYBACK_RESUME)"
 }
 ```

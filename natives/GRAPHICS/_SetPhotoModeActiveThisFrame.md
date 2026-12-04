@@ -16,8 +16,6 @@ void _SET_PHOTO_MODE_ACTIVE_THIS_FRAME();
  "calls": 2,
  "arg_cells": 0,
  "return_cells": 0,
- "estimate": "GRAPHICS::_SET_PHOTO_MODE_ACTIVE_THIS_FRAME",
- "estimate_confidence": "low",
- "estimate_evidence": "copies the frame counter into a global (THIS_FRAME pattern); visitcow calls it right before FREE_MEMORY_FOR_HIGH_QUALITY_PHOTO/BEGIN_TAKE_HIGH_QUALITY_PHOTO, gamemodes in its photo flow"
+ "evidence": "LOW: copies the frame counter 0x14abbef40 into 0x14692cf48 (THIS_FRAME stamp). visitcow calls it right before FREE_MEMORY_FOR_HIGH_QUALITY_PHOTO/BEGIN_TAKE_HIGH_QUALITY_PHOTO, gamemodes in its photo flow; reader not traced. Sorts _SET_PED_..<x<_SET_PLAYER_.."
 }
 ```

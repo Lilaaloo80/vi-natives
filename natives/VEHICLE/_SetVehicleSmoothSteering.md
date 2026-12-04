@@ -21,8 +21,6 @@ void _SET_VEHICLE_SMOOTH_STEERING(Vehicle p0, BOOL p1);
  "calls": 10,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "VEHICLE::_SET_VEHICLE_SMOOTH_STEERING",
- "estimate_confidence": "low",
- "estimate_evidence": "Driver-AI component (index 0x11) flags +0x14 bit 28 with notify 0x3c; set 1 on chase/race vehicles with SET_VEHICLE_IS_RACING, SET_DISABLE_SUPERDUMMY, max speed; noun guessed"
+ "evidence": "LOW: driver flags comp 0x30011 +0x14 bit 28, flag id 0x3c; set 1 on race/chase vehicles with SET_VEHICLE_IS_RACING, SET_DISABLE_SUPERDUMMY, _SET_SCRIPTED_VEHICLE_DRIVER_FLAG(0). Noun guessed; sorts after 0x93B1."
 }
 ```

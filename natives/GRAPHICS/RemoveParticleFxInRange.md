@@ -19,6 +19,7 @@ void REMOVE_PARTICLE_FX_IN_RANGE(Vector3 p0, float p1);
  "rva": "0x03C11470",
  "calls": 5,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x87B5905ECA623B68 (REMOVE_PARTICLE_FX_IN_RANGE)"
 }
 ```

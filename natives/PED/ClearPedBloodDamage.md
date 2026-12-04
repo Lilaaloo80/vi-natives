@@ -38,6 +38,7 @@ end
  "rva": "0x04BC7CA0",
  "calls": 94,
  "arg_cells": 2,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x8FE22675A5A45817 (CLEAR_PED_BLOOD_DAMAGE)"
 }
 ```

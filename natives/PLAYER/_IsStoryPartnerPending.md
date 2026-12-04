@@ -18,8 +18,6 @@ BOOL _IS_STORY_PARTNER_PENDING();
  "calls": 1,
  "arg_cells": 0,
  "return_cells": 1,
- "estimate": "PLAYER::_IS_STORY_PARTNER_PENDING",
- "estimate_confidence": "low",
- "estimate_evidence": "Returns player manager byte +0x13d, next to +0x13c read by _IS_SWITCH_PARTNER_ACTIVE; one call in story000 cleanup when flag 4 is set, result unused; what the flag means is unknown."
+ "evidence": "LOW: returns player manager byte +0x13d, beside +0x13c of _IS_SWITCH_PARTNER_ACTIVE; no native writes it. One story000 cleanup call with result unused. Window IsStoryCharacterUnlocked..IsStoryVehicle; noun guessed."
 }
 ```

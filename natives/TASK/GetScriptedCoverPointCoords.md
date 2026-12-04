@@ -20,6 +20,7 @@ Vector3 GET_SCRIPTED_COVER_POINT_COORDS(ScrHandle p0);
  "rva": "0x044BF4D0",
  "calls": 7,
  "arg_cells": 1,
- "return_cells": 2
+ "return_cells": 2,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x594A1028FC2A3E85 (GET_SCRIPTED_COVER_POINT_COORDS)"
 }
 ```

@@ -21,8 +21,6 @@ void _SET_ENTITY_PICKUP_REGISTERED(Entity p0, BOOL p1);
  "calls": 1,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "OBJECT::_SET_ENTITY_PICKUP_REGISTERED",
- "estimate_confidence": "low",
- "estimate_evidence": "Pickup component of the entity (same path as 0x1CA2): bit 20 of +0x28 = bool, refreshing the pickup when set; the caller sets it on a freshly created pickup object when the creation was not cancelled."
+ "evidence": "LOW: (entity, BOOL): same pickup component path as 0x1CA2, flag bit 20 of +0x28, refreshing the pickup when set; the arcade script sets it on a freshly created pickup object. Sorts after _SET_ENTITY_GHOSTED_FOR_TEAM."
 }
 ```

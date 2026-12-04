@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x33C12DA87A6E1196
-void _PLAYER_PED_SET_FLAG_ENABLED(int p0, BOOL p1);
+void _PLAYER_PED_SET_FLAG_ENABLED(Player p0, BOOL p1);
 ```
 
 ## Parameters
@@ -20,8 +20,6 @@ void _PLAYER_PED_SET_FLAG_ENABLED(int p0, BOOL p1);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "PLAYER::_PLAYER_PED_SET_FLAG_ENABLED",
- "estimate_confidence": "low",
- "estimate_evidence": "Stores !toggle in bit 0 of player ped component +0x1008; arcade survivor calls it with !p3 beside SET_CREATE_RANDOM_COPS(!p3) and SET_ALLOW_ANY_WEAPON_DROP(!p3); what the bit gates is unknown."
+ "evidence": "LOW: stores !toggle in bit 0 of player ped component +0x1008; arcade survivor passes !p3 beside SET_CREATE_RANDOM_COPS(!p3), SET_ALLOW_ANY_WEAPON_DROP(!p3). Bit meaning unknown; rva between PLAYER_PED_ID and _PLAYER_SET_BREATH_*."
 }
 ```

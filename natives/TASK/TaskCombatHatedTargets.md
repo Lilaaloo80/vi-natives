@@ -25,6 +25,7 @@ void TASK_COMBAT_HATED_TARGETS(Ped p0, Vector3 p1, float p2, int p3, int p4, int
  "rva": "0x044C4890",
  "calls": 1489,
  "arg_cells": 10,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x8182B561A29BD597 (TASK_COMBAT_HATED_TARGETS)"
 }
 ```

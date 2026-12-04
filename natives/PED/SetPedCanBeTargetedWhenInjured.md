@@ -19,6 +19,7 @@ void SET_PED_CAN_BE_TARGETED_WHEN_INJURED(Ped p0, BOOL p1);
  "rva": "0x04BD80F0",
  "calls": 94,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x638C03B0F9878F57 (SET_PED_CAN_BE_TARGETED_WHEN_INJURED)"
 }
 ```

@@ -1,6 +1,6 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _TRY_GET_LOCATION_NUM_SUBLOCATIONS
 
@@ -21,8 +21,6 @@ int _TRY_GET_LOCATION_NUM_SUBLOCATIONS(int p0);
  "calls": 2,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "MISC::_TRY_GET_LOCATION_NUM_SUBLOCATIONS",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_145af6930: store DAT_149e25720 swiss map entry (0x40 bytes), returns count at +0x44 (0 when absent); scripts allocate an array of that size and fill it with 0xA879(id, i). Returns int, not bool."
+ "evidence": "Location entry by id (1456b3cf0 on *0x149e25720), returns the count at entry +0x44 (0 if absent); scripts size an array with it and fill it via 0xA879 (_TRY_GET_LOCATION_SUBLOCATION_AT_INDEX, same +0x44 bound). Returns int, not bool."
 }
 ```

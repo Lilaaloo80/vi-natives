@@ -21,8 +21,6 @@ void _SET_COMPASS_OBJECTIVE_AREA(Vector3 p0, float p1);
  "calls": 10,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "HUD::_SET_COMPASS_OBJECTIVE_AREA",
- "estimate_confidence": "low",
- "estimate_evidence": "Writes a vector at +0x40 and a float at +0x50 of the blip-type manager 1474f8b28 (the one 0xF2E4 edits) and notifies its listener; scripts call it with a non-default coord just before 0xF2E4(type, 1)"
+ "evidence": "LOW: writes centre (+0x40) and radius (+0x50) of UI state manager 1474f8b28 and notifies its listener; shared calls it with the wanted search radius just before 0xF2E4(\"escaping\",1). Noun kept from prior label; window _SET_CATALOG.._SET_COVER"
 }
 ```

@@ -21,8 +21,6 @@ void _SET_WANTED_DISPATCH_SEARCH_ENABLED(int p0, BOOL p1);
  "calls": 3,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "LAW::_SET_WANTED_DISPATCH_SEARCH_ENABLED",
- "estimate_confidence": "low",
- "estimate_evidence": "Writes the bool to bit 61 of incident flags +0xb240 then re-runs 1413cd480, which recomputes the search state from the search centre +0x2ad0; scripts call it last in incident setup with 1."
+ "evidence": "LOW: on a type-1 incident sets bit 61 of +0xb240 then reruns the search-state update (1413cd480, shared with _SET_WANTED_SUPPRESSED); introprologue calls it last in incident setup. Sorts _SET_WANTED_DISPATCH_RESPONSE_FLAG < x < _SET_WANTED_ESCAPE_TIME."
 }
 ```

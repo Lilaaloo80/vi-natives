@@ -1,7 +1,7 @@
 ---
 ns: STREAMING
 aliases: ["_CLEAR_HALT_ALT_PLAYER_SWITCH_STAGE"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _CLEAR_HALT_AFTER_MULTI_SWITCH_LOAD
 
@@ -17,8 +17,6 @@ void _CLEAR_HALT_AFTER_MULTI_SWITCH_LOAD();
  "calls": 19,
  "arg_cells": 0,
  "return_cells": 0,
- "estimate": "STREAMING::_CLEAR_HALT_AFTER_MULTI_SWITCH_LOAD",
- "estimate_confidence": "low",
- "estimate_evidence": "if a player switch is in progress (1451ed070) and the multi-switch manager is active (byte 1476d4c38) clears bit 0x4 of its halt flags 1476d4c40; scripts call it once a load finishes"
+ "evidence": "If a switch is in progress and the multi-switch manager (1476d4c38) is active, clears bit 0x4 of its halt flags 1476d4c40; antiquegive calls it after _IS_SWITCH_LOADING_COMPLETE (which needs that bit set). Sorts before _CLEAR_HALT_ASCENT."
 }
 ```

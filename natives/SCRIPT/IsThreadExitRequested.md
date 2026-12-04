@@ -17,6 +17,7 @@ BOOL IS_THREAD_EXIT_REQUESTED();
  "rva": "0x04460600",
  "calls": 2,
  "arg_cells": 0,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x9E4EF615E307FBBE (IS_THREAD_EXIT_REQUESTED)"
 }
 ```

@@ -20,8 +20,6 @@ void _GET_MODEL_ITEM_KEYS(Any p0, Any* p1);
  "calls": 2,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "ITEMDATABASE::_GET_MODEL_ITEM_KEYS",
- "estimate_confidence": "low",
- "estimate_evidence": "Table DAT_14a922f30 keyed by the hash fills a script array of item keys; only wrapper calls in native.cs/shared. Noun guessed."
+ "evidence": "LOW: vehicle model table 14a922f30 (as _GET_ALL_VEHICLE_MODEL_TAGS) by 64-bit key; walks record +0x48 groups and pushes every child item key +0x20 into a script array. Kind 1 of the pair with _GET_MODEL_ITEMS in shared."
 }
 ```

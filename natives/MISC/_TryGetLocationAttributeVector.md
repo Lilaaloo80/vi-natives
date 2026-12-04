@@ -1,13 +1,13 @@
 ---
 ns: MISC
 aliases: ["TUNABLE_GET_TEXT_LABEL_HASH"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _TRY_GET_LOCATION_ATTRIBUTE_VECTOR
 
 ```c
 // 0xBB8624235B4B2E37
-BOOL _TRY_GET_LOCATION_ATTRIBUTE_VECTOR(int p0, int p1, Any* p2);
+BOOL _TRY_GET_LOCATION_ATTRIBUTE_VECTOR(int p0, Hash p1, Any* p2);
 ```
 
 ## Parameters
@@ -24,8 +24,6 @@ BOOL _TRY_GET_LOCATION_ATTRIBUTE_VECTOR(int p0, int p1, Any* p2);
  "calls": 1,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "MISC::_TRY_GET_LOCATION_ATTRIBUTE_VECTOR",
- "estimate_confidence": "low",
- "estimate_evidence": "Store 0x149e25720 via FUN_145ec2f10: binary search by attribute key then by int location id in the table at +2-cell value; Method_11 with a 2-cell default. Same typed-table layout as the 4-arg instance twins; suffix from width/default."
+ "evidence": "Store *0x149e25720+0x30 table +0x68: bsearch attribute key then int id, writes 2 cells, 2-cell default to out, true if found; script Method_11 returns it or default. Int-keyed twin of _TRY_GET_INSTANCE_ATTRIBUTE_*; type order matches rva."
 }
 ```

@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x204BCBA2DC0FB235
-Entity _GET_COMPOUND_ITEM_DATA(int p0, int p1);
+Any _GET_COMPOUND_ITEM_DATA(Hash p0, int p1);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ Entity _GET_COMPOUND_ITEM_DATA(int p0, int p1);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 2,
- "estimate": "MISC::_GET_COMPOUND_ITEM_DATA",
- "estimate_confidence": "low",
- "estimate_evidence": "143c31440: record via the lookup _GET_COMPOUND_NUM_COMPLETED_TASKS uses; scans 24-byte entries at +0xd0 (count +0xd8) for key and returns its sub-array (ptr +8, count +0x10, elem size 8). One shared.cs caller copies the array into a struct list."
+ "evidence": "LOW: compound record (142afa5a0) 24-byte entries +0xd0 (count +0xd8) matched by key -> array view {ptr, count, elem 8}; shared.cs keys it by a level-entry field and reads each element as item hash + ushort quantity priced with sell_shop_default."
 }
 ```

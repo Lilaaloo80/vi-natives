@@ -55,8 +55,6 @@ print(wearingGloves, wearingSunglasses)
  "calls": 19,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "PED::_IS_PED_WEARING_ITEM_IN_CATEGORY",
- "estimate_confidence": "low",
- "estimate_evidence": "(ped, hash): appearance component through 1402255d0 looks the hash up in the global set 0x1490972ac and tests the ped's worn items; scripts pick bandana/hat variants (base/Down/raised) by it"
+ "evidence": "(ped, hash)->BOOL: appearance component, looks the hash up in global set 0x1490972AC and tests the ped's worn items; story/shared scripts use it like 0x96E9 (0x00636E10 on female player, 0x9C5D9C90). Sorts _IS_PED_ALERTED < x < _IS_PED_WEARING_ITEM_WITH_TAG."
 }
 ```

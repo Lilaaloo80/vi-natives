@@ -21,6 +21,7 @@ BOOL IS_VEHICLE_SEAT_FREE(Vehicle p0, int p1);
  "rva": "0x04A8A720",
  "calls": 67,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xE052C1B1CAA4ECE4 (IS_VEHICLE_SEAT_FREE)"
 }
 ```

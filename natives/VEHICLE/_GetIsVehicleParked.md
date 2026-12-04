@@ -1,6 +1,6 @@
 ---
 ns: VEHICLE
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _GET_IS_VEHICLE_PARKED
 
@@ -21,8 +21,6 @@ BOOL _GET_IS_VEHICLE_PARKED(Vehicle p0);
  "calls": 17,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "VEHICLE::_GET_IS_VEHICLE_PARKED",
- "estimate_confidence": "low",
- "estimate_evidence": "Vehicle component 144eb34d0 flags +0x10: true when bit1 set, else bit3; scripts use it with !IS_VEHICLE_STOPPED and to advance decorator states on a tagged vehicle; meaning of the bits guessed."
+ "evidence": "Component 0x30023 flags +0x10 bit1 (written by the _SET_VEHICLE_PARKED helper) or bit3; _IS_VEHICLE_GOING_BACKWARDS returns 0 on bit1; scripts wait for it or IS_VEHICLE_STOPPED. Window GROUNDED..STUCK"
 }
 ```

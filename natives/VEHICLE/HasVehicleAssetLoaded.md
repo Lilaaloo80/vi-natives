@@ -20,6 +20,7 @@ BOOL HAS_VEHICLE_ASSET_LOADED(int p0);
  "rva": "0x04A883D0",
  "calls": 3,
  "arg_cells": 1,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xB935F3154BC913C8 (HAS_VEHICLE_ASSET_LOADED)"
 }
 ```

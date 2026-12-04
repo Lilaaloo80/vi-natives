@@ -1,7 +1,7 @@
 ---
 ns: MISC
 aliases: ["_TELEMETRY_ACTIVITY_SET_FIELD_UINT"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _TELEMETRY_EVENT_SET_UINT
 
@@ -22,8 +22,6 @@ void _TELEMETRY_EVENT_SET_UINT(int p0, int p1, int p2);
  "calls": 28,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "MISC::_TELEMETRY_EVENT_SET_UINT",
- "estimate_confidence": "low",
- "estimate_evidence": "Twin of 0xC654 requiring field type byte 4, 4-byte write; scripts set fields 1/6 with uint values, often after 0x629D; the unsigned type word is a guess"
+ "evidence": "Event field setter twin: field type byte must be 4, 4-byte write; scripts pass unsigned/hash values (vehicle name hash to field 12, high words of longs) and reset field 6 to 0 after a keep-alive send; last before _TELEMETRY_FAST_TRAVEL"
 }
 ```

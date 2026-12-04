@@ -21,6 +21,7 @@ int GET_TIME_DIFFERENCE(int p0, int p1);
  "rva": "0x04C13D70",
  "calls": 11,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xA2C6FC031D46FFF0 (GET_TIME_DIFFERENCE)"
 }
 ```

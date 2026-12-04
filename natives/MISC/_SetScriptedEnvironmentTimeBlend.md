@@ -1,6 +1,6 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _SET_SCRIPTED_ENVIRONMENT_TIME_BLEND
 
@@ -19,8 +19,6 @@ void _SET_SCRIPTED_ENVIRONMENT_TIME_BLEND(float p0);
  "calls": 2,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "MISC::_SET_SCRIPTED_ENVIRONMENT_TIME_BLEND",
- "estimate_confidence": "low",
- "estimate_evidence": "Same environment singleton as SET_SNOW; scales the active entry's duration (+0xc) by the float and moves the clock by the change (reaches ADD_TO_CLOCK_TIME's helper); scripts call it with the same 0..1 lerp as SET_SNOW."
+ "evidence": "Script's env-preset stage: duration (+0x14) * t moves the clock through the ADD_TO_CLOCK_TIME helper; scripts call it with the same 0..1 lerp as SET_SNOW. Twin of 0xB95D. Window SET_RANDOM_WEATHER_TYPE..SET_SNOW."
 }
 ```

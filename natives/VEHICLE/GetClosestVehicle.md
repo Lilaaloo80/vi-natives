@@ -23,6 +23,7 @@ Vehicle GET_CLOSEST_VEHICLE(Vector3 p0, float p1, Hash p2, int p3);
  "rva": "0x04A824C0",
  "calls": 1,
  "arg_cells": 5,
- "return_cells": 2
+ "return_cells": 2,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x52F45D033645181B (GET_CLOSEST_VEHICLE)"
 }
 ```

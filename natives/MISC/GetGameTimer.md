@@ -45,6 +45,7 @@ print(('Waited %d ms of game time'):format(elapsed))
  "rva": "0x03E85810",
  "calls": 13957,
  "arg_cells": 0,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x4F67E8ECA7D3F667 (GET_GAME_TIMER)"
 }
 ```

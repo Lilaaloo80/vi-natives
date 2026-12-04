@@ -1,6 +1,6 @@
 ---
 ns: PERSCHAR
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _PERSCHAR_UNFREEZE_SCHEDULE
 
@@ -19,8 +19,6 @@ void _PERSCHAR_UNFREEZE_SCHEDULE(Entity p0);
  "calls": 38,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "PERSCHAR::_PERSCHAR_UNFREEZE_SCHEDULE",
- "estimate_confidence": "low",
- "estimate_evidence": "perschar index via resolver 140445600; clears *(rec+0x28)+0x41, the flag 0xFDDF sets; scripts call it on release, followed by _ENABLE_PERSISTENT_CHARACTER"
+ "evidence": "Clears byte +0x41 of the perschar record +0x28, the flag _PERSCHAR_FREEZE_SCHEDULE (0xFDDF) sets while snapshotting the schedule entry +0x10 into +0x44. Scripts call it on release. Sorts right after FREEZE, before _PLAY_ENTITY_FOCUS_TRANSITION."
 }
 ```

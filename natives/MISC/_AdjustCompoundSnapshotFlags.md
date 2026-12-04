@@ -1,13 +1,13 @@
 ---
 ns: MISC
 aliases: ["_CLAIM_COMPOUND"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _ADJUST_COMPOUND_SNAPSHOT_FLAGS
 
 ```c
 // 0x1790CCB4DF2EC0CF
-void _ADJUST_COMPOUND_SNAPSHOT_FLAGS(int p0, int p1, int p2);
+void _ADJUST_COMPOUND_SNAPSHOT_FLAGS(Hash p0, Hash p1, int p2);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ void _ADJUST_COMPOUND_SNAPSHOT_FLAGS(int p0, int p1, int p2);
  "calls": 3,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "MISC::_ADJUST_COMPOUND_SNAPSHOT_FLAGS",
- "estimate_confidence": "low",
- "estimate_evidence": "(compound, owner, flags): stores owner at +0x28 and flags at +0x2c of the compound record (142afa5f0) when they change and posts a compound event. Scripts call it after _CREATE_SNAPSHOT_OF_COMPOUND and OR new bits into the flags they read back."
+ "evidence": "0x03C05280->0x03c37750 stores (owner,flags) at +0x28/+0x2c of compound record (0x142afa5f0) on change and posts event type 2 (0x145cc9da0); shared.cs calls after _CREATE_SNAPSHOT_OF_COMPOUND. Not COPY_SCRIPT_STRUCT; fits ADD_VEG_MODIFIER_SPHERE..CREATE_GRAVITY_WELL."
 }
 ```

@@ -20,8 +20,6 @@ void _SUPPRESS_WITNESS_REPORTS_FOR_PED(Ped p0, BOOL p1);
  "calls": 28,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "LAW::_SUPPRESS_WITNESS_REPORTS_FOR_PED",
- "estimate_confidence": "low",
- "estimate_evidence": "Same law component as 0x7B8D, sets/clears bit 24 of +0x10; always called right after 0x7B8D on the same ped with the same toggle; exact meaning of the bit unread."
+ "evidence": "LOW: sets bit 24 of ped law component +0x10; always called right after 0x7B8D on the same ped and toggle; bit 25 sibling is _SUPPRESS_WITNESSES_FOR_PED, next in sort order. Window SUPPRESS_CRIME_THIS_FRAME..UNPIN_INTERIOR."
 }
 ```

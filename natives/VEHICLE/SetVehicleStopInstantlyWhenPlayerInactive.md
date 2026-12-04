@@ -19,6 +19,7 @@ void SET_VEHICLE_STOP_INSTANTLY_WHEN_PLAYER_INACTIVE(Vehicle p0, BOOL p1);
  "rva": "0x04A94960",
  "calls": 3,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xC84E138448507567 (SET_VEHICLE_STOP_INSTANTLY_WHEN_PLAYER_INACTIVE)"
 }
 ```

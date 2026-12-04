@@ -21,10 +21,6 @@ void _SET_VEHICLE_AIR_CONTROL_ENABLED(Vehicle p0, BOOL p1);
  "calls": 14,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "VEHICLE::_SET_VEHICLE_AIR_CONTROL_ENABLED",
- "estimate_confidence": "low",
- "estimate_evidence": "(vehicle, bool): control component 0xc (144ec2d10, shared with GET_LANDING_GEAR_STATE / control input natives) byte +0x14d = bool; one program sets 1 when resetting player-driving state; noun guessed",
- "scripthook_vi_guess": "SET_VEHICLE_ACTIVE_DURING_PLAYBACK",
- "scripthook_vi_confidence": "inferred-medium"
+ "evidence": "LOW: control comp (SharedBy44, as landing-gear and control-input natives) byte +0x14d = bool; one program sets 1 when resetting player driving state. Window SetVehicleAi.. < X < _SET_VEHICLE_ALARM_TIME; noun guessed."
 }
 ```

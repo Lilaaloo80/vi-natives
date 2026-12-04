@@ -21,8 +21,6 @@ void _SET_FORCED_FACING_COORDS(Ped p0, Vector3 p1);
  "calls": 9,
  "arg_cells": 4,
  "return_cells": 0,
- "estimate": "PED::_SET_FORCED_FACING_COORDS",
- "estimate_confidence": "low",
- "estimate_evidence": "(ped,vector): same ped component 0x20043: finite vector to +0xca0 (dirty bit 1), then clears the entity target slots +0xcd0/+0xd30; story script calls it on PLAYER_PED_ID with a stored position."
+ "evidence": "LOW: same sports/game-ped component: finite vector to +0xca0 (dirty 1), clears entity target slots +0xcd0/+0xd30; sibling of _SET_FORCED_FACING_ANGLE/_OBJECT; script passes a stored position on PLAYER_PED_ID; noun guessed"
 }
 ```

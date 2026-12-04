@@ -22,8 +22,6 @@ float _GET_PED_TOTAL_ARMOUR(Ped p0);
  "calls": 3,
  "arg_cells": 2,
  "return_cells": 1,
- "evidence": "FUN_140fe08b0(ped,&cur,&max,6) sums current values of the six slot pools (+0x188+i*0x18, each present only with a pointer) of the health component; scripts test > 0 next to worn-item tag checks. Armour is a guess. | third blind reading agrees: _GET_PED_TOTAL_ARMOUR",
- "scripthook_vi_guess": "GET_PED_TO_PLAYER_WEAPON_DAMAGE_MODIFIER",
- "scripthook_vi_confidence": "inferred-medium"
+ "evidence": "FUN_140fe08b0(ped,&cur,&max,6) sums current values of the six slot pools (+0x188+i*0x18, each present only with a pointer) of the health component; scripts test > 0 next to worn-item tag checks. Armour is a guess. | third blind reading agrees: _GET_PED_TOTAL_ARMOUR"
 }
 ```

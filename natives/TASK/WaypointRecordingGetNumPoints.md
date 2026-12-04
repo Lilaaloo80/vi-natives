@@ -21,6 +21,7 @@ BOOL WAYPOINT_RECORDING_GET_NUM_POINTS(int p0, int* p1);
  "rva": "0x04A979D0",
  "calls": 151,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x5343532C01A07234 (WAYPOINT_RECORDING_GET_NUM_POINTS)"
 }
 ```

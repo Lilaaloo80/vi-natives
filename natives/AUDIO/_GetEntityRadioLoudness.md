@@ -1,6 +1,6 @@
 ---
 ns: AUDIO
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _GET_ENTITY_RADIO_LOUDNESS
 
@@ -21,8 +21,6 @@ float _GET_ENTITY_RADIO_LOUDNESS(Entity p0);
  "calls": 2,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "AUDIO::_GET_ENTITY_RADIO_LOUDNESS",
- "estimate_confidence": "low",
- "estimate_evidence": "Entity radio audio object float +0x39C, or emitter path 142470850; script buckets it 0..1 into three levels and waits for it to settle; sorts between _GET_ENTITY_RADIO_GENRE and _GET_ENTITY_RADIO_STATION"
+ "evidence": "Returns the entity radio emitter float +0x39C (or the instance value). The radio-device class sets 0.25/0.75/1.0 through the entity radio volume setter 0x3ABE and waits until this is within 0.1. Window forbids VOLUME (IsOn<x<Station)."
 }
 ```

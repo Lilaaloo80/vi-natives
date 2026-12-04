@@ -20,6 +20,7 @@ BOOL IS_SCRIPTED_CONVERSATION_LOADED(int p0);
  "rva": "0x04BF6910",
  "calls": 424,
  "arg_cells": 1,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xDF0D54BE7A776737 (IS_SCRIPTED_CONVERSATION_LOADED)"
 }
 ```

@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x0A7E1E76CA3769B7
-void _REVOKE_SCRIPT_INTERRUPT_REQUEST(int p0);
+void _REVOKE_SCRIPT_INTERRUPT_REQUEST(Hash p0);
 ```
 
 ## Parameters
@@ -20,8 +20,6 @@ void _REVOKE_SCRIPT_INTERRUPT_REQUEST(int p0);
  "calls": 54,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "SCRIPT::_REVOKE_SCRIPT_INTERRUPT_REQUEST",
- "estimate_confidence": "low",
- "estimate_evidence": "(key hash) -> 144be3e30 -> 141dc5300(DAT_14a9ec928, category 1, key): removes the (thread, key) hold that 0x0B8F0D65765931F0 adds; keys are script hashes or css_ufoaes; what category 1 inhibits is not identified"
+ "evidence": "LOW: removes the caller's (hash) hold from category 1 of hold table 0x14a9ec928 (141dc5300); adder is 0x0B8F. Always called with the category-0 remover. Sorts _REVIVE_PERSCHAR < x < category-0 twin; category effect unknown."
 }
 ```

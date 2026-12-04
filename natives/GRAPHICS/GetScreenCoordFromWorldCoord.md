@@ -22,6 +22,7 @@ BOOL GET_SCREEN_COORD_FROM_WORLD_COORD(Vector3 p0, float* p1, float* p2);
  "rva": "0x03C0C570",
  "calls": 40,
  "arg_cells": 4,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xCB50D7AFCC8B0EC6 (GET_SCREEN_COORD_FROM_WORLD_COORD)"
 }
 ```

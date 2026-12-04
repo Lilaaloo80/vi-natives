@@ -1,6 +1,6 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _SET_INSTANCE_PARENT
 
@@ -20,8 +20,6 @@ void _SET_INSTANCE_PARENT(int p0, int p1);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "MISC::_SET_INSTANCE_PARENT",
- "estimate_confidence": "low",
- "estimate_evidence": "(handle, handle) -> record(h1) +0x1c = record(h2) +4 in pool DAT_14a922ec8; gamemodes passes a handle obtained from a GUID lookup as the second; relation word guessed"
+ "evidence": "0x04A8FF70 (2/0): leaf setter 0x144aa1ad0 copies record(h2)+0x04 hash into record(h1)+0x1c in instance pool 0x14a922ec8. gamemodes.cs passes handle from _TRY_GET_HANDLE_FROM_GUID as second arg; sits between _OPTION_FLAG and _STATE in SET_HELI..SET_MISSION."
 }
 ```

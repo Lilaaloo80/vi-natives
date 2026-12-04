@@ -1,12 +1,12 @@
 ---
 ns: ITEMDATABASE
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-high
 ---
 ## _ITEMDATABASE_GET_BUNDLE_PRICE_MODIFIERS
 
 ```c
 // 0x3FBA615FA8BDD24A
-BOOL _ITEMDATABASE_GET_BUNDLE_PRICE_MODIFIERS(int p0, Any p1, int p2);
+BOOL _ITEMDATABASE_GET_BUNDLE_PRICE_MODIFIERS(Hash p0, Any* p1, int p2);
 ```
 
 ## Parameters
@@ -23,8 +23,6 @@ BOOL _ITEMDATABASE_GET_BUNDLE_PRICE_MODIFIERS(int p0, Any p1, int p2);
  "calls": 1,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "ITEMDATABASE::_ITEMDATABASE_GET_BUNDLE_PRICE_MODIFIERS",
- "estimate_confidence": "low",
- "estimate_evidence": "(key, &array, 0): cost DB 14abb9aa8 table +0x90 lookup then the price-modifier array writer (as _GET_ITEM_PRICE_MODIFIERS); script filters the list with 0xD60F. Bundle noun from its place after _GET_BUNDLE_INFO."
+ "evidence": "Cost DB 14abb9aa8 +0x90 lookup then the modifier array writer of _GET_ITEM/_GET_AWARD_PRICE_MODIFIERS; shared.cs calls it on a bundle (beside IS_BUNDLE_VALID/GET_BUNDLE_INFO) and filters with 0xD60F. Sorts GET_BUNDLE_ITEM_DATA < x < GET_DEFAULT_ITEM_SLOT."
 }
 ```

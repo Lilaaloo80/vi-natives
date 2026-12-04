@@ -22,6 +22,6 @@ BOOL _ARE_WITNESSES_ENABLED_FOR_PED(Ped p0);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 1,
- "evidence": "resolves ped, returns bit 1 of byte +0x13 of its law/wanted component (0x14053c150); one call site gates _ENABLE_DISPATCH_LAW_2(player,0) on it; sorts after ARE_WITNESSES_ACTIVE | third blind reading agrees: _ARE_WITNESSES_SUPPRESSED_FOR_PED"
+ "evidence": "resolves ped, returns bit 1 of byte +0x13 of its law/wanted component (0x14053c150); one call site gates _ENABLE_DISPATCH_LAW_2(player,0) on it; sorts after ARE_WITNESSES_ACTIVE | third blind reading agrees: _ARE_WITNESSES_SUPPRESSED_FOR_PED [RDR2 same native: _ARE_LAW_PEDS_ENABLED_FOR_TRAIN] [RDR2 same native: _ARE_LA"
 }
 ```

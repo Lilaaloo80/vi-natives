@@ -1,6 +1,6 @@
 ---
 ns: AUDIO
-confidence: rage.tools exe-behaviour+list
+confidence: rage.tools hash-proven
 ---
 ## RESTART_SCRIPTED_CONVERSATION
 
@@ -19,6 +19,6 @@ void RESTART_SCRIPTED_CONVERSATION(int p0);
  "calls": 367,
  "arg_cells": 1,
  "return_cells": 0,
- "evidence": "conversation by id (142aa6c00 over DAT_14ab739c0) -> clears pause flag 0x10 at +0x218, the flag PAUSE_SCRIPTED_CONVERSATION sets (142a993d0): the GTA V restart-after-pause; its C++ command was renamed in GTA VI, so it sorts among UN* and is no order anchor"
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x9AEB285D1818C9AC (RESTART_SCRIPTED_CONVERSATION)"
 }
 ```

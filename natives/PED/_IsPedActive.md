@@ -23,8 +23,6 @@ BOOL _IS_PED_ACTIVE(Ped p0, int p1);
  "calls": 15769,
  "arg_cells": 3,
  "return_cells": 1,
- "evidence": "FUN_140437210(ped,flags): ped exists and is not dead/dying/ragdoll/knocked out (FUN_140437460/550/510/440, FUN_144f988f0), flag bits 1,2,4,1024 exempting states; 15769 calls, flags 1026 almost always; stem must be IS_PED_A[B-H] between IS_PED_A_PLAYER and IS_PED_AIMING_FROM_COVER",
- "scripthook_vi_guess": "VI_IS_PED_USABLE",
- "scripthook_vi_confidence": "verified-descriptive"
+ "evidence": "FUN_140437210(ped,flags): ped exists and is not dead/dying/ragdoll/knocked out (FUN_140437460/550/510/440, FUN_144f988f0), flag bits 1,2,4,1024 exempting states; 15769 calls, flags 1026 almost always; stem must be IS_PED_A[B-H] between IS_PED_A_PLAYER and IS_PED_AIMING_FROM_COVER"
 }
 ```

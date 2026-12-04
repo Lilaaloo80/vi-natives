@@ -25,6 +25,7 @@ BOOL IS_POINT_IN_ANGLED_AREA(Entity p0, Vector3 p1, Vector3 p2, float p3, BOOL p
  "rva": "0x04C14290",
  "calls": 4,
  "arg_cells": 9,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x2A70BAE8883E4C81 (IS_POINT_IN_ANGLED_AREA)"
 }
 ```

@@ -21,8 +21,6 @@ BOOL _IS_BREACHABLE_DOOR(Any p0);
  "calls": 2,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "OBJECT::_IS_BREACHABLE_DOOR",
- "estimate_confidence": "low",
- "estimate_evidence": "Door record (140686700) flags+0x34 & 0x200040 == 0x40; shared.cs treats a door as passable when !_IS_LOCKED_DOOR || 0x5ABD(door) || this(door), so the flag lets a locked door be got through; adjective guessed"
+ "evidence": "LOW: 1/1; door record flags +0x34 & 0x200040 == 0x40. shared.cs treats a locked door as passable when this or 0x5ABD holds. Sorts _IS_BARRED_DOOR < x < _IS_BROKEN_DOOR; adjective guessed."
 }
 ```

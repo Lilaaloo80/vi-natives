@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xE69C8C59E50E965F
-BOOL _DOES_TRACKED_TARGET_MATCH_ENTITY(Entity p0, Entity p1);
+BOOL _DOES_TRACKED_TARGET_MATCH_ENTITY(Ped p0, Entity p1);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ BOOL _DOES_TRACKED_TARGET_MATCH_ENTITY(Entity p0, Entity p1);
  "calls": 2,
  "arg_cells": 4,
  "return_cells": 1,
- "estimate": "PED::_DOES_TRACKED_TARGET_MATCH_ENTITY",
- "estimate_confidence": "low",
- "estimate_evidence": "ped targeting comp FUN_144f20050, finds entity's entry via the function CAN_PED_SEE_PED_CACHED uses, true when entry byte +0x204 == 1; scripts call with ped/player pairs beside CAN_PED_SEE_PED_CACHED"
+ "evidence": "LOW: (ped,entity)->BOOL: ped targeting comp, finds entity's entry with the CAN_PED_SEE_PED_CACHED lookup, true when entry byte +0x204==1; used beside CAN_PED_SEE_PED_CACHED. Window forces DoesThread..DoesVariation"
 }
 ```

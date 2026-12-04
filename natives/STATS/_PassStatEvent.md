@@ -16,8 +16,6 @@ void _PASS_STAT_EVENT();
  "calls": 4,
  "arg_cells": 0,
  "return_cells": 0,
- "estimate": "STATS::_PASS_STAT_EVENT",
- "estimate_confidence": "low",
- "estimate_evidence": "Takes a message from pool 148568a78, constructs it and posts it through the metrics queue (gated by the 1485687c0 flag that 0x189A returns); called at the end of two shared.cs flows"
+ "evidence": "LOW: allocates a fixed metric message from pool 0x148568a78 and posts it through the telemetry queue (gated by flag 0x1485687c0 shared with _STAT_MISSION_START); called at the end of two shared.cs flows. Window OVERRIDE_LODSCALE..PED_HAS_USE_SCENARIO_TASK."
 }
 ```

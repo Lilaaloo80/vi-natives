@@ -22,8 +22,6 @@ BOOL _HAS_LOCKS_FOR_GUID(Entity p0);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "SCRIPT::_HAS_LOCKS_FOR_GUID",
- "estimate_confidence": "low",
- "estimate_evidence": "16-byte GUID -> GUID map DAT_14a922c08 record: true when +0x64 is nonzero or any list entry (+0x74 count, +0x78) has byte +4 set; complement-like of 0x4CA9; noun is a guess"
+ "evidence": "LOW: GUID content-map record: true when int +0x64 is nonzero or any entry of list +0x78 (count +0x74) has byte +4 set; +0x64 is what _IS_ENABLED_FOR_GUID tests, so roughly its complement. Window HAS_INSTANT_FILL..HAS_PED_GOT_WEAPON."
 }
 ```

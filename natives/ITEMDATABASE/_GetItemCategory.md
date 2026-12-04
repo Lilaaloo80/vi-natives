@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x84DF289BC5755C43
-int _GET_ITEM_CATEGORY(int p0);
+Hash _GET_ITEM_CATEGORY(Hash p0);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ int _GET_ITEM_CATEGORY(int p0);
  "calls": 50,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "ITEMDATABASE::_GET_ITEM_CATEGORY",
- "estimate_confidence": "low",
- "estimate_evidence": "Item database DAT_14ab83eb8 lookup (141a1fce0); when loaded (+0x19) returns def+0x10 -> +0x10, else -1; a script compares the value for a vehicle's 'livery' slot item with 0x64A02C1A."
+ "evidence": "LOW: item database 14ab83eb8 lookup (shared with ammo natives), loaded (+0x19) -> def+0x10 -> +0x10, else -1; 50 calls, a mission compares the livery slot item's value with 0x64A02C1A. Window GetIsWaypointRecordingLoaded..GetItemParentKey."
 }
 ```

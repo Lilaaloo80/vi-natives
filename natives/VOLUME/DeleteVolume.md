@@ -39,6 +39,7 @@ volume = 0
  "rva": "0x04A80580",
  "calls": 318,
  "arg_cells": 1,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x43F867EF5C463A53 (DELETE_VOLUME)"
 }
 ```

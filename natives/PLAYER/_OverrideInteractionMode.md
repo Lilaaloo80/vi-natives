@@ -20,8 +20,6 @@ void _OVERRIDE_INTERACTION_MODE(BOOL p0, int p1);
  "calls": 143,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "PLAYER::_OVERRIDE_INTERACTION_MODE",
- "estimate_confidence": "low",
- "estimate_evidence": "Same push/pop as 0x0CF3 on a second global, refreshing the active special ability of type 9 via vfunc +0x120; 143 calls with (1,1)/(0,1)/(1,0) around mission start and end."
+ "evidence": "LOW: same push/pop as 0x0CF3 on a second global; refreshes the active special ability of type 9. 143 calls (1,0)/(1,4)/(1,3)/(0,0) around mission phases beside _REGISTER_ENTITY_INTERACTIVE_FOCUS; mode meaning unread."
 }
 ```

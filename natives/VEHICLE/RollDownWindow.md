@@ -19,8 +19,6 @@ void ROLL_DOWN_WINDOW(Vehicle p0, int p1);
  "rva": "0x04A8DA70",
  "calls": 212,
  "arg_cells": 3,
- "return_cells": 0,
- "scripthook_vi_guess": "ROLL_DOWN_WINDOW",
- "scripthook_vi_confidence": "inferred-medium"
+ "return_cells": 0
 }
 ```

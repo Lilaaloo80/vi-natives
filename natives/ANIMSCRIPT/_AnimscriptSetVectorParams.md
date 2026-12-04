@@ -6,12 +6,13 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x25AB2756110D7FD8
-void _ANIMSCRIPT_SET_VECTOR_PARAMS(Any* p0, Entity p1);
+void _ANIMSCRIPT_SET_VECTOR_PARAMS(Any* p0, Any* p1, int p2);
 ```
 
 ## Parameters
 * **p0**:
 * **p1**:
+* **p2**:
 
 ## Research
 ```json
@@ -20,8 +21,6 @@ void _ANIMSCRIPT_SET_VECTOR_PARAMS(Any* p0, Entity p1);
  "calls": 10,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "ANIMSCRIPT::_ANIMSCRIPT_SET_VECTOR_PARAMS",
- "estimate_confidence": "low",
- "estimate_evidence": "Last of the unsorted animscript block. Takes the animscript context and a (ptr,count) span; 144e58610 walks 0x20-byte entries (16-byte vector, index byte +0x10, flag byte +0x11) and writes each to the current anim bank via 144e58690. Vector type of the value is inferred."
+ "evidence": "LOW: same (ptr,count) walk of 0x20-byte entries as 0xC42E but copies the full 16-byte vector into the param bank (144e58690 -> 144daae90) with index/flag bytes. Twin of 0xC42E; unsorted block, no window."
 }
 ```

@@ -24,6 +24,6 @@ int _INVENTORY_GET_ITEM_QUANTITY_WITH_ITEMID(int p0, Hash p1, BOOL p2);
  "calls": 10,
  "arg_cells": 3,
  "return_cells": 1,
- "evidence": "Total quantity of an item id in the inventory (two counting paths chosen by the bool); scripts test > 0. Same family as 0xFDC7 one handler later; old name sorted before INVENTORY_GET_INVENTORY_ITEM"
+ "evidence": "Total quantity of an item id in the inventory (two counting paths chosen by the bool); scripts test > 0. Same family as 0xFDC7 one handler later; old name sorted before INVENTORY_GET_INVENTORY_ITEM [RDR2 same native: _INVENTORY_GET_INVENTORY_ITEM_COUNT_WITH_ITEMID] [RDR2 same native: _INVENTORY_GET_INVENTORY_ITEM_COUNT"
 }
 ```

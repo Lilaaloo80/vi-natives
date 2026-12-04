@@ -22,6 +22,7 @@ void TASK_GUARD_ASSIGNED_DEFENSIVE_AREA(Ped p0, Vector3 p1, float p2, float p3, 
  "rva": "0x044C6850",
  "calls": 12,
  "arg_cells": 7,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xD2A207EEBDF9889B (TASK_GUARD_ASSIGNED_DEFENSIVE_AREA)"
 }
 ```

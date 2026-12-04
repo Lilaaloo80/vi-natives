@@ -59,6 +59,7 @@ print(('idle %d, right after issuing %d, performing %s, finished %s, gone after 
  "rva": "0x044BF470",
  "calls": 5810,
  "arg_cells": 4,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x77F1BEB8863288D5 (GET_SCRIPT_TASK_STATUS)"
 }
 ```

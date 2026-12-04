@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x9399B76927E69743
-BOOL _SET_NITROUS_AI_ENABLED(Entity p0, BOOL p1, Entity p2, Any p3, Any p4);
+BOOL _SET_NITROUS_AI_ENABLED(Vehicle p0, BOOL p1, Any p2, Any p3, Any p4, Any p5);
 ```
 
 ## Parameters
@@ -16,6 +16,7 @@ BOOL _SET_NITROUS_AI_ENABLED(Entity p0, BOOL p1, Entity p2, Any p3, Any p4);
 * **p2**:
 * **p3**:
 * **p4**:
+* **p5**:
 
 ## Return value
 
@@ -26,8 +27,6 @@ BOOL _SET_NITROUS_AI_ENABLED(Entity p0, BOOL p1, Entity p2, Any p3, Any p4);
  "calls": 4,
  "arg_cells": 7,
  "return_cells": 1,
- "estimate": "VEHICLE::_SET_NITROUS_AI_ENABLED",
- "estimate_confidence": "low",
- "estimate_evidence": "(vehicle, bool, 28-byte struct) -> bool: vehicle task 0x1df on the task tree +0x5d8 = bool, struct (times 5000/1000, 0.75) copied to +0x5dc..+0x5f4; freewaychallenge race vehicles; meaning guessed"
+ "evidence": "LOW: vehicle drive task 0x1df: +0x5d8 = bool, 28-byte params (times 5000/1000, 0.75) to +0x5dc; returns true if the task exists. freewaychallenge calls it after _OVERRIDE_NITROUS_CAPACITY and _SET_NITROUS_LEVEL. Sorts before _SET_NITROUS_LEVEL."
 }
 ```

@@ -20,6 +20,7 @@ int GET_SEAT_PED_IS_TRYING_TO_ENTER(Ped p0);
  "rva": "0x04BCE880",
  "calls": 15,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x6F4C85ACD641BCD2 (GET_SEAT_PED_IS_TRYING_TO_ENTER)"
 }
 ```

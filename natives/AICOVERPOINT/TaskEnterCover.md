@@ -33,6 +33,7 @@ void TASK_ENTER_COVER(Any p0, Any p1, Any p2, Any p3, Any* p4, Any p5, Any p6, A
  "rva": "0x04BF9EF0",
  "calls": 104,
  "arg_cells": 16,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x4972A022AE6DAFA1 (TASK_ENTER_COVER)"
 }
 ```

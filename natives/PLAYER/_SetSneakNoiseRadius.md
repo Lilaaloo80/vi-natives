@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x3AF152C8B50EC629
-void _SET_SNEAK_NOISE_RADIUS(int p0, float p1);
+void _SET_SNEAK_NOISE_RADIUS(Player p0, float p1);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ void _SET_SNEAK_NOISE_RADIUS(int p0, float p1);
  "calls": 2,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "PLAYER::_SET_SNEAK_NOISE_RADIUS",
- "estimate_confidence": "low",
- "estimate_evidence": "same player-info +0x10c8 object +0x1460 = value; bankheistsetup passes 40.0 next to 0xF876; noun is a guess"
+ "evidence": "LOW: local player ped +0x10C8 object +0x1460 = float; bankheistsetup passes 40.0 beside _SET_SNEAK_NOISE_MULTIPLIERS (+0x1464/+0x1468, 2.0/1.5) and disabled ambient speech. Sorts after MULTIPLIERS; noun guessed."
 }
 ```

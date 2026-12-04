@@ -1,12 +1,12 @@
 ---
 ns: ENTITY
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _REGISTER_ENTITY_EVENT_HANDLER_DEFERRED
 
 ```c
 // 0x47AD80BB81FD40B6
-Entity _REGISTER_ENTITY_EVENT_HANDLER_DEFERRED(Entity p0, int p1, Any p2);
+Entity _REGISTER_ENTITY_EVENT_HANDLER_DEFERRED(Entity p0, Hash p1, Any p2);
 ```
 
 ## Parameters
@@ -23,8 +23,6 @@ Entity _REGISTER_ENTITY_EVENT_HANDLER_DEFERRED(Entity p0, int p1, Any p2);
  "calls": 720,
  "arg_cells": 4,
  "return_cells": 2,
- "estimate": "ENTITY::_REGISTER_ENTITY_EVENT_HANDLER_DEFERRED",
- "estimate_confidence": "low",
- "estimate_evidence": "Resolves entity, gets event component, 1437d3ef0(comp, out, delegate, eventHash, list 2) returns a 2-cell handle; scripts pass (ped, hash, delegate) and pair it with unregister 0xE742; sibling of _REGISTER_ENTITY_EVENT_HANDLER (list 0)."
+ "evidence": "Entity event component, 1437d3ef0(comp,out,delegate,eventHash,list 2) returns 2-cell handle; unregister twin _UNREGISTER_ENTITY_EVENT_HANDLER_DEFERRED (list 2, same entity/hash in scripts); sorts before _REGISTER_ENTITY_EVENT_HANDLER (list 0)"
 }
 ```

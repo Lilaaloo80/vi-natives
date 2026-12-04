@@ -20,6 +20,7 @@ void SET_VEHICLE_AUTOMATICALLY_ATTACHES(Vehicle p0, BOOL p1, BOOL p2);
  "rva": "0x04A91F60",
  "calls": 1,
  "arg_cells": 4,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x501354951CD942DE (SET_VEHICLE_AUTOMATICALLY_ATTACHES)"
 }
 ```

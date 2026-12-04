@@ -19,6 +19,7 @@ void SET_ENTITY_VELOCITY(Entity p0, Vector3 p1);
  "rva": "0x03C14F10",
  "calls": 73,
  "arg_cells": 4,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x1C99BB7B6E96D16F (SET_ENTITY_VELOCITY)"
 }
 ```

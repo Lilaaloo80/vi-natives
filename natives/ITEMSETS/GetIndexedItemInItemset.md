@@ -21,6 +21,7 @@ ScrHandle GET_INDEXED_ITEM_IN_ITEMSET(int p0, ScrHandle p1);
  "rva": "0x03E85C20",
  "calls": 386,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x275A2E2C0FAB7612 (GET_INDEXED_ITEM_IN_ITEMSET)"
 }
 ```

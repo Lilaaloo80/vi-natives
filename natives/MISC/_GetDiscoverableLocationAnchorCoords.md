@@ -1,13 +1,13 @@
 ---
 ns: MISC
 aliases: ["_GET_DISCOVERABLE_COORDS"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _GET_DISCOVERABLE_LOCATION_ANCHOR_COORDS
 
 ```c
 // 0x46672075B8E14E2E
-Vector3 _GET_DISCOVERABLE_LOCATION_ANCHOR_COORDS(int p0);
+Vector3 _GET_DISCOVERABLE_LOCATION_ANCHOR_COORDS(Hash p0);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ Vector3 _GET_DISCOVERABLE_LOCATION_ANCHOR_COORDS(int p0);
  "calls": 37,
  "arg_cells": 1,
  "return_cells": 2,
- "estimate": "MISC::_GET_DISCOVERABLE_LOCATION_ANCHOR_COORDS",
- "estimate_confidence": "low",
- "estimate_evidence": "143ce1e70(out, location, 0) returns the location record's position; scripts measure distance from the player to it, pass it to GET_INTERIOR_AT_COORDS and _REGISTER_INTERACTION_GROUP. Same location table as 0x52A8."
+ "evidence": "143ce2b60: location record (142f04fe0) -> its blip's position (+0xd0) or else the first point of its definition (+0x30); scripts measure player distance to it, feed GET_INTERIOR_AT_COORDS. Sorts between _GET_DISCOVERABLE_ATTRIBUTE and ..._ATTRIBUTE_AS_INT."
 }
 ```

@@ -20,6 +20,7 @@ void SET_VEHICLE_EXCLUSIVE_DRIVER(Vehicle p0, Ped p1, int p2);
  "rva": "0x04A931D0",
  "calls": 29,
  "arg_cells": 5,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xC6B9BF123B9463B6 (SET_VEHICLE_EXCLUSIVE_DRIVER)"
 }
 ```

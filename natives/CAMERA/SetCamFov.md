@@ -19,6 +19,7 @@ void SET_CAM_FOV(Cam p0, float p1);
  "rva": "0x03CD6640",
  "calls": 88,
  "arg_cells": 2,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x27666E5988D9D429 (SET_CAM_FOV)"
 }
 ```

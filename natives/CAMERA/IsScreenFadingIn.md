@@ -41,6 +41,7 @@ end
  "rva": "0x03CD4960",
  "calls": 59,
  "arg_cells": 0,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x0CECCC63FFA2EF24 (IS_SCREEN_FADING_IN)"
 }
 ```

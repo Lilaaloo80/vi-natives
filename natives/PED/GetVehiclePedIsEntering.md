@@ -21,6 +21,7 @@ Vehicle GET_VEHICLE_PED_IS_ENTERING(Ped p0, BOOL p1);
  "rva": "0x04BF4FC0",
  "calls": 68,
  "arg_cells": 3,
- "return_cells": 2
+ "return_cells": 2,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xF92691AED837A5FC (GET_VEHICLE_PED_IS_ENTERING)"
 }
 ```

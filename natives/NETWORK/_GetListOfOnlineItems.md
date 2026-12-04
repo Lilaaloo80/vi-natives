@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x2721C52BC1154ECB
-BOOL _GET_LIST_OF_ONLINE_ITEMS(Any* p0);
+int _GET_LIST_OF_ONLINE_ITEMS(Any* p0);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ BOOL _GET_LIST_OF_ONLINE_ITEMS(Any* p0);
  "calls": 2,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "NETWORK::_GET_LIST_OF_ONLINE_ITEMS",
- "estimate_confidence": "low",
- "estimate_evidence": "(array*) -> 144c1fdb0: slot 2 of online manager DAT_14aae3b68; returns 1 busy, 2 not ready, else 3 and appends one 8-byte entry per item (143d9a150/144c1f020); gamemodes treats 3 with a non-empty array as ready beside SC inbox reads."
+ "evidence": "LOW: same manager slot 2 that 0x942D refreshes; returns 1 busy, 2 not ready, 3 ready and appends one 8-byte string-like entry per item to the array; gamemodes polls it beside _GET_SUBSCRIPTION_STATUS and SC inbox reads."
 }
 ```

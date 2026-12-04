@@ -20,8 +20,6 @@ void _SET_PLAYER_ACTION_ICON(int p0, Hash p1);
  "calls": 4,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "PLAYER::_SET_PLAYER_ACTION_ICON",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_1445119c0 resolves the class-0xD5CBB7E8 action (FUN_1409e4c30) and, for a nonzero hash, queues command vtable 0x146625bd0 {hash, 2}; scripts pass 0xE2E8B6DD/0x35F799B4 as the last setup call on an interaction; noun a guess"
+ "evidence": "LOW: for a nonzero hash queues command 0x146625bd0 {hash,2} on the class-0xD5CBB7E8 action (same queue as the PROMPT setters); scripts pass 0xE2E8B6DD/0x35F799B4 last in setup. Between DISPLAY_INDEX and LABEL_FOR_HASH."
 }
 ```

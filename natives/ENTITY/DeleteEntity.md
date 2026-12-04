@@ -34,6 +34,7 @@ What the ownership check compares (the entity's owner script against the current
  "rva": "0x03C06FF0",
  "calls": 51,
  "arg_cells": 1,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x4CD38C78BD19A497 (DELETE_ENTITY)"
 }
 ```

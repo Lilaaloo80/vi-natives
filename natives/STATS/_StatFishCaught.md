@@ -1,12 +1,12 @@
 ---
 ns: STATS
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _STAT_FISH_CAUGHT
 
 ```c
 // 0x214712413F4F66B0
-void _STAT_FISH_CAUGHT(Ped p0, int p1, float p2);
+void _STAT_FISH_CAUGHT(Ped p0, Hash p1, float p2);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ void _STAT_FISH_CAUGHT(Ped p0, int p1, float p2);
  "calls": 1,
  "arg_cells": 4,
  "return_cells": 0,
- "estimate": "STATS::_STAT_FISH_CAUGHT",
- "estimate_confidence": "low",
- "estimate_evidence": "Resolves the entity (2 cells), takes its discoverable record (14332b840) and posts message 0xc2 (143334fd0); one shared.story000 caller right after GET_DISCOVERABLE_NAME_HASH_AND_TYPE_FOR_ENTITY; noun guessed"
+ "evidence": "Resolves the ped, maps it to its stats-tracker id (14332b840) and posts stat event via 143334fd0; story000 passes the fish ped, a size-class hash (6 cases) and weight/0.45359 (pounds). Sorts _STAT_EQUIPMENT_USED < x < _STAT_FISH_WEIGHED."
 }
 ```

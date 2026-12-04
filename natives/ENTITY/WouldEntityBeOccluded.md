@@ -22,6 +22,7 @@ BOOL WOULD_ENTITY_BE_OCCLUDED(Hash p0, Vector3 p1, BOOL p2);
  "rva": "0x03C18650",
  "calls": 90,
  "arg_cells": 4,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x3546FAB293FF2981 (WOULD_ENTITY_BE_OCCLUDED)"
 }
 ```

@@ -1,13 +1,13 @@
 ---
 ns: ITEMDATABASE
 aliases: ["_ITEMDATABASE_GET_ITEM_SELL_COST"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _ITEMDATABASE_GET_ITEM_SHOP_OVERRIDE_INFO
 
 ```c
 // 0xF1F90ECDD790EABF
-BOOL _ITEMDATABASE_GET_ITEM_SHOP_OVERRIDE_INFO(int p0, int p1, Any p2, int p3);
+BOOL _ITEMDATABASE_GET_ITEM_SHOP_OVERRIDE_INFO(Hash p0, int p1, Any* p2, int p3);
 ```
 
 ## Parameters
@@ -25,8 +25,6 @@ BOOL _ITEMDATABASE_GET_ITEM_SHOP_OVERRIDE_INFO(int p0, int p1, Any p2, int p3);
  "calls": 1,
  "arg_cells": 4,
  "return_cells": 1,
- "estimate": "ITEMDATABASE::_ITEMDATABASE_GET_ITEM_SHOP_OVERRIDE_INFO",
- "estimate_confidence": "low",
- "estimate_evidence": "Item blocked check, then cost DB table +0x60 record; index < u16 count, copies the 0x30-byte entry (id, int, cost list of 0xC66227DC). Script loops i < 0x007D and matches f_0 against an id, then walks its cost list."
+ "evidence": "0x03E8DB40->0x03E9B9E0 checks blocked item, bsearches cost DB 0x14abb9aa8+0x60 (stride 40), copies 0x30B entry[index] & builds cost array 0xC66227DC. shared.cs:162100 loops i<0x007D089A5F4A8CBA. Window ITEMDATABASE_FILLOUT_ITEM_INFO..ITEMDATABASE_IS_BUYABLE_AWARD_VALID."
 }
 ```

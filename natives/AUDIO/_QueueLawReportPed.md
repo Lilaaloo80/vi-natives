@@ -1,6 +1,6 @@
 ---
 ns: AUDIO
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _QUEUE_LAW_REPORT_PED
 
@@ -22,8 +22,6 @@ BOOL _QUEUE_LAW_REPORT_PED(Ped p0, BOOL p1);
  "calls": 2,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "AUDIO::_QUEUE_LAW_REPORT_PED",
- "estimate_confidence": "low",
- "estimate_evidence": "bool 0 -> 14246a560(ped) report; bool 1 -> weapon-type report (144fd53c0/144fd5630) -> 140365c60 queue; called from a crime-type switch"
+ "evidence": "0x04BF77B0/0x04C05220 (3/1): resolves ped, builds suspect report via 0x14246a560 or inline 0x144fd5630/0x145c442b0 and pushes to law-report queue 0x140365c60; called in brokendowncarwanted.cs and robbergetvehicle.cs crime switches; not PREPARE_SOUND."
 }
 ```

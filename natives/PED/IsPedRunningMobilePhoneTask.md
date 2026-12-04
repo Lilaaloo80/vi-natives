@@ -21,6 +21,7 @@ BOOL IS_PED_RUNNING_MOBILE_PHONE_TASK(Ped p0, BOOL p1);
  "rva": "0x04BD18B0",
  "calls": 526,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x2AFE52F782F25775 (IS_PED_RUNNING_MOBILE_PHONE_TASK)"
 }
 ```

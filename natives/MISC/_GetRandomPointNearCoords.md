@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xFCFD91BD6D03E398
-BOOL _GET_RANDOM_POINT_NEAR_COORDS(Vector3 p0, Any p1);
+BOOL _GET_RANDOM_POINT_NEAR_COORDS(Vector3 p0, Any* p1);
 ```
 
 ## Parameters
@@ -23,8 +23,6 @@ BOOL _GET_RANDOM_POINT_NEAR_COORDS(Vector3 p0, Any p1);
  "calls": 3,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "MISC::_GET_RANDOM_POINT_NEAR_COORDS",
- "estimate_confidence": "low",
- "estimate_evidence": "143c1bbf0 runs a spatial query (145024b40, up to 32 hits, callback 143c1be30) around the given position, picks one hit with the RNG and writes it to the struct; story000 reads out.f_8 (a position) when it returns true."
+ "evidence": "LOW: spatial query around coords (type 0x200, filter cb 143c1be30, max 32 hits), picks one with the RNG and copies its 20 bytes to out+8; story000 reads out.f_8 as a position. Order GET_PED_CRIMES_OF_TYPE<x<HAS_PED_...; what is hit unknown."
 }
 ```

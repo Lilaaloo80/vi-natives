@@ -19,6 +19,7 @@ void SET_ENTITY_HAS_GRAVITY(Entity p0, BOOL p1);
  "rva": "0x03C13B20",
  "calls": 16,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x0CEDB728A1083FA7 (SET_ENTITY_HAS_GRAVITY)"
 }
 ```

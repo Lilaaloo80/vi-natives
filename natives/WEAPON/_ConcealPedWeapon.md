@@ -1,6 +1,6 @@
 ---
 ns: WEAPON
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _CONCEAL_PED_WEAPON
 
@@ -20,8 +20,6 @@ void _CONCEAL_PED_WEAPON(Ped p0, BOOL p1);
  "calls": 116,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "WEAPON::_CONCEAL_PED_WEAPON",
- "estimate_confidence": "low",
- "estimate_evidence": "Ped weapon component (1450e1520) -> 141a899a0 issues a weapon-state request {bool ? 0 : 2, 3}; paths shared with _MAKE_PED_DROP_ALL_WEAPONS/MAKE_PED_DROP_WEAPON; scripts call (ped,0) when the current weapon is usable on parachute, 116 sites."
+ "evidence": "Ped weapon manager 1450e1520 -> 141a899a0 holster request {bool?0:2, 3} with three flags set (_HIDE_PED_EQUIPPED_WEAPONS issues the same request, other flag); 116 sites, (ped,1) after cutscenes. Window ClearWaterEffectAreas..ConnectIdPair"
 }
 ```

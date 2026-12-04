@@ -19,6 +19,7 @@ void REQUEST_MODEL(Hash p0, BOOL p1);
  "rva": "0x04461060",
  "calls": 42,
  "arg_cells": 2,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xFA28FE3A6246FC30 (REQUEST_MODEL)"
 }
 ```

@@ -19,6 +19,7 @@ void STOP_CURRENT_PLAYING_SPEECH(Ped p0, int p1);
  "rva": "0x04BF9AF0",
  "calls": 1390,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x79D2F0E66F81D90D (STOP_CURRENT_PLAYING_SPEECH)"
 }
 ```

@@ -19,6 +19,7 @@ void START_PETROL_TRAIL_DECALS(int p0, float p1);
  "rva": "0x03C16E00",
  "calls": 1,
  "arg_cells": 2,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x46F246D6504F0031 (START_PETROL_TRAIL_DECALS)"
 }
 ```

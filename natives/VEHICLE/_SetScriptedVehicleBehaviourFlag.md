@@ -20,8 +20,6 @@ void _SET_SCRIPTED_VEHICLE_BEHAVIOUR_FLAG(Vehicle p0, BOOL p1);
  "calls": 1,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "VEHICLE::_SET_SCRIPTED_VEHICLE_BEHAVIOUR_FLAG",
- "estimate_confidence": "low",
- "estimate_evidence": "(vehicle, bool): adds vehicle component 0x30022 when enabling, then its +0x10 bit 9 = bool with change notify 9; one caller (freewaychallenge) among SET_DISABLE_SUPERDUMMY and SET_VEHICLE_MAX_SPEED setup"
+ "evidence": "LOW: adds vehicle component 0x30022 when enabling (same component SET_VEHICLE_OUT_OF_CONTROL uses for bit 14), sets its +0x10 bit 9 with notify 9; freewaychallenge sets 1 with SET_DISABLE_SUPERDUMMY. Sorts before _SET_SCRIPTED_VEHICLE_DRIVER_FLAG."
 }
 ```

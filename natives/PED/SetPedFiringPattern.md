@@ -19,6 +19,7 @@ void SET_PED_FIRING_PATTERN(Ped p0, Hash p1);
  "rva": "0x03CD82C0",
  "calls": 207,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x9AC577F5A12AD8A9 (SET_PED_FIRING_PATTERN)"
 }
 ```

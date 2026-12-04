@@ -40,6 +40,6 @@ int _SELECT_ANIM_ITEM(int p0, Vector3 p1, int p2, int p3, int p4, int p5, float 
  "calls": 3,
  "arg_cells": 21,
  "return_cells": 1,
- "evidence": "FUN_145b55270 packs the arguments (set hash, owner Guid of 2 cells, ints, material id from 0xCF03D2E7BBA90DD6, a list) into a query, FUN_141d6ee30 on the item store FUN_141a93990 runs a weighted random pick (weights start at 1.0) and returns the chosen item hash or 0; script takes the set hash from tuning.GetHash and feeds the result to 0xA811ABDA63DACBFC, 0x80376182069907CD, 0xF4D1B81FBD5CBDE4 and 0x2EBDAACF261592AA"
+ "evidence": "FUN_145b55270 packs the arguments (set hash, owner Guid of 2 cells, ints, material id from 0xCF03D2E7BBA90DD6, a list) into a query, FUN_141d6ee30 on the item store FUN_141a93990 runs a weighted random pick (weights start at 1.0) and returns the chosen item hash or 0; script takes the set hash from tuning.GetHash and feeds the result to 0xA811ABDA63DACBFC, 0x80376182069907CD, 0xF4D1B81FBD5CBDE4 an"
 }
 ```

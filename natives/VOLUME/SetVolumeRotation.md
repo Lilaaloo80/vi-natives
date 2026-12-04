@@ -21,6 +21,7 @@ BOOL SET_VOLUME_ROTATION(Volume p0, Vector3 p1);
  "rva": "0x04A95200",
  "calls": 19,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xA07CF1B21B56F041 (SET_VOLUME_ROTATION)"
 }
 ```

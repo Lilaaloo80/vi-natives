@@ -21,6 +21,7 @@ Vector3 GET_ENTITY_SPEED_VECTOR(Vector3 p0, BOOL p1);
  "rva": "0x03C0A880",
  "calls": 49,
  "arg_cells": 3,
- "return_cells": 2
+ "return_cells": 2,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xF2DB09816A419DC5 (GET_ENTITY_SPEED_VECTOR)"
 }
 ```

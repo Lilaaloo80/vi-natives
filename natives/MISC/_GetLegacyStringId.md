@@ -22,8 +22,6 @@ int _GET_LEGACY_STRING_ID(const char* p0);
  "calls": 3,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "MISC::_GET_LEGACY_STRING_ID",
- "estimate_confidence": "low",
- "estimate_evidence": "Script string -> 32-bit id via a registry lookup with category 0x1e (shared with GET_WANTED_LEVEL_THRESHOLD's string helper); only native.cs wrappers converting a non-empty string (else 0). Noun is a placeholder."
+ "evidence": "LOW: hashes the string with the 32-bit typed-hash function, namespace slot 0x1e (table 1499fed18; slots 0x14/0x17/0x18 are script method/event/enum names). native.cs wraps it as a typed-hash constructor. Slot noun unknown; kept beside _GET_LEGACY_STRING_HASH."
 }
 ```

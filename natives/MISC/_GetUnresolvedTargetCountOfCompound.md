@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xA41BBA6BCF0EC57E
-Hash _GET_UNRESOLVED_TARGET_COUNT_OF_COMPOUND(int p0);
+int _GET_UNRESOLVED_TARGET_COUNT_OF_COMPOUND(Hash p0);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ Hash _GET_UNRESOLVED_TARGET_COUNT_OF_COMPOUND(int p0);
  "calls": 1,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "MISC::_GET_UNRESOLVED_TARGET_COUNT_OF_COMPOUND",
- "estimate_confidence": "low",
- "estimate_evidence": "(compound hash) -> ushort +0xb8 of the compound record, the count of the 0xEA6B array. A shared faction routine returns early when it is non-zero. Noun is a guess forced by the order window."
+ "evidence": "LOW: (compound hash) -> ushort +0xb8 of the compound record, the count of the array _GET_TARGETS_OF_COMPOUND returns (+0xb0/+0xb8); a faction routine returns when non-zero. Must sort after _GET_UNITS_OF_COMPOUND; 'unresolved' is a guess"
 }
 ```

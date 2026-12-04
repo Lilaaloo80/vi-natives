@@ -22,8 +22,6 @@ void _SET_FORCED_FACING_ANGLE(Ped p0, float p1, BOOL p2);
  "calls": 2,
  "arg_cells": 4,
  "return_cells": 0,
- "estimate": "PED::_SET_FORCED_FACING_ANGLE",
- "estimate_confidence": "low",
- "estimate_evidence": "(ped,float,bool): ped component 0x20043 (_SET_SPORTS_PED_FLAG-shared) via 142db04d0: float +0xcb0 (dirty bit 2) and bool as bit 3 of +0x10, then resets the two target slots; one script passes a stored value with 1."
+ "evidence": "LOW: sports/game-ped component (as _SET_SPORTS_PED_DATA): finite float to +0xcb0 (dirty 2), bool as bit 3 of +0x10, then clears target slots +0xcd0/+0xd30; one of three exclusive target setters (angle<coords<object); facing noun guessed"
 }
 ```

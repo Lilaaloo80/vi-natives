@@ -23,6 +23,7 @@ int COUNT_PEDS_IN_COMBAT_WITH_TARGET_WITHIN_RADIUS(Ped p0, Vector3 p1, float p2,
  "rva": "0x03CCF9C0",
  "calls": 54,
  "arg_cells": 6,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x336B3D200AB007CB (COUNT_PEDS_IN_COMBAT_WITH_TARGET_WITHIN_RADIUS)"
 }
 ```

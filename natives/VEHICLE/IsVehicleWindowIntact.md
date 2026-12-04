@@ -21,6 +21,7 @@ BOOL IS_VEHICLE_WINDOW_INTACT(Vehicle p0, int p1);
  "rva": "0x04A8ABD0",
  "calls": 13,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x0E7910A63E05B12C (IS_VEHICLE_WINDOW_INTACT)"
 }
 ```

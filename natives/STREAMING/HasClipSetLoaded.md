@@ -20,6 +20,7 @@ BOOL HAS_CLIP_SET_LOADED(int p0);
  "rva": "0x044694C0",
  "calls": 2,
  "arg_cells": 1,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x1F23D6B6DA1CC3B2 (HAS_CLIP_SET_LOADED)"
 }
 ```

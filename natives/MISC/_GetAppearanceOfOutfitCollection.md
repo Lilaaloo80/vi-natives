@@ -40,8 +40,6 @@ A 12-byte appearance value copied from the collection when it is loaded, otherwi
  "calls": 1,
  "arg_cells": 1,
  "return_cells": 2,
- "estimate": "MISC::_GET_APPEARANCE_OF_OUTFIT_COLLECTION",
- "estimate_confidence": "low",
- "estimate_evidence": "int16 outfit-collection handle -> 12-byte value copied from the collection record (needs loaded flags +0x7c/+0x7d), default from 14aaeb6ec. Script stores it into ped-creation data beside _GET_PERSCHAR_MODEL_NAME."
+ "evidence": "LOW: int16 outfit-collection handle (pool 1478a34d4/8a3550 shared with _COPY_*_TO_OUTFIT_COLLECTION) -> 12-byte record in 2 return cells if loaded flags +0x7c/+0x7d, else default 14aaeb6ec; gamemodes feeds it to ped creation beside _GET_PERSCHAR_MODEL_NAME."
 }
 ```

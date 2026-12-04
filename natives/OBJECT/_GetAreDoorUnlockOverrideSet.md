@@ -22,8 +22,6 @@ BOOL _GET_ARE_DOOR_UNLOCK_OVERRIDE_SET(Any p0);
  "calls": 3,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "OBJECT::_GET_ARE_DOOR_UNLOCK_OVERRIDE_SET",
- "estimate_confidence": "low",
- "estimate_evidence": "Door record (FUN_140686700) bit 7 of byte +0x36; shared.cs treats a locked door as usable when this or 0xFB6559CAAF4BB56B is set. Renamed to sort after _GET_ARE_DOOR_PHYSICS_ACTIVE."
+ "evidence": "LOW: 1/1; door record (140686700) bit 7 of byte +0x36. shared.cs counts a locked door as passable when this or _IS_BREACHABLE_DOOR holds. Sorts _GET_ARE_DOOR_PHYSICS_ACTIVE < x < _GET_ASSIGNED_LOCATION_SLOT_ID; flag meaning guessed."
 }
 ```

@@ -20,6 +20,7 @@ BOOL IS_ENTITY_VISIBLE_TO_SCRIPT(Entity p0);
  "rva": "0x03C0E750",
  "calls": 2,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xF213C724E77F321A (IS_ENTITY_VISIBLE_TO_SCRIPT)"
 }
 ```

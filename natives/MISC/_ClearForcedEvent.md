@@ -1,6 +1,6 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _CLEAR_FORCED_EVENT
 
@@ -19,8 +19,6 @@ void _CLEAR_FORCED_EVENT(Hash p0);
  "calls": 43,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "MISC::_CLEAR_FORCED_EVENT",
- "estimate_confidence": "low",
- "estimate_evidence": "144487e20 removes the entry keyed by the hash from map 14ab76ad0 (0x70-byte entries, filled by 0xD66CDDD3) and runs 142dd5160 on it; 43 calls with literal hashes at mission/encounter cleanup"
+ "evidence": "Removes the hash's entry from map 14ab76ad0 (filled by 0xD66C) and its record map (145ecb9a0), then re-queues the watching map-state requests like 0xD66C. 43 cleanup calls beside _FORCE_RESET_ROBBERY_SITE. Window forces ClearFo..ClearForcedInterior."
 }
 ```

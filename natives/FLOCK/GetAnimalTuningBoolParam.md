@@ -1,6 +1,6 @@
 ---
 ns: FLOCK
-confidence: rage.tools listing
+confidence: rage.tools hash-proven
 ---
 ## GET_ANIMAL_TUNING_BOOL_PARAM
 
@@ -21,6 +21,7 @@ BOOL GET_ANIMAL_TUNING_BOOL_PARAM(Ped p0, int p1);
  "rva": "0x03C05520",
  "calls": 1,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x1C1993824A396603 (GET_ANIMAL_TUNING_BOOL_PARAM)"
 }
 ```

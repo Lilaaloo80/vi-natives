@@ -21,6 +21,7 @@ BOOL GET_WATER_HEIGHT(Vector3 p0, Vector3* p1);
  "rva": "0x04A879A0",
  "calls": 21,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xFCA8B23F28813F69 (GET_WATER_HEIGHT)"
 }
 ```

@@ -24,6 +24,7 @@ BOOL FORCE_PED_MOTION_STATE(Ped p0, Hash p1, BOOL p2, int p3, BOOL p4);
  "rva": "0x04BCA100",
  "calls": 159,
  "arg_cells": 6,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xF28965D04F570DCA (FORCE_PED_MOTION_STATE)"
 }
 ```

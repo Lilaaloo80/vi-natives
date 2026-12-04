@@ -1,13 +1,13 @@
 ---
 ns: TASK
 aliases: ["_SUB_TASK_PED_TO_PED"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _STROLL_WITH_PED
 
 ```c
 // 0x71AFD7922C6D05A4
-void _STROLL_WITH_PED(Entity p0, Ped p1, int p2, int p3);
+void _STROLL_WITH_PED(Ped p0, Ped p1, int p2, Hash p3);
 ```
 
 ## Parameters
@@ -23,8 +23,6 @@ void _STROLL_WITH_PED(Entity p0, Ped p1, int p2, int p3);
  "calls": 2,
  "arg_cells": 6,
  "return_cells": 0,
- "estimate": "TASK::_STROLL_WITH_PED",
- "estimate_confidence": "low",
- "estimate_evidence": "(ped, ped or 0, int, int) -> 14447bb30 builds the same task 143a5daa0 with a target ped instead of an area and gives script task 29 (0x1D), the area form being 0x9610; used inside OPEN/CLOSE_SEQUENCE_TASK"
+ "evidence": "0x04464FF0->0x0447bb30 builds the same task 0x143a5daa0 as 0x9610BF2F without a script area and dispatches ScriptTaskTypes 29 (0x1d, _0x7A81BE37) via 0x141a5f680. Called inside sequence in bankheistfinale:164518 right after 0x9610BF2F and in motelstealcontracts:24227."
 }
 ```

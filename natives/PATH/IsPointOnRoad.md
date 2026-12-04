@@ -21,6 +21,7 @@ BOOL IS_POINT_ON_ROAD(Vector3 p0, Vehicle p1);
  "rva": "0x0445FF20",
  "calls": 14,
  "arg_cells": 4,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x125BF4ABFC536B09 (IS_POINT_ON_ROAD)"
 }
 ```

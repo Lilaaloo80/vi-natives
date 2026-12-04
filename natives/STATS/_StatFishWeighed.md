@@ -21,9 +21,6 @@ void _STAT_FISH_WEIGHED(Hash species, int id, float weightLb);
  "calls": 1,
  "arg_cells": 3,
  "return_cells": 0,
- "evidence": "Posts message 0xc3 (two ints + float) via 143335110; the one shared.story000 caller passes weight / 0.45359236 (kg to lb); species word a guess",
- "estimate": "STATS::_STAT_FISH_WEIGHED",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (hash, int, float) -> 143335110 posts message 0xc3 (two ints + float); the one caller (shared.story000) passes weight / 0.45359236 (kg to lb); species word a guess"
+ "evidence": "Posts message 0xc3 (two ints + float) via 143335110; the one shared.story000 caller passes weight / 0.45359236 (kg to lb); species word a guess"
 }
 ```

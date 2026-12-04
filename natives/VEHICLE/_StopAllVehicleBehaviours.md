@@ -20,8 +20,6 @@ void _STOP_ALL_VEHICLE_BEHAVIOURS(Vehicle p0);
  "calls": 6,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "VEHICLE::_STOP_ALL_VEHICLE_BEHAVIOURS",
- "estimate_confidence": "low",
- "estimate_evidence": "vehicle driver AI component reset: clears slot tables, lists and timers (14114d600, 140e51440); scripts call it right after _CLEAR_VEHICLE_TASKS and before bringing the vehicle to a halt"
+ "evidence": "LOW: vehicle AI component (144e24670): stops each of 30 active slots, clears 0xd8-byte lists and timers, sets +0x3023; lifeguardtower calls it right after _CLEAR_VEHICLE_TASKS_IMMEDIATELY before halting. Window STOP_ACTIVE..STOP_EVENTS"
 }
 ```

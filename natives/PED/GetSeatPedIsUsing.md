@@ -20,6 +20,7 @@ int GET_SEAT_PED_IS_USING(Ped p0);
  "rva": "0x04BF4CF0",
  "calls": 705,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x4E76CB57222A00E5 (GET_SEAT_PED_IS_USING)"
 }
 ```

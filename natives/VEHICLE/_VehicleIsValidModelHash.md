@@ -22,8 +22,6 @@ BOOL _VEHICLE_IS_VALID_MODEL_HASH(Hash p0);
  "calls": 2,
  "arg_cells": 1,
  "return_cells": 1,
- "evidence": "Binary-searches a sorted table by 64-bit key, returns a flag byte of the record, then validates the key in a hashed registry. Meaning of table unknown; name is a guess forced by sort window. | third blind reading agrees: _VEHICLE_IS_VALID_MODEL",
- "scripthook_vi_guess": "GET_VEHICLE_IS_DUMMY",
- "scripthook_vi_confidence": "inferred-medium"
+ "evidence": "Binary-searches a sorted table by 64-bit key, returns a flag byte of the record, then validates the key in a hashed registry. Meaning of table unknown; name is a guess forced by sort window. | third blind reading agrees: _VEHICLE_IS_VALID_MODEL"
 }
 ```

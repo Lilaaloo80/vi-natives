@@ -22,8 +22,6 @@ BOOL _GET_HELD_ITEM_USES(Entity p0, Any* p1);
  "calls": 1,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "ENTITY::_GET_HELD_ITEM_USES",
- "estimate_confidence": "low",
- "estimate_evidence": "143c2f660: out = -1, then entity component 1450da490 checked by 14132ff90, out = signed byte +0x528, returns true. moteldrink calls it on a drink item entity and skips it when uses <= 0."
+ "evidence": "LOW: out=-1, then comp 0x21 (1450da490) item check, out=signed byte +0x528, true. moteldrink tests a drink entity NOT attached to player, skips when <=0; could be a slot index. Gang..Index window; kept prior noun."
 }
 ```

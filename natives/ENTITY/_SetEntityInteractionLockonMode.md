@@ -1,6 +1,5 @@
 ---
 ns: ENTITY
-aliases: ["_SET_ENTITY_INTERACTION_MODE"]
 confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _SET_ENTITY_INTERACTION_LOCKON_MODE

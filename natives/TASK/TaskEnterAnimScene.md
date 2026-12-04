@@ -21,6 +21,7 @@ Any TASK_ENTER_ANIM_SCENE(Ped p0, AnimScene p1);
  "rva": "0x044C4C90",
  "calls": 1292,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xC2329B0206426644 (TASK_ENTER_ANIM_SCENE)"
 }
 ```

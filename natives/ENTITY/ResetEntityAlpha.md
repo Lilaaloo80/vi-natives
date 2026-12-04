@@ -18,6 +18,7 @@ void RESET_ENTITY_ALPHA(Entity p0);
  "rva": "0x03C11D20",
  "calls": 6,
  "arg_cells": 2,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x744B9EF44779D9AB (RESET_ENTITY_ALPHA)"
 }
 ```

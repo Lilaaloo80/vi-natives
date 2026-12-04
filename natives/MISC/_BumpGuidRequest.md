@@ -20,8 +20,6 @@ void _BUMP_GUID_REQUEST(Entity p0);
  "calls": 4,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "MISC::_BUMP_GUID_REQUEST",
- "estimate_confidence": "low",
- "estimate_evidence": "(System.Guid): keys the guid in the script record map DAT_14a922d08/d10 and sets record +0x51 = 1, else 142b2fed0(key); gamemodes calls it in async methods before returning continue; switchscenes with a constant guid; meaning guessed"
+ "evidence": "LOW: if guid has a script instance (map 0x14a922d08) sets record +0x51; else a type-1 content record (map 0x14a922c08), unlocked when lock-flagged, is queued in set 0x14a922e20. Called each update returning continue."
 }
 ```

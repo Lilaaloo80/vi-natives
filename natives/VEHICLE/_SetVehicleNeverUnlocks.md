@@ -20,8 +20,6 @@ void _SET_VEHICLE_NEVER_UNLOCKS(Vehicle p0, BOOL p1);
  "calls": 118,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "VEHICLE::_SET_VEHICLE_NEVER_UNLOCKS",
- "estimate_confidence": "low",
- "estimate_evidence": "Vehicle access component (index 0x12) flags +0x10 bit 12 with notify 0xc; set 1 right after SET_VEHICLE_DOORS_LOCKED(5/7) and SET_VEHICLE_ALARM, 0 together with 0xE0EF when unlocking"
+ "evidence": "LOW: same comp 0x12 flags +0x10 bit 12 (notify 0xc), twin of 0xE0EF bit 13; WOULD_STEAL masks 0x1004; set 1 after SET_VEHICLE_DOORS_LOCKED(5/7), cleared with 0xE0EF. 0x4ED3 tests bits 12|13. Noun guessed."
 }
 ```

@@ -21,8 +21,6 @@ void _SET_VEHICLE_FOLLOWS_TRAFFIC_RULES(Vehicle p0, BOOL p1);
  "calls": 2,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "VEHICLE::_SET_VEHICLE_FOLLOWS_TRAFFIC_RULES",
- "estimate_confidence": "low",
- "estimate_evidence": "Vehicle component 0x2e (shared with SET_VEHICLE_WILL_TELL_OTHERS_TO_HURRY) +0x254 bit 5 = bool; one program sets 1 on two vehicles; noun guessed"
+ "evidence": "LOW: comp 14502b780 AI flags +0x254 bit 5, same dword as SET_VEHICLE_WILL_TELL_OTHERS_TO_HURRY (bit 15); showroomtrailercardeliver sets 1 on two tagged vehicles at a Chase phase; sorts SET_VEHICLE_FIXED..FORWARD_SPEED"
 }
 ```

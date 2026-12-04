@@ -20,6 +20,7 @@ BOOL IS_PED_WEAPON_READY_TO_SHOOT(Ped p0);
  "rva": "0x04A89470",
  "calls": 9,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xB80CA294F2F26749 (IS_PED_WEAPON_READY_TO_SHOOT)"
 }
 ```

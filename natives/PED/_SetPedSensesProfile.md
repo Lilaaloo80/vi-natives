@@ -1,6 +1,6 @@
 ---
 ns: PED
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _SET_PED_SENSES_PROFILE
 
@@ -20,8 +20,6 @@ void _SET_PED_SENSES_PROFILE(Ped p0, Hash p1);
  "calls": 45,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "PED::_SET_PED_SENSES_PROFILE",
- "estimate_confidence": "low",
- "estimate_evidence": "Targeting component sub-profile slot +0x15c = hash, then the same rebuild as 0x6B61 (FUN_14136b860, shared with _SET_PED_DRUNKNESS). Set on guards/animals beside REGISTER_TARGET and combat setup."
+ "evidence": "(ped,hash): stores hash at comp 0x40 sub-profile slot +0x15C (1st under perception profile +0x158), rebuilds comp 0xB via 14136B860; reset twin 0x4872; set on guards/animals with REGISTER_TARGET; window SET_PED_RELATIONSHIP_GROUP_HASH..SET_PED_SWEAT"
 }
 ```

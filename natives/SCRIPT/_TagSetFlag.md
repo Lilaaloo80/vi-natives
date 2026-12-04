@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x86F40BC640AB7F07
-void _TAG_SET_FLAG(int p0, BOOL p1);
+void _TAG_SET_FLAG(Hash p0, BOOL p1);
 ```
 
 ## Parameters
@@ -20,8 +20,6 @@ void _TAG_SET_FLAG(int p0, BOOL p1);
  "calls": 378,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "SCRIPT::_TAG_SET_FLAG",
- "estimate_confidence": "low",
- "estimate_evidence": "(tag,bool): 141e0b530(registry, tag, current script, 6, bool) resolves the (tag, script) record and sets or clears record flag 6; scripts set it after configuring a ped or prop. Flag meaning unknown."
+ "evidence": "LOW: 141e0b530(registry, tag, current script, 6, bool) sets/clears flag 6 of the (tag, script) record (the only other caller uses flag 2). Scripts set 1 right before _TAG_DELETE and 0 in spawn callbacks. Which flag 6 is remains unknown."
 }
 ```

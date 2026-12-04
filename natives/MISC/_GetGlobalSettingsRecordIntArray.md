@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x0CA73D1CBCB7EB67
-Entity _GET_GLOBAL_SETTINGS_RECORD_INT_ARRAY(int p0, int p1);
+Entity _GET_GLOBAL_SETTINGS_RECORD_INT_ARRAY(int p0, Hash p1);
 ```
 
 ## Parameters
@@ -23,8 +23,6 @@ Entity _GET_GLOBAL_SETTINGS_RECORD_INT_ARRAY(int p0, int p1);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 2,
- "estimate": "MISC::_GET_GLOBAL_SETTINGS_RECORD_INT_ARRAY",
- "estimate_confidence": "low",
- "estimate_evidence": "int-keyed store +0x30, table +0xC8, stride 4; script copies into an int list; twin of 0x2C94"
+ "evidence": "LOW: store *0x149e25720+0x30, table +0xC8 bsearched by field hash then int id; returns 2-cell {ptr,count} view, stride 4; script copies into a int list. Int-keyed twin of _GET_GLOBAL_SETTINGS_ENTRY_INT_ARRAY; noun kept from that chain."
 }
 ```

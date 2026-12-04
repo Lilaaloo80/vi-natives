@@ -21,6 +21,7 @@ BOOL UPDATE_PLAYER_TELEPORT(int p0, BOOL p1);
  "rva": "0x0450AC70",
  "calls": 20,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xC39DCE4672CBFBC1 (UPDATE_PLAYER_TELEPORT)"
 }
 ```

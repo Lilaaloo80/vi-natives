@@ -20,8 +20,6 @@ void _SET_GROUP_FORMATION_ROLE(Ped p0, int p1);
  "calls": 2,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "PED::_SET_GROUP_FORMATION_ROLE",
- "estimate_confidence": "low",
- "estimate_evidence": "Resolves the ped's group component and its group entry, writes int +0x1030; clubmeet passes 0 right after each SET_PED_AS_GROUP_MEMBER."
+ "evidence": "LOW: ped's group comp -> its latest group (array 1499fcb78), int +0x1030 (near formation fields _CREATE_PED_GROUP_WITH_FORMATION sets). clubmeet passes 0 after each SET_PED_AS_GROUP_MEMBER. Window GLOBAL_PED_BEHAVIOUR..FORMATION_SPACING."
 }
 ```

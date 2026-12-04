@@ -21,6 +21,7 @@ BOOL CHAL_IS_GOAL_ACTIVE(Hash p0, Hash p1);
  "rva": "0x03CCDF30",
  "calls": 1,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x04DAC3929796EB87 (CHAL_IS_GOAL_ACTIVE)"
 }
 ```

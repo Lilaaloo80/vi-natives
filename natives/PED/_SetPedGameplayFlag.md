@@ -22,8 +22,6 @@ void _SET_PED_GAMEPLAY_FLAG(Ped p0, int p1, BOOL p2, BOOL p3);
  "calls": 153,
  "arg_cells": 5,
  "return_cells": 0,
- "estimate": "PED::_SET_PED_GAMEPLAY_FLAG",
- "estimate_confidence": "low",
- "estimate_evidence": "(ped,flag,bool,bool): FUN_1421446d0 sets/clears bit flag of the bitset at +0x2f0 (second bool picks the word +4) in ped component 0x20 (FUN_144eda820); scripts toggle flag 3 on the player beside SET_PED_CONFIG_FLAG 66."
+ "evidence": "LOW: sets/clears bit flag in ped comp 0x20 bitset +0x2f0 (4th arg picks word +0x2f4); getter 0x2556 ORs both words, clear 0x25AB zeroes them. Twin 0x1E9D does +0x2f8. Window SET_PED_FORCE_AIM..SET_PED_GRAVITY; noun guessed."
 }
 ```

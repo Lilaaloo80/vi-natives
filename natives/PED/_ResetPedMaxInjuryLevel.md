@@ -1,7 +1,7 @@
 ---
 ns: PED
 aliases: ["_RESET_PED_INJURY_LEVEL"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _RESET_PED_MAX_INJURY_LEVEL
 
@@ -20,8 +20,6 @@ void _RESET_PED_MAX_INJURY_LEVEL(Ped p0);
  "calls": 15,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "PED::_RESET_PED_MAX_INJURY_LEVEL",
- "estimate_confidence": "low",
- "estimate_evidence": "(ped) -> 142b841a0(ped,0) -> 144bbd250: sets component 0x15 level +0xb0 to 0 (the field 0xFACA, SET_PED_MAX_[H..M] bracket, sets 0..6) and refreshes entries; called with 0x2DBA/0x82BB before restoring health"
+ "evidence": "Ped injury comp 0x15 config: sets +0xb0 to 0, the field _SET_PED_MAX_INJURY_LEVEL writes, and refreshes the per-part entries the same way; scripts call it beside _RESET_PED_MENTAL_STATE. Sorts _RESET_PED_LIMB_HEALTH < x < _RESET_PED_MELEE_RANGE."
 }
 ```

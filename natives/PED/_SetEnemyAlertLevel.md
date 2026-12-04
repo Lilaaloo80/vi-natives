@@ -21,8 +21,6 @@ void _SET_ENEMY_ALERT_LEVEL(Ped p0, int p1);
  "calls": 9,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "PED::_SET_ENEMY_ALERT_LEVEL",
- "estimate_confidence": "low",
- "estimate_evidence": "Writes int +0x16C of the ped's targeting/perception component (slot 0x40); scripts pass 1 or 3 together with the perception-profile native 0x6B61; sibling 0x9BA0 writes +0x170."
+ "evidence": "LOW: writes int +0x16C of perception comp 0x40 (profile slots +0x158..0x168, tension +0x174..0x17C); sibling 0x9BA0 writes +0x170; scripts pass 1 or 3 beside _SET_PED_PERCEPTION_PROFILE; noun guessed"
 }
 ```

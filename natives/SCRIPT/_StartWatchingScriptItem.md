@@ -21,8 +21,6 @@ void _START_WATCHING_SCRIPT_ITEM(int type, int key);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 0,
- "evidence": "appends key (type 0 hashes mapped to index via table 0x146307790) to current thread list +0x4b8[type] if absent, growing it; shared.cs calls it when the first listener for a key is added",
- "estimate": "SCRIPT::SET_THREAD_FLAG",
- "estimate_confidence": "low"
+ "evidence": "appends key (type 0 hashes mapped to index via table 0x146307790) to current thread list +0x4b8[type] if absent, growing it; shared.cs calls it when the first listener for a key is added"
 }
 ```

@@ -21,6 +21,7 @@ void TASK_GUARD_CURRENT_POSITION(Ped p0, float p1, float p2, BOOL p3);
  "rva": "0x044C68D0",
  "calls": 13,
  "arg_cells": 5,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x4A58A47A72E3FCB4 (TASK_GUARD_CURRENT_POSITION)"
 }
 ```

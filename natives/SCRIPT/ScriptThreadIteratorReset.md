@@ -15,6 +15,7 @@ void SCRIPT_THREAD_ITERATOR_RESET();
  "rva": "0x04461FA0",
  "calls": 1,
  "arg_cells": 0,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x39382EB8DCD8684D (SCRIPT_THREAD_ITERATOR_RESET)"
 }
 ```

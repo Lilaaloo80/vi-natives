@@ -22,6 +22,7 @@ Hash GET_BEST_PED_WEAPON(Ped p0, BOOL p1, BOOL p2);
  "rva": "0x04A821A0",
  "calls": 873,
  "arg_cells": 4,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x8483E98E8B888AE2 (GET_BEST_PED_WEAPON)"
 }
 ```

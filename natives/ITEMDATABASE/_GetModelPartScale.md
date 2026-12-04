@@ -22,8 +22,6 @@ float _GET_MODEL_PART_SCALE(Any p0);
  "calls": 1,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "ITEMDATABASE::_GET_MODEL_PART_SCALE",
- "estimate_confidence": "low",
- "estimate_evidence": "Looks the 64-bit key up in the same 0x70-stride table (1424e8790, 14763b978) as 0xC2CD1FDE and returns the float at entry +0x68; only a native.cs wrapper calls it. Noun guessed."
+ "evidence": "LOW: same 0x70-stride table 14763b978 as _GET_MODEL_PART_OFFSET, returns the float at entry +0x60 (0 if absent); only a native.cs wrapper calls it. Sorts between _GET_MODEL_PART_OFFSET and _GET_MODIFICATION_ITEM_LIST."
 }
 ```

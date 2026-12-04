@@ -22,8 +22,6 @@ Entity _GET_PROSPECTIVE_ENTRY_VEHICLE(BOOL p0, BOOL p1);
  "calls": 6,
  "arg_cells": 2,
  "return_cells": 2,
- "estimate": "PLAYER::_GET_PROSPECTIVE_ENTRY_VEHICLE",
- "estimate_confidence": "low",
- "estimate_evidence": "From the local player ped runs FUN_145282ce0(ped, a, ~b&a, 0), a vehicle search plus LOS probe from the player position, and returns the entity; every call passes (1,1) and feeds GET_DRIVER_OF_VEHICLE."
+ "evidence": "LOW: local player -> vehicle via the ride-point/attach-parent walk of _IS_PED_USING_VEHICLE_RIDE_POINT, optional LOS probe; story000 calls (1,1) while riding, feeds GET_DRIVER_OF_VEHICLE. Noun forced by _GET_PROMPT_TARGET_ENTITY < x < GET_RELATIONSHIP."
 }
 ```

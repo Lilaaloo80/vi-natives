@@ -21,6 +21,7 @@ float GET_APPROX_FLOOR_FOR_POINT(float p0, float p1);
  "rva": "0x04BCA5B0",
  "calls": 3,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x336511A34F2E5185 (GET_APPROX_FLOOR_FOR_POINT)"
 }
 ```

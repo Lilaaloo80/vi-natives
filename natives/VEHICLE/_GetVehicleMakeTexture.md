@@ -1,6 +1,6 @@
 ---
 ns: VEHICLE
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _GET_VEHICLE_MAKE_TEXTURE
 
@@ -21,8 +21,6 @@ Any _GET_VEHICLE_MAKE_TEXTURE(Vehicle p0);
  "calls": 2,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "VEHICLE::_GET_VEHICLE_MAKE_TEXTURE",
- "estimate_confidence": "low",
- "estimate_evidence": "Vehicle: fitted type-0x39 item (make filter) overrides, else archetype model -> make record +0x28 via text/asset helper; scripts pair it with _GET_VEHICLE_MAKE_NAME_HASH text in a UI triple. Vehicle form of 925C."
+ "evidence": "Vehicle form of _GET_VEHICLE_MANUFACTURER_TEXTURE_FROM_MODEL: fitted make item (type 0x39) asset if set, else model -> make record DAT_14a922f38 asset; story000 pairs it with _GET_VEHICLE_MAKE_NAME_HASH text. Sorts MAKE_TEXT_INFO < x < MANUFACTURER."
 }
 ```

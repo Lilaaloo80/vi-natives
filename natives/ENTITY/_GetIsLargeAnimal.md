@@ -21,8 +21,6 @@ BOOL _GET_IS_LARGE_ANIMAL(Entity p0);
  "calls": 10,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "ENTITY::_GET_IS_LARGE_ANIMAL",
- "estimate_confidence": "low",
- "estimate_evidence": "Ped (type 3) -> animal component (144fab120) int +0xec == 0 (a class field). Scripts call it after IS_ENTITY_A_PED && GET_IS_ANIMAL and OR it with GET_IS_PREDATOR/0x78CF/0x386E; class noun is a guess."
+ "evidence": "LOW: ped (type 3) -> 144fab120 component int +0xec == 0 (an index into the +0x1a0 type table, as _GET_IS_BIRD's helper uses). Scripts call it after GET_IS_ANIMAL beside PREDATOR/DANGEROUS/CROCODILIAN; window GetIsDangerousAnimal..GetIsPickedUp."
 }
 ```

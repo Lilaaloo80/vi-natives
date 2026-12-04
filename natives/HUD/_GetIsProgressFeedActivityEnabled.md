@@ -19,8 +19,6 @@ BOOL _GET_IS_PROGRESS_FEED_ACTIVITY_ENABLED();
  "calls": 5,
  "arg_cells": 0,
  "return_cells": 1,
- "estimate": "HUD::_GET_IS_PROGRESS_FEED_ACTIVITY_ENABLED",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_1444f6040: user settings byte +0x384 AND master +0x37c (the byte 0x142630B5 returns); gamemodes returns before posting a message when false. First of seven settings getters in this run; sub-option noun is a guess."
+ "evidence": "LOW: profile settings byte +0x384 AND master +0x37c (the byte _GET_IS_PROGRESS_NOTIFICATIONS_ENABLED reads); gamemodes returns before posting an activity message when false. Sub-option noun guessed."
 }
 ```

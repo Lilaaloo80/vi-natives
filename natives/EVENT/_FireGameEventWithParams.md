@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x17B3E5EBDB922FB6
-void _FIRE_GAME_EVENT_WITH_PARAMS(int p0, Any p1, Entity p2, Any p3, int p4, Any p5, int p6, BOOL p7, BOOL p8, Entity p9, int p10);
+void _FIRE_GAME_EVENT_WITH_PARAMS(Hash p0, int p1, Entity p2, Any p3, int p4, Any* p5, int p6, BOOL p7, BOOL p8, Entity p9, int p10);
 ```
 
 ## Parameters
@@ -30,8 +30,6 @@ void _FIRE_GAME_EVENT_WITH_PARAMS(int p0, Any p1, Entity p2, Any p3, int p4, Any
  "calls": 9,
  "arg_cells": 13,
  "return_cells": 0,
- "estimate": "EVENT::_FIRE_GAME_EVENT_WITH_PARAMS",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_1444f6650 -> 141ab0880 builds an event record with a global id counter and posts it (140bb9650); scripts pass an event hash, _GET_SCRIPT_THREAD_GUID(GET_ID_OF_THIS_THREAD()) and an int array."
+ "evidence": "LOW: generic form of 141ab0880 (record built from template 0x148568700, id from counter on 0x14a922f98, posted by 140bb9650); scripts pass a type hash (Hash(\"story\"), 0xDAE70AD1), _GET_SCRIPT_THREAD_GUID and an int array. Verb kept from prior readings."
 }
 ```

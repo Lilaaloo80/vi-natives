@@ -25,6 +25,7 @@ int GET_MATCHING_ENTITIES(Volume p0, ItemSet p1, int p2, int p3, Hash p4, const 
  "rva": "0x03C0B950",
  "calls": 10,
  "arg_cells": 6,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x84CCF9A12942C83D (GET_MATCHING_ENTITIES)"
 }
 ```

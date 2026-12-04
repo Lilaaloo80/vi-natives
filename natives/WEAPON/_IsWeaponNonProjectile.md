@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xFE84299D7CB33EB1
-BOOL _IS_WEAPON_NON_PROJECTILE(int p0);
+BOOL _IS_WEAPON_NON_PROJECTILE(Hash p0);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ BOOL _IS_WEAPON_NON_PROJECTILE(int p0);
  "calls": 16,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "WEAPON::_IS_WEAPON_NON_PROJECTILE",
- "estimate_confidence": "low",
- "estimate_evidence": "Weapon info +0x110 first attack ->+0x10 ->+0x1c == 2 and not the harmless flag info+0x362 bit 0x20; scripts use it when IS_WEAPON_MELEE_WEAPON is false and with IS_WEAPON_A_GUN/0xD1DA as 'armed'."
+ "evidence": "LOW: first attack (+0x110)->+0x10->+0x1c == 2 and not the 0xC76F bit (info+0x362&0x20), same pattern as _IS_WEAPON_NON_THROWN; bankheistfinale counts it as a loadout slot; scripts treat it as armed. Between _IS_WEAPON_NON_LETHAL and _NON_THROWN."
 }
 ```

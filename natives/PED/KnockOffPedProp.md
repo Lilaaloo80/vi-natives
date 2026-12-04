@@ -22,6 +22,7 @@ void KNOCK_OFF_PED_PROP(Ped p0, BOOL p1, BOOL p2, BOOL p3, BOOL p4);
  "rva": "0x04BD25E0",
  "calls": 12,
  "arg_cells": 6,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x6FD7816A36615F48 (KNOCK_OFF_PED_PROP)"
 }
 ```

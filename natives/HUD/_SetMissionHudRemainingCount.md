@@ -19,8 +19,6 @@ void _SET_MISSION_HUD_REMAINING_COUNT(int p0);
  "calls": 7,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "HUD::_SET_MISSION_HUD_REMAINING_COUNT",
- "estimate_confidence": "low",
- "estimate_evidence": "gated mission-HUD model setter on DAT_149e24de0 (only when +0x1bc==1 and +0x1b8==0), writes int +0x178; script mirror f_B0 copied from the tracked block f_B0, followed by a check of that block's float/count; meaning guessed"
+ "evidence": "LOW: gated mission HUD model setter, int +0x178; script copies tracked block f_B0 then checks its float/count. Run order PROGRESS_VISIBLE<x<SHOW_TIMER."
 }
 ```

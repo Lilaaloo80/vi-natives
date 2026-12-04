@@ -25,8 +25,6 @@ BOOL _TRY_GET_STATE_FOR_GUID(Entity p0, Any* p1, Any* p2, Any* p3);
  "calls": 16,
  "arg_cells": 5,
  "return_cells": 1,
- "estimate": "MISC::_TRY_GET_STATE_FOR_GUID",
- "estimate_confidence": "low",
- "estimate_evidence": "144a99060 keys the guid into content map DAT_14a922c08/c10 and writes record int +100 and bytes +0x68/+0x69 (zeros if missing); story scripts compare the int with an id. Renamed to sort after _TRY_GET_SPAWN_POINT_FOR_GUID."
+ "evidence": "LOW: content map 0x14a922c10 record: id +0x64 (must be nonzero), bytes +0x68/+0x69; zeros if absent. story000 feeds id+flags to _SET_LOCATION_RESTRICTED/HOSTILE_UNTIL and 0xF93F with timer+20000. SpawnPointForGuid<x<TryStart."
 }
 ```

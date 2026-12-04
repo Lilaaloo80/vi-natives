@@ -22,8 +22,6 @@ BOOL _HAS_ATTACHED_OBJECTS_LATCHED(Vehicle p0);
  "calls": 5,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "VEHICLE::_HAS_ATTACHED_OBJECTS_LATCHED",
- "estimate_confidence": "low",
- "estimate_evidence": "140897ee0 per-vehicle list of entity handles, checks entries of type 4 and their component +0x308; callers gate speech/prop checks on a tagged vehicle; purpose unknown"
+ "evidence": "LOW: walks the vehicle's entity list (140897ee0 +0x948, 12-byte guids); true if an entry of type 4 (object) has physics comp byte +0x308 bit1 set. monkeylab gates a prop check on it. Noun 'latched' guessed; sorts HasAllCarriages..HasInstantFill."
 }
 ```

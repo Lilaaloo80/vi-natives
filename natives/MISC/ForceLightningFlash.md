@@ -15,6 +15,7 @@ void FORCE_LIGHTNING_FLASH();
  "rva": "0x03E84720",
  "calls": 2,
  "arg_cells": 0,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x369DB5B2510FA080 (FORCE_LIGHTNING_FLASH)"
 }
 ```

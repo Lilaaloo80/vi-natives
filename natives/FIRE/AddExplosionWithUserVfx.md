@@ -24,6 +24,7 @@ void ADD_EXPLOSION_WITH_USER_VFX(Vector3 p0, int p1, Hash p2, float p3, BOOL p4,
  "rva": "0x03C048A0",
  "calls": 5,
  "arg_cells": 8,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x53BA259F3A67A99E (ADD_EXPLOSION_WITH_USER_VFX)"
 }
 ```

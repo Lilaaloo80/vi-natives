@@ -20,6 +20,7 @@ BOOL DOES_ENTITY_HAVE_DRAWABLE(Entity p0);
  "rva": "0x03C07570",
  "calls": 6,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x20487F0DA9AF164A (DOES_ENTITY_HAVE_DRAWABLE)"
 }
 ```

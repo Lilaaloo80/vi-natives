@@ -19,8 +19,6 @@ void _SET_ITEM_INTERACTION_OBJECT_READY(Entity p0);
  "calls": 6,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "OBJECT::_SET_ITEM_INTERACTION_OBJECT_READY",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_1444edfb0: object only (type 4), component 0x22 byte +0x2b0 = 1 (deferred when missing); scripts call it after TASK_CARRIABLE and FREEZE_ENTITY_POSITION on a prop"
+ "evidence": "LOW: 2/0; object only (type 4): sets component 0x22 byte +0x2b0 = 1, deferring when the component is missing. clubdeal calls it after TASK_CARRIABLE and FREEZE_ENTITY_POSITION on loot props. Sorts _SET_ITEM_INTERACTION_HASH < x < _STATE."
 }
 ```

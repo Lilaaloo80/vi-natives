@@ -20,6 +20,7 @@ BOOL VEHICLE_WAYPOINT_PLAYBACK_GET_IS_PAUSED(Vehicle p0);
  "rva": "0x04A96E80",
  "calls": 3,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x4D6D30AB18B0B089 (VEHICLE_WAYPOINT_PLAYBACK_GET_IS_PAUSED)"
 }
 ```

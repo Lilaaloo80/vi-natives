@@ -17,8 +17,6 @@ void _DELIVER_STATS_SERVICE_EVENT();
  "calls": 1,
  "arg_cells": 0,
  "return_cells": 0,
- "estimate": "STATS::_DELIVER_STATS_SERVICE_EVENT",
- "estimate_confidence": "low",
- "estimate_evidence": "1444872b0 pops one entry from the lock-free list 148568a78 and, if valid, hands it to manager 14a922f98 (+0x1400 queue, count +0x2008 < 0x100) or destroys it; one story000 call"
+ "evidence": "LOW: takes one slot of stats message pool 148568a78, constructs it (14332e550) and queues it on stats service 14a922f98 (+0x1400, count +0x2008<0x100) when tracking byte 1485687c0 or the message allows, else destroys it; one story000 call"
 }
 ```

@@ -19,6 +19,7 @@ void REPORT_POLICE_SPOTTED_PLAYER(Ped p0, int p1);
  "rva": "0x03E8F3C0",
  "calls": 126,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xCBCCF73FFA69CC6B (REPORT_POLICE_SPOTTED_PLAYER)"
 }
 ```

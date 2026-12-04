@@ -22,8 +22,6 @@ BOOL _GET_PLAYER_DEFAULT_CAMERA_FILTER_SETTINGS(Any* p0);
  "calls": 2,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "CAMERA::_GET_PLAYER_DEFAULT_CAMERA_FILTER_SETTINGS",
- "estimate_confidence": "low",
- "estimate_evidence": "reads camera object DAT_1498c14c8 (camera-manager subsystem: IS_GAMEPLAY_CAM_RENDERING, IS_SCREEN_FADED_IN) via FUN_1432237e0: 8 floats +0x390.. blended toward +0x3b0.. by +0x414; returns flag bit +0x435&8; gamemodes camera code edits the copy"
+ "evidence": "LOW: copies the 8-float block (+0x390, blended to +0x3b0 by +0x414) of camera object 0x1498c14c8 to out, returns bit +0x435&8; photo-mode code edits the 0..1 sliders and writes them back via 0xE7F3. Sibling of _GET_PLAYER_DEFAULT_CAMERA_LENS_SETTINGS"
 }
 ```

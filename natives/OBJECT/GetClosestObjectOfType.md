@@ -25,6 +25,7 @@ Object GET_CLOSEST_OBJECT_OF_TYPE(Entity p0, float p1, Hash p2, BOOL p3, BOOL p4
  "rva": "0x04C132F0",
  "calls": 2,
  "arg_cells": 7,
- "return_cells": 2
+ "return_cells": 2,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xE143FA2249364369 (GET_CLOSEST_OBJECT_OF_TYPE)"
 }
 ```

@@ -21,6 +21,7 @@ BOOL DECOR_GET_BOOL(Entity p0, int p1);
  "rva": "0x03CDA3D0",
  "calls": 146,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xDEF3F1B071ABB197 (DECOR_GET_BOOL)"
 }
 ```

@@ -20,6 +20,7 @@ Interior GET_INTERIOR_FROM_COLLISION(Vector3 p0);
  "rva": "0x03E93280",
  "calls": 17,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x5054D1A5218FA696 (GET_INTERIOR_FROM_COLLISION)"
 }
 ```

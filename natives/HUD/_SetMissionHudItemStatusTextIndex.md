@@ -20,8 +20,6 @@ void _SET_MISSION_HUD_ITEM_STATUS_TEXT_INDEX(int p0);
  "calls": 1,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "HUD::_SET_MISSION_HUD_ITEM_STATUS_TEXT_INDEX",
- "estimate_confidence": "low",
- "estimate_evidence": "(int) -> 1444cf420 -> 142396250 mission HUD model int +0x160 (binding +0x10); one site passes f_68 + 650 when that field changes. Meaning guessed."
+ "evidence": "LOW: gated mission HUD model int +0x168 with notify; the one site passes f_68 + 650 when that field changes (generic field setter case 8). Meaning guessed; order _ITEM_STATE < x < _ITEM_STRIKE_THROUGH."
 }
 ```

@@ -21,8 +21,6 @@ void _SET_PLAYER_ACTION_PROMPT_HOLD_TIMING(int p0, int p1, int p2);
  "calls": 10,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "PLAYER::_SET_PLAYER_ACTION_PROMPT_HOLD_TIMING",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_1445115f0 on the class-0xD5CBB7E8 action adds option type 0x81F3258C (FUN_141cbe320) then queues a two-int command; scripts pass (0, 10000..15000) after the option-flag calls"
+ "evidence": "LOW: on the class-0xD5CBB7E8 action requests input mode 0x81F3258C (FUN_141cbe320) then queues {int,int} command 0x146625c00, shared with 0x5A42/0xF634; scripts pass (0, 10000..15000) after option flags. Mode noun guessed"
 }
 ```

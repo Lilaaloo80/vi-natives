@@ -20,6 +20,7 @@ BOOL IS_PED_STOPPED(Ped p0);
  "rva": "0x04BD19B0",
  "calls": 207,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x530944F6F4B8A214 (IS_PED_STOPPED)"
 }
 ```

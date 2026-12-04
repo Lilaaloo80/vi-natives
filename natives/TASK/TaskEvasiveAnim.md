@@ -1,6 +1,6 @@
 ---
 ns: TASK
-confidence: rage.tools listing
+confidence: rage.tools hash-proven
 ---
 ## TASK_EVASIVE_ANIM
 
@@ -20,6 +20,7 @@ void TASK_EVASIVE_ANIM(Ped p0, Ped p1, int p2);
  "rva": "0x044C7B40",
  "calls": 111,
  "arg_cells": 5,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x5F22926E1BCE9B08 (TASK_EVASIVE_ANIM)"
 }
 ```

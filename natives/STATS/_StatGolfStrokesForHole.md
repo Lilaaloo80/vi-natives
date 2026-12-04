@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x76FB2BE168F4C794
-void _STAT_GOLF_STROKES_FOR_HOLE(int p0, int p1, BOOL p2, int p3, int p4);
+void _STAT_GOLF_STROKES_FOR_HOLE(Hash p0, Hash p1, BOOL p2, int p3, int p4);
 ```
 
 ## Parameters
@@ -24,8 +24,6 @@ void _STAT_GOLF_STROKES_FOR_HOLE(int p0, int p1, BOOL p2, int p3, int p4);
  "calls": 1,
  "arg_cells": 5,
  "return_cells": 0,
- "estimate": "STATS::_STAT_GOLF_STROKES_FOR_HOLE",
- "estimate_confidence": "low",
- "estimate_evidence": "Posts the same message 0xb6 as _STAT_GOLF_HOLE_COMPLETE with the last int and flag 0; same 18-case hole switch; caller then compares the two ints"
+ "evidence": "LOW: posts the same hole message 0xb6 as _STAT_GOLF_HOLE_COMPLETE but last int 0 and flag 0; golf passes mode hash, hole hash, flag, player strokes and par, then compares strokes<=par. Window after SHOT_DISTANCE"
 }
 ```

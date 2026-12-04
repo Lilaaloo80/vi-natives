@@ -19,6 +19,7 @@ void SET_PED_MONEY(Ped p0, int p1);
  "rva": "0x04BDA140",
  "calls": 5,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xA9C8960E8684C1B5 (SET_PED_MONEY)"
 }
 ```

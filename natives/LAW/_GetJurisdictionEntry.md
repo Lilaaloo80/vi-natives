@@ -1,13 +1,13 @@
 ---
 ns: LAW
 aliases: ["_GET_JURISDICTION_POINT_COORDS"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _GET_JURISDICTION_ENTRY
 
 ```c
 // 0xFB7FCD582A0EF376
-Entity _GET_JURISDICTION_ENTRY(int p0, int p1, int p2);
+Vector3 _GET_JURISDICTION_ENTRY(int p0, int p1, int p2);
 ```
 
 ## Parameters
@@ -24,8 +24,6 @@ Entity _GET_JURISDICTION_ENTRY(int p0, int p1, int p2);
  "calls": 4,
  "arg_cells": 3,
  "return_cells": 2,
- "estimate": "LAW::_GET_JURISDICTION_ENTRY",
- "estimate_confidence": "low",
- "estimate_evidence": "(area, type<3, index) returns Vector3 at entry list +0x10 + index*0x30 of area extension 0x67; zero when out of range; paired with 0x0679's count in shared.cs."
+ "evidence": "(area,type<3,index): script area ext 0x67 entry list matched by type, returns 16 bytes at +0x10+index*0x30, zero if out of range. Twin of _GET_JURISDICTION_ENTRY_COUNT (loop i<count); shared.cs keys Dictionary<Vector3,bool> with it."
 }
 ```

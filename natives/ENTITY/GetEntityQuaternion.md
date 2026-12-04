@@ -22,8 +22,6 @@ void GET_ENTITY_QUATERNION(Vector3 p0, Vector3* p1, float* p2, float* p3, float*
  "rva": "0x03C0A660",
  "calls": 1,
  "arg_cells": 6,
- "return_cells": 0,
- "scripthook_vi_guess": "GET_ENTITY_QUATERNION",
- "scripthook_vi_confidence": "inferred-medium"
+ "return_cells": 0
 }
 ```

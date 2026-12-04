@@ -22,6 +22,7 @@ void TASK_GO_TO_ENTITY(Entity p0, Entity p1, int p2, float p3, float p4);
  "rva": "0x044C6440",
  "calls": 301,
  "arg_cells": 7,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x6A071245EB0D1882 (TASK_GO_TO_ENTITY)"
 }
 ```

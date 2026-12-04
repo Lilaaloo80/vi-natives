@@ -22,6 +22,7 @@ BOOL SET_PED_SHOULD_PLAY_QUICK_SCENARIO_EXIT(Ped p0, Vector3 p1, int p2);
  "rva": "0x04462560",
  "calls": 97,
  "arg_cells": 5,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x463803429297117C (SET_PED_SHOULD_PLAY_QUICK_SCENARIO_EXIT)"
 }
 ```

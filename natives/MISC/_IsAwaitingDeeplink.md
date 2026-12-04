@@ -18,8 +18,6 @@ BOOL _IS_AWAITING_DEEPLINK();
  "calls": 7,
  "arg_cells": 0,
  "return_cells": 1,
- "estimate": "MISC::_IS_AWAITING_DEEPLINK",
- "estimate_confidence": "low",
- "estimate_evidence": "Returns byte singleton+0x10 (same singleton as 0x4772/0x2CA5); every site is if (this) 0x8085(false), so a pending flag that 0x8085 clears. Noun from earlier analysis."
+ "evidence": "LOW: 0/1: returns byte singleton+0x10, set when a promoted deeplink has type 4/5, cleared by _RELEASE_DEEPLINK(true) and written by _SET_AWAITING_DEEPLINK; every site is if (X) _SET_AWAITING_DEEPLINK(false). Sorts after _INITIATE_SCREEN_FADE_OUT."
 }
 ```

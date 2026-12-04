@@ -1,6 +1,6 @@
 ---
 ns: AUDIO
-confidence: rage.tools listing
+confidence: rage.tools hash-proven
 ---
 ## STOP_CURRENT_PLAYING_AMBIENT_SPEECH
 
@@ -19,6 +19,7 @@ void STOP_CURRENT_PLAYING_AMBIENT_SPEECH(Ped p0, int p1);
  "rva": "0x04BF9A90",
  "calls": 402,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xB8BEC0CA6F0EDB0F (STOP_CURRENT_PLAYING_AMBIENT_SPEECH)"
 }
 ```

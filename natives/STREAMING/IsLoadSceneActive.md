@@ -1,6 +1,6 @@
 ---
 ns: STREAMING
-confidence: rage.tools listing
+confidence: rage.tools hash-proven
 ---
 ## IS_LOAD_SCENE_ACTIVE
 
@@ -17,6 +17,7 @@ BOOL IS_LOAD_SCENE_ACTIVE();
  "rva": "0x0445FA10",
  "calls": 10,
  "arg_cells": 0,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xCF45DF50C7775F2A (IS_LOAD_SCENE_ACTIVE)"
 }
 ```

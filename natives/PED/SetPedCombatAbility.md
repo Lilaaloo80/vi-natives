@@ -19,6 +19,7 @@ void SET_PED_COMBAT_ABILITY(Ped p0, int p1);
  "rva": "0x03CD79C0",
  "calls": 326,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xC7622C0D36B2FDA8 (SET_PED_COMBAT_ABILITY)"
 }
 ```

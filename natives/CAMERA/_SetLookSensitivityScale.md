@@ -19,8 +19,6 @@ void _SET_LOOK_SENSITIVITY_SCALE(float p0);
  "calls": 6,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "CAMERA::_SET_LOOK_SENSITIVITY_SCALE",
- "estimate_confidence": "low",
- "estimate_evidence": "clamps to (0,3] (1.0 when <= 0) and 0x1441fa000 stores it at +0x334 of 0x1457910d0(); clublaunchparty sets 2.5 then resets 1.0 after removing an input layer. Subject guessed."
+ "evidence": "LOW: clamps to (0,3] (<=0 -> 1.0), stores +0x334 of registry object 0x52d766ba (0x340-byte class in the 0x1442 camera code). clublaunchparty sets 2.5 for a scripted fist fight, 1.0 after. Sorts _SET_LENS_MODEL_OF_CAM < x."
 }
 ```

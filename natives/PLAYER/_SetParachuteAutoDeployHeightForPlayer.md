@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xBFECBD7BB26944AA
-void _SET_PARACHUTE_AUTO_DEPLOY_HEIGHT_FOR_PLAYER(int p0, float p1);
+void _SET_PARACHUTE_AUTO_DEPLOY_HEIGHT_FOR_PLAYER(Player p0, float p1);
 ```
 
 ## Parameters
@@ -20,8 +20,6 @@ void _SET_PARACHUTE_AUTO_DEPLOY_HEIGHT_FOR_PLAYER(int p0, float p1);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "PLAYER::_SET_PARACHUTE_AUTO_DEPLOY_HEIGHT_FOR_PLAYER",
- "estimate_confidence": "low",
- "estimate_evidence": "(player,float) -> FUN_144511c00: player-info +0x10c8 subobject, FUN_14352e810(sub,float); coastguardstealhelis passes 600.0 with ped config flags 951/596 before a heli steal; noun guessed"
+ "evidence": "LOW: local player ped +0x10C8 object +0x146C = float, next to +0x1460 (0x3AF1) and +0x1464/8 (0xF876); coastguardstealhelis passes 600.0. Window forces SetOf..SetPartial; noun is a guess."
 }
 ```

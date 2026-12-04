@@ -22,8 +22,6 @@ BOOL _IS_CAR_FLAG_SET(Vehicle p0);
  "calls": 4,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "VEHICLE::_IS_CAR_FLAG_SET",
- "estimate_confidence": "low",
- "estimate_evidence": "(vehicle) -> bool: resolves the vehicle and returns byte +0x11 of a vehicle component (lookup shared with SET_BOAT_ANCHOR/_IS_BOAT_GROUNDED); garage scripts filter vehicles by it. Meaning of the byte is a guess."
+ "evidence": "LOW: byte +0x11 bit0 of parking/population component 0x30023 (same lookup as the parked bits); garage and spawn-group scripts filter vehicles by it. Meaning unknown, name kept generic. Window INSERT_PLAYER_CONTENT_HOLD..IS_CORE"
 }
 ```

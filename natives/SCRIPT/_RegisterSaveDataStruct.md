@@ -1,7 +1,7 @@
 ---
 ns: SCRIPT
 aliases: ["_REGISTER_SAVE_DATA_CALLBACKS"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _REGISTER_SAVE_DATA_STRUCT
 
@@ -23,8 +23,6 @@ void _REGISTER_SAVE_DATA_STRUCT(Any p0, Any p1, int p2, Any* p3);
  "calls": 110,
  "arg_cells": 4,
  "return_cells": 0,
- "estimate": "SCRIPT::_REGISTER_SAVE_DATA_STRUCT",
- "estimate_confidence": "low",
- "estimate_evidence": "(delegate, delegate, category, typeof(...SaveData)) -> 1417b67b0 -> 1417b6800 registers both delegates for the type in the save registry; 110 calls in gamemodes/shared with types like ShopOverrideSaveData"
+ "evidence": "(delegate, delegate, category, typeof(*SaveData)) -> thunk 1417b6790 (flag byte 1) -> 1417b67b0 -> 1417b6800 registers both delegates for the type; 110 calls (ShopOverrideSaveData...). Twin 0x4EA8 passes flag 0."
 }
 ```

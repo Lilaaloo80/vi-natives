@@ -1,7 +1,7 @@
 ---
 ns: SCRIPT
 aliases: ["_UI_PROMPT_RESET_CACHE"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _RESET_GLOBAL_SAVE_DATA_REGISTRATIONS
 
@@ -17,8 +17,6 @@ void _RESET_GLOBAL_SAVE_DATA_REGISTRATIONS();
  "calls": 2,
  "arg_cells": 0,
  "return_cells": 0,
- "estimate": "SCRIPT::_RESET_GLOBAL_SAVE_DATA_REGISTRATIONS",
- "estimate_confidence": "low",
- "estimate_evidence": "() -> 145b4afb0: clears registry set 147bc4720 (141adbc10) and frees the 12-byte loaded-callback list 147bc4798/47a0 that category 0x10 registrations fill; shared calls it with 0x85A1 when tearing down save handling"
+ "evidence": "Clears global save-data registry 147bc4720 (entries freed, +0x38 = 0) and frees the category-0x10 callback list 147bc4798 that _REGISTER_GLOBAL_SAVE_DATA/_REGISTER_SAVE_DATA_CALLBACK fill; shared calls it after _RESET_SAVE_DATA_REGISTRATIONS."
 }
 ```

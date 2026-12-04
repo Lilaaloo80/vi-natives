@@ -20,8 +20,6 @@ void SET_VEHICLE_INDICATOR_LIGHTS(Vehicle p0, BOOL p1, BOOL p2);
  "rva": "0x04A938A0",
  "calls": 33,
  "arg_cells": 4,
- "return_cells": 0,
- "scripthook_vi_guess": "SET_VEHICLE_INDICATOR_LIGHTS",
- "scripthook_vi_confidence": "inferred-medium"
+ "return_cells": 0
 }
 ```

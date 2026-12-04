@@ -20,6 +20,7 @@ BOOL IS_VEHICLE_ON_ALL_WHEELS(Vehicle p0);
  "rva": "0x04A8A420",
  "calls": 35,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x0D5D119529654EE0 (IS_VEHICLE_ON_ALL_WHEELS)"
 }
 ```

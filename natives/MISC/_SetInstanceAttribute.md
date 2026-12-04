@@ -1,7 +1,7 @@
 ---
 ns: MISC
 aliases: ["SET_HOTWIRE_STATE"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _SET_INSTANCE_ATTRIBUTE
 
@@ -21,8 +21,6 @@ void _SET_INSTANCE_ATTRIBUTE(int p0, int p1);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "MISC::_SET_INSTANCE_ATTRIBUTE",
- "estimate_confidence": "low",
- "estimate_evidence": "(handle, int) -> pool DAT_14a922ec8 record (index<<8|generation): +0x18 = value unless record state +0 is 2; gamemodes calls it then invokes its callback with event 3; same pool as 0x82C5/0xDC18 instance natives; noun guessed"
+ "evidence": "0x04A8FD80 (2/0): validates handle (index>>8, gen) in pool 0x14a922ec8, sets record+0x18=value unless state +0==2 (_GET_INSTANCE_ITEM_DATABASE_KEY reads +0x18). gamemodes.cs passes f_50 handle then invokes callback event 3; fits SET_HELI..SET_MISSION_TRAIN."
 }
 ```

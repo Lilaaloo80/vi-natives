@@ -1,12 +1,12 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _IS_OF_LOCATION_TYPE
 
 ```c
 // 0x2DA75B0B6ABD5FFE
-BOOL _IS_OF_LOCATION_TYPE(int p0, int p1);
+BOOL _IS_OF_LOCATION_TYPE(int p0, Hash p1);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ BOOL _IS_OF_LOCATION_TYPE(int p0, int p1);
  "calls": 54,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "MISC::_IS_OF_LOCATION_TYPE",
- "estimate_confidence": "low",
- "estimate_evidence": "Same content-location record +8 visitor with predicate 142f65de0 matching the first dword; scripts pass Hash(\"shops\") and other category hashes and map the answers to an enum; a category/tag test"
+ "evidence": "Location record +0x10 type definition walked up its hierarchy; predicate 142f65e30 compares node type hash (the dword _GET_HASH_OF_LOCATION_TYPE reads); scripts pass shops/enterprises/ammunation/bar/liquor. Window IS_MOMENT_PASSED<x<IS_PED_DEFENSIVE."
 }
 ```

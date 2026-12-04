@@ -1,6 +1,6 @@
 ---
 ns: WEAPON
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _LOWER_PED_WEAPON
 
@@ -19,8 +19,6 @@ void _LOWER_PED_WEAPON(Ped p0);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "WEAPON::_LOWER_PED_WEAPON",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_1444f35d0(ped): task 0x169 in tree +0x650, clears its +0x610/+0x608 bit 0x80, touches task 0x157 and the combat component, zeroes +0x50c; atmmugging calls it when the victim _IS_PED_AIMING"
+ "evidence": "Ped task tree +0x650: clears aim bit 0x80 (+0x610/+0x608), resets target's task 0x157 and its combat-component entry for this ped, zeroes target handle +0x50c; atmmugging calls it when the ped _IS_PED_AIMING. Window LaunchPedAction..MakeObjectNotCarriable"
 }
 ```

@@ -20,6 +20,7 @@ BOOL HAS_ENTITY_BEEN_DAMAGED_BY_ANY_OBJECT(Entity p0);
  "rva": "0x03C0CF80",
  "calls": 3,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x73BB763880CD23A6 (HAS_ENTITY_BEEN_DAMAGED_BY_ANY_OBJECT)"
 }
 ```

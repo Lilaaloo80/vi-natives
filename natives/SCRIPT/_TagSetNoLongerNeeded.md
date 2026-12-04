@@ -19,8 +19,6 @@ void _TAG_SET_NO_LONGER_NEEDED(Hash p0);
  "calls": 2,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "SCRIPT::_TAG_SET_NO_LONGER_NEEDED",
- "estimate_confidence": "low",
- "estimate_evidence": "(tag): 142a0a240 resolves the tag id (+0x13058), finds the record and sets record flag 0x10 (14299d3e0); called in mission cleanup. Flag meaning inferred."
+ "evidence": "LOW: 142a0a240 resolves the tag record in the current script and sets record flag 0x10 (14299d3e0); swampwitchpreacher and skymessageraid call it in mission cleanup. Between _TAG_SET_LIST_PED_STATE and _TAG_SET_SCOPE_PED_STATE"
 }
 ```

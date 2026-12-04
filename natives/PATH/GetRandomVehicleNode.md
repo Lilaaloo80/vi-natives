@@ -26,6 +26,7 @@ BOOL GET_RANDOM_VEHICLE_NODE(Vector3 p0, float p1, BOOL p2, BOOL p3, BOOL p4, Ve
  "rva": "0x0445E9E0",
  "calls": 5,
  "arg_cells": 8,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x93E0DB8440B73A7D (GET_RANDOM_VEHICLE_NODE)"
 }
 ```

@@ -18,6 +18,7 @@ void REMOVE_NAMED_PTFX_ASSET(Hash p0);
  "rva": "0x04469D90",
  "calls": 95,
  "arg_cells": 1,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xF20866829E1C81A2 (REMOVE_NAMED_PTFX_ASSET)"
 }
 ```

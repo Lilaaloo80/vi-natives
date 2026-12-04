@@ -21,8 +21,6 @@ BOOL _CAN_PED_USE_PHONE_WHILE_HOLDING_ITEM(Ped p0);
  "calls": 3,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "MOBILE::_CAN_PED_USE_PHONE_WHILE_HOLDING_ITEM",
- "estimate_confidence": "low",
- "estimate_evidence": "ped -> 1424bc820: 144fc52b0(ped,0), not +0xb1 bit 2, then the item-interaction task item (+0x550) judged by 1408a62e0 and 140704870 (MAKE_PED_RELOAD helper); false when that blocks; gamemodes pairs it with 0x954E."
+ "evidence": "LOW: ped -> 144fc52b0(ped,0), +0xb1 bit2 clear, then the item-interaction task item (+0x550) judged via 1408a62e0/140704870; false if that blocks. Paired with 0x954E before entering the cell cam. Sorts after CanPedUsePhoneCamera."
 }
 ```

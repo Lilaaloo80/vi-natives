@@ -21,6 +21,7 @@ int GET_MAX_AMMO_IN_CLIP(Ped p0, Hash p1);
  "rva": "0x04A84280",
  "calls": 263,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xA38DCFFCEA8962FA (GET_MAX_AMMO_IN_CLIP)"
 }
 ```

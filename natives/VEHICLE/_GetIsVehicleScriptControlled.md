@@ -22,8 +22,6 @@ BOOL _GET_IS_VEHICLE_SCRIPT_CONTROLLED(Vehicle p0);
  "calls": 6,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "VEHICLE::_GET_IS_VEHICLE_SCRIPT_CONTROLLED",
- "estimate_confidence": "low",
- "estimate_evidence": "Vehicle component 144eb34d0 flags +0x10 bit7; scripts gate help prompts on '0x3709(veh) && !this' and '_IS_VEHICLE_GOING_BACKWARDS && !this'; the flag's meaning is a guess."
+ "evidence": "LOW: component 0x30023 flags +0x10 bit7; scripts show a throttle hint on '0x3709(veh) && !this' and gate GPS logic on !this. Bit meaning guessed; sorts after the PARKED pair"
 }
 ```

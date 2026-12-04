@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x720E1FEEB8C2F549
-BOOL _GET_PAUSE_STATE_FLAGS();
+int _GET_PAUSE_STATE_FLAGS();
 ```
 
 ## Return value
@@ -18,8 +18,6 @@ BOOL _GET_PAUSE_STATE_FLAGS();
  "calls": 3,
  "arg_cells": 0,
  "return_cells": 1,
- "estimate": "MISC::_GET_PAUSE_STATE_FLAGS",
- "estimate_confidence": "low",
- "estimate_evidence": "0 args -> byte bitmask: bit1 from global 14abbe2e0, bits2+ from 14abbe2e1<<2, OR'd with a 54-user bool and 0x80 from 14a02d000 check; scriptbase tests (v & 3) and shared tests >0."
+ "evidence": "LOW: () -> byte mask: bit1 = byte 14abbe2e0, bits2+ = byte 14abbe2e1<<2, OR a shared bool, 0x80 from a check on 14a02d000; scriptbase tests (v&3). Meaning of the bits unread; noun kept from prior readings, window GET_OUTFIT_TAG_HASHES..GET_PED."
 }
 ```

@@ -22,8 +22,6 @@ Vector3 _GET_TRANSFORM_POSITION_FROM_GUID(Entity p0);
  "calls": 36,
  "arg_cells": 2,
  "return_cells": 2,
- "estimate": "SCRIPT::_GET_TRANSFORM_POSITION_FROM_GUID",
- "estimate_confidence": "low",
- "estimate_evidence": "16-byte GUID hashed into map DAT_14a922c08/c10, returns record +0x30 as Vector3; callers pass _GET_SCRIPT_THREAD_GUID(this thread) and use it as the script's anchor for pop-control sphere and LOAD_SCENE_START_SPHERE."
+ "evidence": "LOW: GUID keyed into content map DAT_14a922c08/c10, returns record Vector3 +0x30 (zero if absent); callers pass this thread's _GET_SCRIPT_THREAD_GUID and use it for _SET_POP_CONTROL_SPHERE/LOAD_SCENE_START_SPHERE. Window GET_TRAIN_CARRIAGE..CARGOBOB."
 }
 ```

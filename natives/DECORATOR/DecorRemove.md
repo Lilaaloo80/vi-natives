@@ -43,6 +43,7 @@ print(removed, DecorExistOn(ped, key), DecorGetInt(ped, key))
  "rva": "0x03CDA720",
  "calls": 118,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x2BA7F5877A088A1D (DECOR_REMOVE)"
 }
 ```

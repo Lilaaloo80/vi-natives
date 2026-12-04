@@ -1,6 +1,6 @@
 ---
 ns: TASK
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _GET_HOOKED_FISH_STATE
 
@@ -22,8 +22,6 @@ BOOL _GET_HOOKED_FISH_STATE(Ped p0, Any* p1);
  "calls": 6,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "TASK::_GET_HOOKED_FISH_STATE",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_1444f61e0: ped fishing task 0x1bb (same lookup as _GET_FISHING_REEL_INPUT), writes task+0x3cc to the out int and returns whether the task runs; only hightechfishing calls it."
+ "evidence": "Fishing task 0x1bb (same lookup as _GET_FISHING_REEL_INPUT): writes task +0x3cc to the out int and returns whether the task runs; only hightechfishing polls it. Sorts _GET_HOLD_TO_REEL_SETTING_ENABLED < x < GET_HUD_SCREEN_POSITION_*."
 }
 ```

@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x21B3BCF476A90367
-void _SET_ENTITY_INTERACTION_PERSONA(Entity p0, int p1);
+void _SET_ENTITY_INTERACTION_PERSONA(Entity p0, Hash p1);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ void _SET_ENTITY_INTERACTION_PERSONA(Entity p0, int p1);
  "calls": 14,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "ENTITY::_SET_ENTITY_INTERACTION_PERSONA",
- "estimate_confidence": "low",
- "estimate_evidence": "Dynamic entity component 0x21 (created deferred when missing) int +0x560 = hash, 0 clears it; scripts pass (playerPed, Hash(\"tough\")) in a robbery and 0 at cleanup; noun a guess"
+ "evidence": "LOW: carriable comp 0x21 int +0x560 = hash (deferred create when missing), 0 clears. emergentrobbery sets (player, Hash(\"tough\")) and 0 at cleanup. Sibling of _SET_INTERACTION_PROMPT_TYPE (+0xa78); noun guessed."
 }
 ```

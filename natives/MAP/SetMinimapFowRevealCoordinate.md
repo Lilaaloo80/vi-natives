@@ -19,6 +19,7 @@ void SET_MINIMAP_FOW_REVEAL_COORDINATE(Vector3 p0, Hash p1);
  "rva": "0x044C26C0",
  "calls": 8,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x73348402566ECB6E (SET_MINIMAP_FOW_REVEAL_COORDINATE)"
 }
 ```

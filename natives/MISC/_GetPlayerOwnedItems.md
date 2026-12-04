@@ -18,8 +18,6 @@ Any _GET_PLAYER_OWNED_ITEMS();
  "calls": 1,
  "arg_cells": 0,
  "return_cells": 1,
- "estimate": "MISC::_GET_PLAYER_OWNED_ITEMS",
- "estimate_confidence": "low",
- "estimate_evidence": "()->script u32 array (type 0xfb9ed...) filled by 141d8e6d0 from the same registry as B2D3; shared iterates the entries; nouns guessed"
+ "evidence": "LOW: local-player twin of B2D3: hash array (class 0xFB9ED3D4) filled through 141d8e6d0, the local-character helper GET_PLAYER_SWITCH_TYPE shares; shared.cs iterates it. Sorts before GET_PLAYER_SHORT_SWITCH_STATE"
 }
 ```

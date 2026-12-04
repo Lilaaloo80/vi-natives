@@ -23,6 +23,7 @@ BOOL GET_PLAYER_INTERACTION_TARGET_ENTITY(int p0, Any* p1, BOOL p2, BOOL p3);
  "rva": "0x04501370",
  "calls": 32,
  "arg_cells": 4,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x3EE1F7A8C32F24E1 (GET_PLAYER_INTERACTION_TARGET_ENTITY)"
 }
 ```

@@ -21,6 +21,7 @@ float GET_HEADING_FROM_VECTOR_2D(float p0, float p1);
  "rva": "0x03E85AB0",
  "calls": 142,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x38D5202FF9271C62 (GET_HEADING_FROM_VECTOR_2D)"
 }
 ```

@@ -31,8 +31,6 @@ Returns 6 cells.
  "calls": 1,
  "arg_cells": 12,
  "return_cells": 6,
- "evidence": "pure math, no lock: two 48-byte (quaternion, position, scale) transforms in, one out; callee multiplies scales, rotates B's scaled position by A's quaternion (cross-product form) and composes quaternions; beside _TRANSFORM_* natives",
- "estimate": "MISC::VECTOR_TRANSFORM_PRODUCT",
- "estimate_confidence": "low"
+ "evidence": "pure math, no lock: two 48-byte (quaternion, position, scale) transforms in, one out; callee multiplies scales, rotates B's scaled position by A's quaternion (cross-product form) and composes quaternions; beside _TRANSFORM_* natives"
 }
 ```

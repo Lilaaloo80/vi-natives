@@ -1,6 +1,6 @@
 ---
 ns: AUDIO
-confidence: rage.tools listing
+confidence: rage.tools hash-proven
 ---
 ## GET_CURRENT_SCRIPTED_CONVERSATION_LINE
 
@@ -20,6 +20,7 @@ int GET_CURRENT_SCRIPTED_CONVERSATION_LINE(int p0);
  "rva": "0x04BF4AB0",
  "calls": 879,
  "arg_cells": 1,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x480357EE890C295A (GET_CURRENT_SCRIPTED_CONVERSATION_LINE)"
 }
 ```

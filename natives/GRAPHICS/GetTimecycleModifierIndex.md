@@ -17,6 +17,7 @@ int GET_TIMECYCLE_MODIFIER_INDEX();
  "rva": "0x03C0C9D0",
  "calls": 7,
  "arg_cells": 0,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xA705394293E2B3D3 (GET_TIMECYCLE_MODIFIER_INDEX)"
 }
 ```

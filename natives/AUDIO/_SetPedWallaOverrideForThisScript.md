@@ -20,8 +20,6 @@ void _SET_PED_WALLA_OVERRIDE_FOR_THIS_SCRIPT(BOOL p0);
  "calls": 1,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "AUDIO::_SET_PED_WALLA_OVERRIDE_FOR_THIS_SCRIPT",
- "estimate_confidence": "low",
- "estimate_evidence": "(bool): 0x143cdcbf0 takes the calling script thread (+0x348 id) and stores flag/owner in globals 0x1492dcd74/70; reaches 0x1411e4d50 like SET_PED_WALLA_DENSITY; gangexecution calls it with 1 right before SET_PED_WALLA_DENSITY(1,1)."
+ "evidence": "LOW: stores flag+calling script thread id (+0x348) in globals 0x1492dcd70/74; reaches the same engine path as SET_PED_WALLA_DENSITY; gangexecution calls it with 1 right before SET_PED_WALLA_DENSITY(1,1)."
 }
 ```

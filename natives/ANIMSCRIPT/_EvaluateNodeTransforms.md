@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x6F5B59BCB9B49AD4
-void _EVALUATE_NODE_TRANSFORMS(Any p0, Any p1, Any p2, float p3);
+void _EVALUATE_NODE_TRANSFORMS(Any* p0, Any* p1, Any* p2, float p3);
 ```
 
 ## Parameters
@@ -23,8 +23,6 @@ void _EVALUATE_NODE_TRANSFORMS(Any p0, Any p1, Any p2, float p3);
  "calls": 1,
  "arg_cells": 4,
  "return_cells": 0,
- "estimate": "ANIMSCRIPT::_EVALUATE_NODE_TRANSFORMS",
- "estimate_confidence": "low",
- "estimate_evidence": "Marks the out array's script-heap page dirty, then 143ED6FF0 runs quaternion/vector math over array entries (count +8, data +0x28) writing results; one call site, no order window."
+ "evidence": "LOW: dirties the out array's heap page, then 143ED6FF0 walks node entries (type byte 0..4) doing weighted vector/quaternion blends into the out array. No sort window, no script call site found; noun a guess."
 }
 ```

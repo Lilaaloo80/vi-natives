@@ -21,6 +21,7 @@ BOOL IS_PED_USING_ANY_SCENARIO(Ped p0, BOOL p1);
  "rva": "0x0445FC30",
  "calls": 707,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x57AB4A3080F85143 (IS_PED_USING_ANY_SCENARIO)"
 }
 ```

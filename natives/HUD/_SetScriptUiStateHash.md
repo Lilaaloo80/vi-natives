@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xA620727E5E485B16
-void _SET_SCRIPT_UI_STATE_HASH(int p0);
+void _SET_SCRIPT_UI_STATE_HASH(Hash p0);
 ```
 
 ## Parameters
@@ -20,8 +20,6 @@ void _SET_SCRIPT_UI_STATE_HASH(int p0);
  "calls": 3,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "HUD::_SET_SCRIPT_UI_STATE_HASH",
- "estimate_confidence": "low",
- "estimate_evidence": "(hash) stored at DAT_14ab73228+0x311c; shared.cs calls it right after BCE5 (+0x3128) in the wanted/incident state machine with a state hash; subsystem and meaning guessed"
+ "evidence": "LOW: stores the hash at music manager 14ab73228+0x311c, beside _SET_UI_STATE (+0x3128) and _SET_UI_STATE_COLOUR (+0x312c); shared.cs passes the new incident state hash right after _SET_UI_STATE. Kept with that family."
 }
 ```

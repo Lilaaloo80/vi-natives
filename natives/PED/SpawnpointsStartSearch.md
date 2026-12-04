@@ -25,6 +25,7 @@ void SPAWNPOINTS_START_SEARCH(Vector3 p0, float p1, float p2, int p3, float p4, 
  "rva": "0x04BDC280",
  "calls": 1,
  "arg_cells": 9,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x2DF9038C90AD5264 (SPAWNPOINTS_START_SEARCH)"
 }
 ```

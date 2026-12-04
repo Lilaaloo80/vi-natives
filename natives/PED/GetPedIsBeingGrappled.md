@@ -20,6 +20,7 @@ BOOL GET_PED_IS_BEING_GRAPPLED(Ped p0);
  "rva": "0x04BCCDB0",
  "calls": 311,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x3BDFCF25B58B0415 (GET_PED_IS_BEING_GRAPPLED)"
 }
 ```

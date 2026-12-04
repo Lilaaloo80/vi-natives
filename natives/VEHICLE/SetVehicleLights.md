@@ -19,6 +19,7 @@ void SET_VEHICLE_LIGHTS(Vehicle p0, int p1);
  "rva": "0x04A93C10",
  "calls": 603,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x629F0A0E952CAE7D (SET_VEHICLE_LIGHTS)"
 }
 ```

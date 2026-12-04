@@ -1,6 +1,6 @@
 ---
 ns: LAW
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _SET_ALL_PEDS_IGNORE_PED_CRIMES
 
@@ -20,8 +20,6 @@ void _SET_ALL_PEDS_IGNORE_PED_CRIMES(Ped p0, BOOL p1);
  "calls": 9,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "LAW::_SET_ALL_PEDS_IGNORE_PED_CRIMES",
- "estimate_confidence": "low",
- "estimate_evidence": "sets bit 27 of the ped's law component flags (+0x10); shared.cs toggles it per player beside 0xCC94 and SET_PED_CONFIG_FLAG 948; meaning of the bit unread"
+ "evidence": "0x03E8FEF0->0x03E96EE0 resolves ped (2 cells) and sets bit 27 of ped law component +0x10 flags. shared.cs toggles on GET_PLAYER_PED beside 0xCC94A82A03884C23 & SET_PED_CONFIG_FLAG 948. Not SET_ALL_NEUTRAL_RANDOM_PEDS_FLEE. Window SET_ALL_NEUTRAL..SET_ALL_RANDOM_PEDS_FLEE_*"
 }
 ```

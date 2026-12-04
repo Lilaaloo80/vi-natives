@@ -21,6 +21,7 @@ BOOL IS_INCIDENT_VALID(int p0, BOOL p1);
  "rva": "0x03E8BD90",
  "calls": 57,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x39F2B1BAD412246A (IS_INCIDENT_VALID)"
 }
 ```

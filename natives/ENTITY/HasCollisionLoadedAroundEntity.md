@@ -20,6 +20,7 @@ BOOL HAS_COLLISION_LOADED_AROUND_ENTITY(Entity p0);
  "rva": "0x03C0CE60",
  "calls": 98,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xBEB1600952B9CF5C (HAS_COLLISION_LOADED_AROUND_ENTITY)"
 }
 ```

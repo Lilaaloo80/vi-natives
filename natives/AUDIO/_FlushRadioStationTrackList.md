@@ -1,13 +1,13 @@
 ---
 ns: AUDIO
 aliases: ["_CLEAR_RADIO_STATION_OVERRIDE"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _FLUSH_RADIO_STATION_TRACK_LIST
 
 ```c
 // 0x6EDC1C472F721353
-void _FLUSH_RADIO_STATION_TRACK_LIST(int p0);
+void _FLUSH_RADIO_STATION_TRACK_LIST(Hash p0);
 ```
 
 ## Parameters
@@ -20,8 +20,6 @@ void _FLUSH_RADIO_STATION_TRACK_LIST(int p0);
  "calls": 5,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "AUDIO::_FLUSH_RADIO_STATION_TRACK_LIST",
- "estimate_confidence": "low",
- "estimate_evidence": "Maps a station hash to the radio station, zeroes +0x5E8..+0x5F4, frees the list at +0x5F8 and refreshes the track list; behaves like CLEAR_CUSTOM_RADIO_TRACK_LIST but that name breaks the order with its neighbours."
+ "evidence": "0x04BF2B70->0x04C0E150 looks up radio station by hash in 0x14AB5CDF8, zeroes +0x5E8..+0x5F4, frees +0x5F8 list and refreshes tracks via 0x001272F0; sits after _CLEAR_DIALOGUE_HISTORY/_EMPTY_ENTITY_GROUP and right before FREEZE_MICROPHONE, so F* not CLEAR_CUSTOM_RADIO*."
 }
 ```

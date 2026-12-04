@@ -19,6 +19,7 @@ void SET_VEHICLE_STEER_BIAS(Vehicle p0, float p1);
  "rva": "0x04A94900",
  "calls": 18,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x84DAAE11E9EE4FC3 (SET_VEHICLE_STEER_BIAS)"
 }
 ```

@@ -22,8 +22,6 @@ Entity _GET_INSTANCE_GUID_FROM_KEY(int p0);
  "calls": 15,
  "arg_cells": 1,
  "return_cells": 2,
- "estimate": "ITEMDATABASE::_GET_INSTANCE_GUID_FROM_KEY",
- "estimate_confidence": "low",
- "estimate_evidence": "Lock-free: looks the int up in hash map 14a922c18/c20 and returns a 16-byte guid. Callers compare it with Guid.Empty and pass it to item-list methods."
+ "evidence": "LOW: u32 key -> hash map 14a922c18/c20 -> record ptr, returns its 16-byte guid (2 cells, zero if absent); scripts compare it with a guid. Sorts before sibling _GET_INSTANCE_GUID (longer form first); KEY guessed."
 }
 ```

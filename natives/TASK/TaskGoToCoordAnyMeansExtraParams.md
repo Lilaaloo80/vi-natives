@@ -28,6 +28,7 @@ void TASK_GO_TO_COORD_ANY_MEANS_EXTRA_PARAMS(Ped p0, Vector3 p1, float p2, Vehic
  "rva": "0x044C5E10",
  "calls": 53,
  "arg_cells": 14,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x1DD45F9ECFDB1BC9 (TASK_GO_TO_COORD_ANY_MEANS_EXTRA_PARAMS)"
 }
 ```

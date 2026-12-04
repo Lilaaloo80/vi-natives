@@ -19,6 +19,7 @@ void TASK_WALK_AWAY(Ped p0, Entity p1);
  "rva": "0x044CA510",
  "calls": 41,
  "arg_cells": 4,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x04ACFAC71E6858F9 (TASK_WALK_AWAY)"
 }
 ```

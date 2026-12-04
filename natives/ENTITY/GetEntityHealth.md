@@ -20,6 +20,7 @@ int GET_ENTITY_HEALTH(Entity p0);
  "rva": "0x03C09F50",
  "calls": 334,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x82368787EA73C0F7 (GET_ENTITY_HEALTH)"
 }
 ```

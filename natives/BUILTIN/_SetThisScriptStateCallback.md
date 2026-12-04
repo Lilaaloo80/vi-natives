@@ -1,6 +1,6 @@
 ---
 ns: BUILTIN
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _SET_THIS_SCRIPT_STATE_CALLBACK
 
@@ -19,8 +19,6 @@ void _SET_THIS_SCRIPT_STATE_CALLBACK(Any* p0);
  "calls": 2,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "BUILTIN::_SET_THIS_SCRIPT_STATE_CALLBACK",
- "estimate_confidence": "low",
- "estimate_evidence": "(delegate or 0): 0x143ddf920 unregisters the thread's previous subscription (thread +0x2b4) and registers the new delegate; scriptbase passes this.f_28.func_01FE7F and later 0; between _GET_TYPE_HANDLE and SET_THIS_THREAD_PRIORITY"
+ "evidence": "(delegate|0): drops the thread's old subscription (+0x2b4) and registers the delegate in a callback pool; scriptbase passes a handler that reads _GET_PAUSE_STATE_FLAGS, later 0 to clear. Sits before SET_THIS_THREAD_PRIORITY; noun inferred"
 }
 ```

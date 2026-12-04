@@ -51,6 +51,7 @@ print(table.concat(set, ','))
  "rva": "0x04BCC150",
  "calls": 263,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x7EE53118C892B513 (GET_PED_CONFIG_FLAG)"
 }
 ```

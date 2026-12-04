@@ -1,6 +1,6 @@
 ---
 ns: OBJECT
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _SET_DRIVE_ARTICULATED_JOINT_SPEED_STRENGTH
 
@@ -21,8 +21,6 @@ void _SET_DRIVE_ARTICULATED_JOINT_SPEED_STRENGTH(Entity p0, int p1, float p2);
  "calls": 224,
  "arg_cells": 4,
  "return_cells": 0,
- "estimate": "OBJECT::_SET_DRIVE_ARTICULATED_JOINT_SPEED_STRENGTH",
- "estimate_confidence": "low",
- "estimate_evidence": "(entity,joint,float>=0) -> FUN_144512730: same joint checks, joint +0x190 = value; scripts default 80 beside 0x2DE7 (500) then call SET_DRIVE_ARTICULATED_JOINT; RAGE muscle speed strength"
+ "evidence": "0x045066A0->FUN_144512730: validates articulated joint (FUN_144e25680/FUN_145219b70), wakes object, writes float>=0 to joint +0x190 (muscle speed strength); setter twin of 0x1BBAD5B14554E7F0; 224 calls default 80.0f beside 0x2DE7 before SET_DRIVE_ARTICULATED_JOINT."
 }
 ```

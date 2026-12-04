@@ -20,8 +20,6 @@ void _SET_VEHICLE_CAN_PULL_OVER(Vehicle p0, BOOL p1);
  "calls": 2,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "VEHICLE::_SET_VEHICLE_CAN_PULL_OVER",
- "estimate_confidence": "low",
- "estimate_evidence": "Driver-AI component (index 0x11) flags +0x14 bit 24 = bool with change notify 0x38; set 1 after TASK_VEHICLE_DRIVE_TO_DESTINATION sequences and beside SET_TRANSPORT_CONFIG_FLAG; exact behaviour unknown"
+ "evidence": "LOW: vehicle behaviour flag 56 (AI comp +0x14 bit24, notify 0x38); set 1 after TASK_VEHICLE_DRIVE_TO_DESTINATION sequences and beside SET_TRANSPORT_CONFIG_FLAG. Driving-AI noun guessed; sorts CanOperateLights..CanStartEngine."
 }
 ```

@@ -20,8 +20,6 @@ void _SET_ARREST_ACTIVE(BOOL p0);
  "calls": 7,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "HUD::_SET_ARREST_ACTIVE",
- "estimate_confidence": "low",
- "estimate_evidence": "stub-like setter: byte DAT_14ab73228+0x3132 = arg (siblings +0x3131 48AD, +0x3130 F3A4); every call passes 0 in the law-incident UI code next to a databinding bool; meaning unknown"
+ "evidence": "LOW: byte +0x3132 of audio/music manager 14ab73228 (siblings +0x3131 48AD, +0x3130 F3A4); the law HUD mirrors databinding bool 0x80453771 into it (1 with a 600 int, 0 on reset). Sorts SET_ANIM_RATE < x < _SET_ARREST_UI_ENABLED."
 }
 ```

@@ -1,17 +1,16 @@
 ---
 ns: NETWORK
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-stub
 ---
 ## _GET_PHYSICAL_ENTITY_OWNER_PLAYER
 
 ```c
 // 0x3DF2532E5ACD9A72
-int _GET_PHYSICAL_ENTITY_OWNER_PLAYER(Any p0, Any p1);
+Player _GET_PHYSICAL_ENTITY_OWNER_PLAYER(Entity p0);
 ```
 
 ## Parameters
 * **p0**:
-* **p1**:
 
 ## Return value
 
@@ -22,8 +21,6 @@ int _GET_PHYSICAL_ENTITY_OWNER_PLAYER(Any p0, Any p1);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "NETWORK::_GET_PHYSICAL_ENTITY_OWNER_PLAYER",
- "estimate_confidence": "low",
- "estimate_evidence": "Stub: ignores its entity and always returns 0xFF (no player). The only caller compares it with PLAYER.GET_PLAYER_INDEX() as an ownership test after _GET_LAST_VEHICLE_PED_WAS_USING."
+ "evidence": "Stub: ignores its entity and writes 0xFF (no player). Only caller compares it with GET_PLAYER_INDEX as a vehicle ownership test; noun a guess. Sorts GetPhysicalEntityOfPinnedMapEntity..GetPinnedMapEntity."
 }
 ```

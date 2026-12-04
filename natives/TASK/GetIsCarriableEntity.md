@@ -20,6 +20,7 @@ BOOL GET_IS_CARRIABLE_ENTITY(Entity p0);
  "rva": "0x044BE8F0",
  "calls": 34,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x0CCFE72B43C9CF96 (GET_IS_CARRIABLE_ENTITY)"
 }
 ```

@@ -22,6 +22,7 @@ void TASK_WANDER_IN_VOLUME(Ped p0, Volume p1, float p2, float p3, BOOL p4);
  "rva": "0x044CA710",
  "calls": 42,
  "arg_cells": 6,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x9FDA168777B28424 (TASK_WANDER_IN_VOLUME)"
 }
 ```

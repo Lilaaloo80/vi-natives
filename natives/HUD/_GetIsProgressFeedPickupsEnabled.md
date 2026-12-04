@@ -19,8 +19,6 @@ BOOL _GET_IS_PROGRESS_FEED_PICKUPS_ENABLED();
  "calls": 2,
  "arg_cells": 0,
  "return_cells": 1,
- "estimate": "HUD::_GET_IS_PROGRESS_FEED_PICKUPS_ENABLED",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_1444f5fc0: user settings byte +0x382 AND master +0x37c; shared.story000 returns unless 0x142630B5 and this hold, then counts collectables found for a progress message (collectable progress toggle, guessed)."
+ "evidence": "LOW: settings byte +0x382 AND master +0x37c; story000 returns unless notifications and this hold, then tallies collectables for a progress message. Noun guessed (collectable pickups)."
 }
 ```

@@ -20,6 +20,7 @@ BOOL IS_PED_SWIMMING_UNDER_WATER(Ped p0);
  "rva": "0x04BD1A30",
  "calls": 153,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xC024869A53992F34 (IS_PED_SWIMMING_UNDER_WATER)"
 }
 ```

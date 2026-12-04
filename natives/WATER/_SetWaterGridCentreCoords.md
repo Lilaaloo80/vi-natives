@@ -19,8 +19,6 @@ void _SET_WATER_GRID_CENTRE_COORDS(float p0);
  "calls": 3,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "WATER::_SET_WATER_GRID_CENTRE_COORDS",
- "estimate_confidence": "low",
- "estimate_evidence": "Writes global mode = 4 and a 2D point (two floats packed in one cell, e.g. -2825.8, 6878.9) read by a per-update grid reader that otherwise follows the camera; sibling 0x0FFFD sets mode 2 with an entity. Subsystem is a guess."
+ "evidence": "LOW: sets mode 4 and a packed 2D point read by 140844af0, which grid-snaps a centre that otherwise follows the camera (mode 1, _RESET_WATER_GRID_CENTRE) or an entity (mode 2, 0x0FFFD). Hash family 0x0FFFA-D; WATER noun from reservoir use."
 }
 ```

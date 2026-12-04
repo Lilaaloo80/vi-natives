@@ -19,6 +19,7 @@ void SET_PED_KEEP_TASK(Ped p0, BOOL p1);
  "rva": "0x04BD95E0",
  "calls": 1213,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x971D38760FBC02EF (SET_PED_KEEP_TASK)"
 }
 ```

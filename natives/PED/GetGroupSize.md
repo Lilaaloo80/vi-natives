@@ -20,6 +20,7 @@ void GET_GROUP_SIZE(Entity p0, Any* p1, int* p2);
  "rva": "0x04BCAE70",
  "calls": 16,
  "arg_cells": 4,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x8DE69FE35CA09A45 (GET_GROUP_SIZE)"
 }
 ```

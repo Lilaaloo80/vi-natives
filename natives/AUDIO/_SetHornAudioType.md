@@ -23,8 +23,6 @@ BOOL _SET_HORN_AUDIO_TYPE(Entity p0, int p1);
  "calls": 1,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "AUDIO::_SET_HORN_AUDIO_TYPE",
- "estimate_confidence": "low",
- "estimate_evidence": "(entity, int) -> bool: for a non-ped entity's audio entity (SharedBy25) writes the int at +0x380 and returns 1; one call from a gamemodes setter; only the audio-entity field is known, noun guessed from the SET_HORN_ENABLED neighbour"
+ "evidence": "LOW: for a local non-ped audio entity writes the int to +0x380 and returns 1; one call, from a radio-device class setter. Noun unproven; the window SetGrassCullSphere..SetHornEnabled (span 1) allows only SetGr*/SetH* names."
 }
 ```

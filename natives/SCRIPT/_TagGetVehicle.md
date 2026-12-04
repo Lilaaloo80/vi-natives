@@ -22,8 +22,6 @@ Entity _TAG_GET_VEHICLE(Hash p0);
  "calls": 36024,
  "arg_cells": 1,
  "return_cells": 2,
- "evidence": "FUN_14196aef0: current script context (TLS+0x11b4) -> name-hash map at mgr+0x13050 -> index -> FUN_141fbca90 entity handle (2 cells); 36k calls, results go to IS_PED_IN_VEHICLE(..., veh), SET_VEHICLE_ENGINE_ON, SET_VEHICLE_FORWARD_SPEED, TASK_WARP_PED_INTO_VEHICLE",
- "scripthook_vi_guess": "VI_GET_SCRIPT_VEHICLE_BY_NAME",
- "scripthook_vi_confidence": "verified-descriptive"
+ "evidence": "FUN_14196aef0: current script context (TLS+0x11b4) -> name-hash map at mgr+0x13050 -> index -> FUN_141fbca90 entity handle (2 cells); 36k calls, results go to IS_PED_IN_VEHICLE(..., veh), SET_VEHICLE_ENGINE_ON, SET_VEHICLE_FORWARD_SPEED, TASK_WARP_PED_INTO_VEHICLE"
 }
 ```

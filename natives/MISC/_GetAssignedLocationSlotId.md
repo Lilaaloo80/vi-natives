@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x8292BC7DDD7DFB5C
-int _GET_ASSIGNED_LOCATION_SLOT_ID(int p0, int p1);
+int _GET_ASSIGNED_LOCATION_SLOT_ID(Hash p0, int p1);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ int _GET_ASSIGNED_LOCATION_SLOT_ID(int p0, int p1);
  "calls": 117,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "MISC::_GET_ASSIGNED_LOCATION_SLOT_ID",
- "estimate_confidence": "low",
- "estimate_evidence": "Reads a slot id from the location record (table 0x149e25070) slot array; sorted between _FORCE_GAMEPLAY_CAM_HEADING_LIMITS and GET_CAM_COORD; 117 calls."
+ "evidence": "LOW: 142f6a610 finds the location, climbs parents (+0x88) to the slotted one, finds the slot whose 0x28-byte entries hold the hash, returns its int (+0x2c, or entity comp 0x4BA17616 value via 145ed08b0). Result fed to _SET_PLAYER_ACTION_DISPLAY_INDEX."
 }
 ```

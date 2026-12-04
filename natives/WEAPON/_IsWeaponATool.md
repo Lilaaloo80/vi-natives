@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xB83C8C83636098C5
-BOOL _IS_WEAPON_A_TOOL(int p0);
+BOOL _IS_WEAPON_A_TOOL(Hash p0);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ BOOL _IS_WEAPON_A_TOOL(int p0);
  "calls": 59,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "WEAPON::_IS_WEAPON_A_TOOL",
- "estimate_confidence": "low",
- "estimate_evidence": "Weapon item tag word +0x8c sign bit; scripts list it with binoculars, camera, fishing rod as non-weapon held items and as its own category beside IS_WEAPON_A_GUN and IS_WEAPON_MELEE_WEAPON."
+ "evidence": "LOW: weapon item tag word +0x8c sign bit. bankheistfinale counts it as its own loadout slot beside longarm, shortarm, melee, 0xFE84 and sublethal; listed with binoculars/camera/fishing rod. Between _IS_WEAPON_A_SHORTARM and _IS_WEAPON_BINOCULARS."
 }
 ```

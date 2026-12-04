@@ -20,8 +20,6 @@ void _TOGGLE_ROBBERY_EVENTS_FOR_SCRIPT(BOOL p0, Ped p1);
  "calls": 77,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "SCRIPT::_TOGGLE_ROBBERY_EVENTS_FOR_SCRIPT",
- "estimate_confidence": "low",
- "estimate_evidence": "current script thread id added (true) to a ped component set (141680e70) or, ped null, global set DAT_14ab76ce0 in the robbery block, removed on false; scripts call (0, null) on cleanup"
+ "evidence": "LOW: adds (true) or removes the current script thread id to a set on the ped component (+0x240) or, ped null, to global set 0x14ab76ce0 in the robbery block; scripts call (1,null) at mission start and (0,null) on cleanup. Sorts before _TRIGGER_.."
 }
 ```

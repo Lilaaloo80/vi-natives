@@ -22,8 +22,6 @@ BOOL _IS_ENTITY_DESTROYED(Entity p0);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "ENTITY::_IS_ENTITY_DESTROYED",
- "estimate_confidence": "low",
- "estimate_evidence": "Vehicle: damage component +0x70 >= 1.0; object: health +0x3BC == 0 or health ratio below a fragment threshold / broken flag; called on a tagged prop before resetting its audio; sorts IsAmbientSpeechDisabled..IsPedPainAudioDisabled"
+ "evidence": "LOW: vehicle: damage component +0x70 >= 1.0; object: health +0x3BC == 0, fragment broken ratio or broken flag; else false. Script turns a radio prop off and disables interaction when true. Sits IsAmbientSpeechDisabled..IsPedPainAudioDisabled."
 }
 ```

@@ -20,6 +20,7 @@ BOOL WAS_PED_KILLED_BY_TAKEDOWN(Ped p0);
  "rva": "0x04BDCDE0",
  "calls": 2,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x7F08E26039C7347C (WAS_PED_KILLED_BY_TAKEDOWN)"
 }
 ```

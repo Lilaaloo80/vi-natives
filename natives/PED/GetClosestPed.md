@@ -28,6 +28,7 @@ BOOL GET_CLOSEST_PED(Vector3 p0, float p1, BOOL p2, BOOL p3, Any* p4, BOOL p5, B
  "rva": "0x04BCA8C0",
  "calls": 4,
  "arg_cells": 10,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xC33AB876A77F8164 (GET_CLOSEST_PED)"
 }
 ```

@@ -1,7 +1,7 @@
 ---
 ns: PED
 aliases: ["_CLEAR_ALL_PED_GLOBAL_FLAGS"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _CLEAR_DEFAULT_FLAG_OVERRIDES_FOR_PED
 
@@ -20,8 +20,6 @@ void _CLEAR_DEFAULT_FLAG_OVERRIDES_FOR_PED(Ped p0);
  "calls": 10,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "PED::_CLEAR_DEFAULT_FLAG_OVERRIDES_FOR_PED",
- "estimate_confidence": "low",
- "estimate_evidence": "(ped): task-side component (ECS slot 0x20, shared with CLEAR_PED_SECONDARY_TASK) qword +0x2F8 = 0, the two flag masks a (ped,flag,value) setter writes; called among SET_PED_CONFIG_FLAG resets"
+ "evidence": "0x04BC7930->144beebb0 zeroes qword +0x2f8 (+0x2f8/+0x2fc override masks reverting to static default table) on ped comp 0x20 (144eda820, sibling of setter 0X1E9DC3DD4AF70C88 & getter 0XA037B6BDB9712179); called among SET_PED_CONFIG_FLAG resets. Fits CLEAR_AREA_*..CLEAR_FACIAL_*."
 }
 ```

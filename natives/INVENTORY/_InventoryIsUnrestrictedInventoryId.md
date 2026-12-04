@@ -22,8 +22,6 @@ BOOL _INVENTORY_IS_UNRESTRICTED_INVENTORY_ID(int p0);
  "calls": 5,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "INVENTORY::_INVENTORY_IS_UNRESTRICTED_INVENTORY_ID",
- "estimate_confidence": "low",
- "estimate_evidence": "(inventoryId) -> !140b7cb40: false only when the id carries tag 0xD0000000 (high byte) and 140b7cb70 holds; shared.cs picks it outside the tutorial session (0xB565 inside) and gates on it; noun 'remote' is a guess"
+ "evidence": "LOW: returns !(id class valid && top byte 0xD0), the exact negation of 0xB565 (_IS_RESTRICTED_INVENTORY_ID); exe IsScript<X<IsWeaponItemEquipped; scripts gate award claims and inventory use on it outside the tutorial"
 }
 ```

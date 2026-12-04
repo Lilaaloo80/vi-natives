@@ -1,13 +1,13 @@
 ---
 ns: VEHICLE
 aliases: ["_SET_LIGHTS_STATE_BY_INDEX"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _SET_LIGHTS_TO_CONTROL_INPUT_STATE
 
 ```c
 // 0xE4DD7ADCA161102B
-void _SET_LIGHTS_TO_CONTROL_INPUT_STATE(Vehicle p0, int p1, BOOL p2, int p3, int p4);
+void _SET_LIGHTS_TO_CONTROL_INPUT_STATE(Vehicle p0, Hash p1, BOOL p2, int p3, int p4);
 ```
 
 ## Parameters
@@ -24,8 +24,6 @@ void _SET_LIGHTS_TO_CONTROL_INPUT_STATE(Vehicle p0, int p1, BOOL p2, int p3, int
  "calls": 5,
  "arg_cells": 6,
  "return_cells": 0,
- "estimate": "VEHICLE::_SET_LIGHTS_TO_CONTROL_INPUT_STATE",
- "estimate_confidence": "low",
- "estimate_evidence": "twin of 0x322D with explicit=0: state comes from the vehicle control input for the hash (SharedBy12_SetVehicleControlInputInt) instead of the bool; scripts call it after 0x7DA1(veh, hash, 0, 0)"
+ "evidence": "0x04A90380 (6/0): twin of _SET_LIGHTS_STATE (0x322D) calling 0x144aa1570(..., explicit=0), reading state via control-input 0x14006bd00 and applying via 0x14006d920 on lights comp 0x144e9dbe0. Called after _CLEAR_NAMED_VEHICLE_CONTROL_INPUT in gangexecution/shared.cs."
 }
 ```

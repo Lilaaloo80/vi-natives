@@ -22,6 +22,6 @@ Hash _GET_DEFAULT_AMMO_TYPE_FOR_WEAPON(Hash p0);
  "calls": 42,
  "arg_cells": 1,
  "return_cells": 1,
- "evidence": "(weaponHash) -> hash: same definition table; returns the first entry of the ammo-type list (+0x28 -> +0x110[0] -> +0x28 -> +0x20, the layout 0xDE0AE69BB7DC0EC5 reads as ammo type), else scans with 145220c30; last handler before _GET_DEFAULT_UNARMED_WEAPON_HASH"
+ "evidence": "(weaponHash) -> hash: same definition table; returns the first entry of the ammo-type list (+0x28 -> +0x110[0] -> +0x28 -> +0x20, the layout 0xDE0AE69BB7DC0EC5 reads as ammo type), else scans with 145220c30; last handler before _GET_DEFAULT_UNARMED_WEAPON_HASH [RDR2 same native: _GET_AMMO_RECOMMENDED_TYPE_FOR_WEAPON] ["
 }
 ```

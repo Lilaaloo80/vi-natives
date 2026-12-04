@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xFBA93D8672D24441
-int _GET_MANAGED_LIGHT_PRESET_TEXTURE_DICT(int p0);
+Hash _GET_MANAGED_LIGHT_PRESET_TEXTURE_DICT(int p0);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ int _GET_MANAGED_LIGHT_PRESET_TEXTURE_DICT(int p0);
  "calls": 2,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "GRAPHICS::_GET_MANAGED_LIGHT_PRESET_TEXTURE_DICT",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_144517690: preset entry +0 u32; gamemodes passes it as the first half of a two-part texture reference with 0x7ED1 (entry +8) for the preset menu item"
+ "evidence": "LOW: preset entry u32 +0; gamemodes passes it as the first half of a two-part texture reference with 0x7ED1 (+8) for the preset menu item and per light list row. Dict vs name split is a guess."
 }
 ```

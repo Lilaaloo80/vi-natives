@@ -18,6 +18,7 @@ void REMOVE_WAYPOINT_RECORDING(int p0);
  "rva": "0x04A8D380",
  "calls": 1500,
  "arg_cells": 1,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xFF1B8B4AA1C25DC8 (REMOVE_WAYPOINT_RECORDING)"
 }
 ```

@@ -21,6 +21,7 @@ BOOL ITEMDATABASE_IS_BUYABLE_AWARD_VALID(int p0, Hash p1);
  "rva": "0x03E8DF10",
  "calls": 5,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x4CE753203FA42214 (ITEMDATABASE_IS_BUYABLE_AWARD_VALID)"
 }
 ```

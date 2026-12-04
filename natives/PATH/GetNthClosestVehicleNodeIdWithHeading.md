@@ -26,6 +26,7 @@ int GET_NTH_CLOSEST_VEHICLE_NODE_ID_WITH_HEADING(Vector3 p0, int p1, float* p2, 
  "rva": "0x0445E500",
  "calls": 7,
  "arg_cells": 8,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x4114EAA8A7F7766D (GET_NTH_CLOSEST_VEHICLE_NODE_ID_WITH_HEADING)"
 }
 ```

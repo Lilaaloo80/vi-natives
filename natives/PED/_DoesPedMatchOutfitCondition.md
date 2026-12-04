@@ -53,8 +53,6 @@ print(matches, wearsRequired and not wearsForbidden)
  "calls": 19,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "PED::_DOES_PED_MATCH_OUTFIT_CONDITION",
- "estimate_confidence": "low",
- "estimate_evidence": "resolves ped, binary-searches the 0x30-byte outfit condition table 0x14ab569e0 for the hash and checks the ped appearance against it (perschar peds forward to 0x99AD1AF85893C271's path); scripts test 0x434FA23F/0x9D84E0AF"
+ "evidence": "(ped, hash)->BOOL: binary-searches the 0x30-byte condition table 0x14AB569E0 and counts the ped's worn kit items against it; ped twin of 0x99AD (same table). Scripts test 0xF263EEE5/0x434FA23F on player peds. Sorts _DOES_OUTFIT_EXIST < x < 0x99AD."
 }
 ```

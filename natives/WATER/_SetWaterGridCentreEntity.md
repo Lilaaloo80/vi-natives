@@ -19,8 +19,6 @@ void _SET_WATER_GRID_CENTRE_ENTITY(Entity p0);
  "calls": 2,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "WATER::_SET_WATER_GRID_CENTRE_ENTITY",
- "estimate_confidence": "low",
- "estimate_evidence": "Resolves an entity and stores it with global mode = 2 for the same grid reader as 0x0FFFC (mode 4 = coords); a script passes a tagged ped."
+ "evidence": "LOW: resolves the entity and stores it with mode 2 for the same grid-centre reader 140844af0 (mode 4 = 0x0FFFC coords, mode 1 = _RESET_WATER_GRID_CENTRE camera). Sibling of 0x0FFFC; subsystem noun shared with the family."
 }
 ```

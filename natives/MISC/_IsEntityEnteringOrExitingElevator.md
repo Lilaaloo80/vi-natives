@@ -1,6 +1,6 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _IS_ENTITY_ENTERING_OR_EXITING_ELEVATOR
 
@@ -22,8 +22,6 @@ BOOL _IS_ENTITY_ENTERING_OR_EXITING_ELEVATOR(int p0, Entity p1);
  "calls": 77,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "MISC::_IS_ENTITY_ENTERING_OR_EXITING_ELEVATOR",
- "estimate_confidence": "low",
- "estimate_evidence": "145daa4d0: entity types 2..4, elevator car (+0x90) record, tests the entity handle against two lists (+0x2c/+0x30, +0x3c/+0x40) beside _IS_ENTITY_IN_ELEVATOR's path; scripts test it together with _IS_ENTITY_IN_ELEVATOR."
+ "evidence": "Elevator car (+0x90) record: tests the entity handle against its two transit lists +0x2c/+0x30 and +0x3c/+0x40; _IS_ENTITY_IN_ELEVATOR tests list +0x1c/+0x20. Scripts test both together. Sorts _INSTRUCT_ELEVATOR_TO_OPEN_DOORS < x < _IS_ENTITY_IN_ELEVATOR."
 }
 ```

@@ -20,8 +20,6 @@ Entity GET_ENTITY_ATTACHED_TO_TOW_TRUCK(Vehicle p0);
  "rva": "0x04A82FB0",
  "calls": 10,
  "arg_cells": 2,
- "return_cells": 2,
- "scripthook_vi_guess": "GET_ENTITY_ATTACHED_TO_TOW_TRUCK",
- "scripthook_vi_confidence": "inferred-medium"
+ "return_cells": 2
 }
 ```

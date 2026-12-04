@@ -24,8 +24,6 @@ BOOL _GET_BEST_ROUTE_TO_COORD_EXISTS(Ped p0, Vector3 p1, float p2);
  "calls": 1,
  "arg_cells": 5,
  "return_cells": 1,
- "estimate": "PED::_GET_BEST_ROUTE_TO_COORD_EXISTS",
- "estimate_confidence": "low",
- "estimate_evidence": "(ped, coords, float) -> bool via 14433b2c0, which reads the local player state (+0x594, ped type flag) and calls a route/query function with the coords and float. Story script stores the byte before a nav-mesh task. Noun guessed to fit the window."
+ "evidence": "LOW: resolves the ped, reads optional fishing-task state (+0x594) and calls a query with the coords and float, returning a byte; story000 stores it once before choosing a navigation path. Noun guessed; window GET_BEST_PED_WEAPON..GET_BLOCKING_*."
 }
 ```

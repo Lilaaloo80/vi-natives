@@ -1,6 +1,6 @@
 ---
 ns: OBJECT
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _SET_ACTIVE_FISHING_LINE_TARGET
 
@@ -22,8 +22,6 @@ void _SET_ACTIVE_FISHING_LINE_TARGET(Entity p0, Entity p1, float p2, float p3);
  "calls": 1,
  "arg_cells": 6,
  "return_cells": 0,
- "estimate": "OBJECT::_SET_ACTIVE_FISHING_LINE_TARGET",
- "estimate_confidence": "low",
- "estimate_evidence": "(rod or ped, entity, float, float) -> 144a98e00 (object or the ped's weapon object), weapon component 14523f870 and the fishing-rod extension shared with _SET_FISHING_BAIT; one shared.story000 call"
+ "evidence": "rod extension 0xF8C4FCF4: when target != +0x88, resolves bones of the +0x48 tackle object and the target (ped bone 0x1e63eff8) and links them; story000 calls it after hooking a fish. Window ROLL_UP_WINDOW..SET_ACTIVITY_CALLBACK"
 }
 ```

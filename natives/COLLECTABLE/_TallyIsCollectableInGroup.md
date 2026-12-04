@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xC4D52EF90A2440C4
-BOOL _TALLY_IS_COLLECTABLE_IN_GROUP(Hash p0, int p1);
+BOOL _TALLY_IS_COLLECTABLE_IN_GROUP(Hash p0, Hash p1);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ BOOL _TALLY_IS_COLLECTABLE_IN_GROUP(Hash p0, int p1);
  "calls": 6,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "COLLECTABLE::_TALLY_IS_COLLECTABLE_IN_GROUP",
- "estimate_confidence": "low",
- "estimate_evidence": "14446d700 searches the same +0x2c8 group record's hash array for the item and returns true on a match; story000 tests an enum value against five group hashes to find its group; pair of 0x5269"
+ "evidence": "LOW: same group record as _TALLY_GET_COLLECTABLES_IN_GROUP (+0x2c8 map), linear search of its item-hash array, true on match; story000 tests an item against five group hashes. Twin sorts right after its getter; TALLY word guessed."
 }
 ```

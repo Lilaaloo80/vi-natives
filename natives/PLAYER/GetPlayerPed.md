@@ -20,6 +20,7 @@ Ped GET_PLAYER_PED(int p0);
  "rva": "0x045013E0",
  "calls": 174,
  "arg_cells": 1,
- "return_cells": 2
+ "return_cells": 2,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x275F255ED201B937 (GET_PLAYER_PED)"
 }
 ```

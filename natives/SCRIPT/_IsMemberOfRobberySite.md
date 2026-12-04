@@ -1,12 +1,12 @@
 ---
 ns: SCRIPT
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _IS_MEMBER_OF_ROBBERY_SITE
 
 ```c
 // 0x7DE5578A4424564E
-BOOL _IS_MEMBER_OF_ROBBERY_SITE(Ped p0, int p1, BOOL p2);
+BOOL _IS_MEMBER_OF_ROBBERY_SITE(Ped p0, Hash p1, BOOL p2);
 ```
 
 ## Parameters
@@ -23,8 +23,6 @@ BOOL _IS_MEMBER_OF_ROBBERY_SITE(Ped p0, int p1, BOOL p2);
  "calls": 2,
  "arg_cells": 4,
  "return_cells": 1,
- "estimate": "SCRIPT::_IS_MEMBER_OF_ROBBERY_SITE",
- "estimate_confidence": "low",
- "estimate_evidence": "14446c880 binary-searches the robbery site table DAT_14ab76980, then 142dfe0c0(site, ped) searches the site lists +0x160 and +0x60 for the ped; drivethrumeltdown reports a crime when the player is in the site"
+ "evidence": "Robbery site table 14ab76980 lookup; true if the ped is in the site's +0x160 list or a member list (+0x60), or with the bool inside the site's script area (+0x184). drivethrumeltdown reports crime_robbery. IsIplActiveHash<x<IsModelInCdimage"
 }
 ```

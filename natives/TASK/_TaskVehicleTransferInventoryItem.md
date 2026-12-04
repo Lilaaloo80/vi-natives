@@ -1,13 +1,13 @@
 ---
 ns: TASK
 aliases: ["_TASK_VEHICLE_USE_INVENTORY_ITEM"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _TASK_VEHICLE_TRANSFER_INVENTORY_ITEM
 
 ```c
 // 0x26DCE7A7FFB4EFE4
-BOOL _TASK_VEHICLE_TRANSFER_INVENTORY_ITEM(Entity p0, Any* p1, int p2, Any p3, Any p4);
+BOOL _TASK_VEHICLE_TRANSFER_INVENTORY_ITEM(Ped p0, Any* p1, int p2, Any* p3, Any* p4);
 ```
 
 ## Parameters
@@ -26,8 +26,6 @@ BOOL _TASK_VEHICLE_TRANSFER_INVENTORY_ITEM(Entity p0, Any* p1, int p2, Any p3, A
  "calls": 2,
  "arg_cells": 6,
  "return_cells": 1,
- "estimate": "TASK::_TASK_VEHICLE_TRANSFER_INVENTORY_ITEM",
- "estimate_confidence": "low",
- "estimate_evidence": "1444d58c0: resolves the ped, looks the inventory up by id (DAT_14a922bd8), finds the item and builds the same item/vehicle interaction task; gamemodes calls it with _INVENTORY_GET_INVENTORY_ID_FROM_PED, else 0x4853 on the same struct"
+ "evidence": "Removes the guid item from the inventory id (remover 141794cb0, flag 1), transfers it, then builds the vehicle storage interaction task; script else-branch calls _TASK_VEHICLE_STORAGE_INTERACTION on the same struct. Window TEMP_ACTION..WALK_AWAY"
 }
 ```

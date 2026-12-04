@@ -28,6 +28,7 @@ BOOL IS_POSITION_OCCUPIED(Vector3 p0, float p1, BOOL p2, BOOL p3, BOOL p4, BOOL 
  "rva": "0x03E8C290",
  "calls": 1,
  "arg_cells": 11,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x825CA3ED43831015 (IS_POSITION_OCCUPIED)"
 }
 ```

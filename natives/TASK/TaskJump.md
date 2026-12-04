@@ -19,6 +19,7 @@ void TASK_JUMP(Ped p0, BOOL p1);
  "rva": "0x044C6EF0",
  "calls": 2,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x0AE4086104E067B1 (TASK_JUMP)"
 }
 ```

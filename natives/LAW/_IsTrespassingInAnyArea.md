@@ -23,8 +23,6 @@ BOOL _IS_TRESPASSING_IN_ANY_AREA(Ped p0, int p1);
  "calls": 11,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "LAW::_IS_TRESPASSING_IN_ANY_AREA",
- "estimate_confidence": "low",
- "estimate_evidence": "Law component slot 0x10: for each kind in the mask (1,2,4) FUN_141523e40 scans all 0x1b10-byte zone records and takes the minimum level; true when it is 0. Scripts pass 7 for the player or a perschar ped. Sorts before its by-id twin 0x36BEC24606253710."
+ "evidence": "LOW: law comp slot 0x10: for each kind in mask (1,2,4) scans all 0x1b0-byte area records (map +0x1e0/+0x1e8), takes min level (default 2); true when 0. By-id twin 0x36BEC246 sorts after it. Scripts pass 7 for player/perschar."
 }
 ```

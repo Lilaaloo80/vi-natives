@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xBCFB5D1318C82A0E
-void _SHUN_PLAYER_FOR_TIME(Ped p0, int p1, Hash p2);
+void _SHUN_PLAYER_FOR_TIME(Ped p0, Player p1, int p2);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ void _SHUN_PLAYER_FOR_TIME(Ped p0, int p1, Hash p2);
  "calls": 96,
  "arg_cells": 4,
  "return_cells": 0,
- "estimate": "PED::_SHUN_PLAYER_FOR_TIME",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_144bde970: ped component 0x2b list +0x4a8 (shared with _SET_PLAYER_GREET_DISABLED_FOR_PED), sets expiry now+ms for interaction type 0x21 keyed by the player and fires an event. Scripts pass GET_PLAYER_INDEX() and 15000/60000."
+ "evidence": "LOW: ped component 0x2b interaction table +0x4a8 (shared with _PED_SET_INTERACTED_WITH_PLAYER/_GET_PED_HAS_INTERACTED_WITH_PLAYER) sets expiry now+ms for interaction type 0x21 keyed by player, fires event; scripts pass 15000/60000 beside speech mutes."
 }
 ```

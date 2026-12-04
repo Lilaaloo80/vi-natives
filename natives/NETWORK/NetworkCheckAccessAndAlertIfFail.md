@@ -17,6 +17,7 @@ int NETWORK_CHECK_ACCESS_AND_ALERT_IF_FAIL();
  "rva": "0x04C14960",
  "calls": 1,
  "arg_cells": 0,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x2A8112A974DE1EF6 (NETWORK_CHECK_ACCESS_AND_ALERT_IF_FAIL)"
 }
 ```

@@ -26,6 +26,7 @@ void TASK_VEHICLE_MISSION_PED_TARGET(Ped p0, Vehicle p1, Ped p2, int p3, float p
  "rva": "0x044C9A80",
  "calls": 5,
  "arg_cells": 12,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x9454528DF15D657A (TASK_VEHICLE_MISSION_PED_TARGET)"
 }
 ```

@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x6A19993CF58EAD74
-BOOL _GET_LIST_ENTRY_OF_FACTION(int p0, int p1, Any p2);
+BOOL _GET_LIST_ENTRY_OF_FACTION(Hash p0, int p1, Any* p2);
 ```
 
 ## Parameters
@@ -24,8 +24,6 @@ BOOL _GET_LIST_ENTRY_OF_FACTION(int p0, int p1, Any p2);
  "calls": 3,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "LAW::_GET_LIST_ENTRY_OF_FACTION",
- "estimate_confidence": "low",
- "estimate_evidence": "142afc2c0 scans the 28-byte list of the record for the faction hash (scripts substitute Hash(\"criminal\") after LAW._IS_FACTION_OF_TYPE) for the key, copies the entry out and returns true when found; callers read fields +4/+0xC/+0x14."
+ "evidence": "LOW: faction record (142afa600) 28-byte list scanned for key, entry copied out, true if found; scripts substitute Hash(criminal) after LAW._IS_FACTION_OF_TYPE and pass the compound level key, reading six ints +4..+0x18. Sorts _GET_LINKED.. < x < _GET_LOOTED.."
 }
 ```

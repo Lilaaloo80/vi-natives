@@ -21,6 +21,7 @@ BOOL IS_PED_IN_COMBAT(Ped p0, Ped p1);
  "rva": "0x03CD46A0",
  "calls": 1805,
  "arg_cells": 4,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x4859F1FC66A6278E (IS_PED_IN_COMBAT)"
 }
 ```

@@ -19,6 +19,7 @@ void REMOVE_VEG_MODIFIER_SPHERE(int p0, BOOL p1);
  "rva": "0x03C11690",
  "calls": 25,
  "arg_cells": 2,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x9CF1836C03FB67A2 (REMOVE_VEG_MODIFIER_SPHERE)"
 }
 ```

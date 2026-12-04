@@ -21,8 +21,6 @@ void _SUB_VOLUME_SET_ENABLED(int p0, BOOL p1, BOOL p2);
  "calls": 5,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "VOLUME::_SUB_VOLUME_SET_ENABLED",
- "estimate_confidence": "low",
- "estimate_evidence": "(volume, bool, bool) -> 14447b570: finds the volume id in table 0x14a9e88c0 (0x20-byte entries), removes or adds an entry that blocks navmesh/scenarios in the volume (shares blocking-volume code); scripts pass _TAG_GET_VOLUME"
+ "evidence": "LOW: volume id list in path table 0x14a9e88c0 (0x20-byte entries, max 0x60): enabled=0 adds a block (mode p2+1) and queues a job over the volume, enabled=1 removes it. clubscuffle passes (vol,0,1) then (vol,1,1). Window Stuff..Submit."
 }
 ```

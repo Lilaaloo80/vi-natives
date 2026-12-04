@@ -20,6 +20,7 @@ void SET_ENABLE_HANDCUFFS(Ped p0, BOOL p1, BOOL p2);
  "rva": "0x04BD6B10",
  "calls": 23,
  "arg_cells": 4,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xDF1AF8B5D56542FA (SET_ENABLE_HANDCUFFS)"
 }
 ```

@@ -17,6 +17,7 @@ int GET_MAX_WANTED_LEVEL();
  "rva": "0x03E86760",
  "calls": 1,
  "arg_cells": 0,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xD04CFAD1E2B7984A (GET_MAX_WANTED_LEVEL)"
 }
 ```

@@ -23,9 +23,6 @@ void _INSTRUCT_ELEVATOR_TO_HOLD(int elevator, Hash requester, BOOL toggle, float
  "calls": 142,
  "arg_cells": 5,
  "return_cells": 0,
- "evidence": "143c1e410: request type 2 into the elevator request list (same path as the other three request natives); scripts clear it next to C2C6/E383/_CLEAR_ELEVATOR_QUEUE. HOLD is a guess for type 2.",
- "estimate": "MISC::_INSTRUCT_ELEVATOR_TO_HOLD",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: unchanged: request type 2; the meaning of type 2 is a guess"
+ "evidence": "143c1e410: request type 2 into the elevator request list (same path as the other three request natives); scripts clear it next to C2C6/E383/_CLEAR_ELEVATOR_QUEUE. HOLD is a guess for type 2."
 }
 ```

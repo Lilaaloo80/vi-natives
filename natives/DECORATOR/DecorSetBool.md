@@ -1,6 +1,6 @@
 ---
 ns: DECORATOR
-confidence: rage.tools listing
+confidence: rage.tools hash-proven
 ---
 ## DECOR_SET_BOOL
 
@@ -22,6 +22,7 @@ BOOL DECOR_SET_BOOL(Entity p0, int p1, BOOL p2);
  "rva": "0x03CDA1B0",
  "calls": 557,
  "arg_cells": 4,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xFE26E4609B1C3772 (DECOR_SET_BOOL)"
 }
 ```

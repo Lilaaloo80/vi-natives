@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x67EA04702D722FD5
-BOOL _TRY_GET_LOCATION_VALUE_PAIR_FIRST(int p0, int p1, Any* p2);
+BOOL _TRY_GET_LOCATION_VALUE_PAIR_FIRST(int p0, Hash p1, Any* p2);
 ```
 
 ## Parameters
@@ -24,8 +24,6 @@ BOOL _TRY_GET_LOCATION_VALUE_PAIR_FIRST(int p0, int p1, Any* p2);
  "calls": 1,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "MISC::_TRY_GET_LOCATION_VALUE_PAIR_FIRST",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_14450db50: second store lookup (id,key) returns a record; out = its first int; Method_13 of the typed-value wrapper, sibling of 0x0872 (second int)."
+ "evidence": "LOW: flow_routes lookup (id,key) returns a record; out = its first int. Method_13, twin of 0x0872 (int +4)."
 }
 ```

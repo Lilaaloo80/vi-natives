@@ -22,6 +22,7 @@ int GET_HUD_SCREEN_POSITION_FROM_WORLD_POSITION(Vector3 p0, Vector3* p1, Vector3
  "rva": "0x044BE7A0",
  "calls": 401,
  "arg_cells": 4,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xB39C81628EF10B42 (GET_HUD_SCREEN_POSITION_FROM_WORLD_POSITION)"
 }
 ```

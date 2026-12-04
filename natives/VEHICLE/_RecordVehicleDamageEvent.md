@@ -23,8 +23,6 @@ void _RECORD_VEHICLE_DAMAGE_EVENT(Vehicle p0, Any* p1, int p2, Any p3);
  "calls": 1,
  "arg_cells": 5,
  "return_cells": 0,
- "estimate": "VEHICLE::_RECORD_VEHICLE_DAMAGE_EVENT",
- "estimate_confidence": "low",
- "estimate_evidence": "creates damage component 0x15 on demand and builds a damage record (+0x1660=1000, +0x1668=0x7b) of the kind 0xCF82 frees; only caller is a native.cs wrapper"
+ "evidence": "LOW: creates damage comp 0x15 if absent, builds a damage record from the script struct (+8) with int at +0x58, applies it on the path _SET_VEHICLE_PART_DAMAGE uses; only a native.cs wrapper; sorts _GET_VEHICLE_PART_RELATIVE_DAMAGE..REPAIR"
 }
 ```

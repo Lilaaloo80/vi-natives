@@ -20,6 +20,7 @@ void ADVANCE_CLOCK_TIME_TO(int p0, int p1, int p2);
  "rva": "0x03CCD7E0",
  "calls": 20,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x0184750AE88D0B1D (ADVANCE_CLOCK_TIME_TO)"
 }
 ```

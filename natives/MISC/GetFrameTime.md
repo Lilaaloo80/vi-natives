@@ -17,6 +17,7 @@ float GET_FRAME_TIME();
  "rva": "0x03E85740",
  "calls": 622,
  "arg_cells": 0,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x5E72022914CE3C38 (GET_FRAME_TIME)"
 }
 ```

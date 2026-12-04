@@ -17,6 +17,7 @@ int GET_NETWORK_TIME_ACCURATE();
  "rva": "0x04C136E0",
  "calls": 1,
  "arg_cells": 0,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x89023FBBF9200E9F (GET_NETWORK_TIME_ACCURATE)"
 }
 ```

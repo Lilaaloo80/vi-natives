@@ -57,8 +57,6 @@ end
  "calls": 25,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "INVENTORY::_INVENTORY_GET_ALL_KIT_INFO",
- "estimate_confidence": "low",
- "estimate_evidence": "inventory+0x10 lookup by item id (same as INVENTORY_REMOVE_INVENTORY_ITEM_WITH_ITEMID), requires type +0xEC in 5..6, writes four ints (+4,+0xc,+0x2c count, vfunc+0x68 +8); scripts call it only after 0x370F(..)==5, loop over IncludedKit entries"
+ "evidence": "LOW: item by id (as REMOVE_INVENTORY_ITEM_WITH_ITEMID), kind +0xEC 5..6 like _IS_ITEM_KIT_ENTRY_AT_INDEX; writes 4 ints incl. entry count +0x2c; scripts call after category==5 and loop entries. Exe GetAllItemData..GetAsync; 'ALL' weak"
 }
 ```

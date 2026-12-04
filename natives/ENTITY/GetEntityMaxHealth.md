@@ -21,6 +21,7 @@ int GET_ENTITY_MAX_HEALTH(Entity p0, BOOL p1);
  "rva": "0x03C0A3E0",
  "calls": 113,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x15D757606D170C3C (GET_ENTITY_MAX_HEALTH)"
 }
 ```

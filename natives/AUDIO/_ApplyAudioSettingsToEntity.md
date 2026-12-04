@@ -23,8 +23,6 @@ BOOL _APPLY_AUDIO_SETTINGS_TO_ENTITY(Entity p0, Hash p1, BOOL p2);
  "calls": 11,
  "arg_cells": 4,
  "return_cells": 1,
- "estimate": "AUDIO::_APPLY_AUDIO_SETTINGS_TO_ENTITY",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_144c0fed0 finds an audio object of type 0x121 by hash in the game object store, wraps it in the same type-8 entity audio record as 0x6AF6 and applies it locally (FUN_145abfcc0) or broadcasts (FUN_14246ff90); false when the object is missing"
+ "evidence": "LOW: (entity,hash,bool) resolves a type-0x121 game object and pushes it onto the entity radio emitter's +0x58 override stack, the radio-override struct's f_18 slot; scripts pass the same hash as that f_18 after _PUSH_ENTITY_RADIO_OVERRIDE. Twin of 0xBEFA."
 }
 ```

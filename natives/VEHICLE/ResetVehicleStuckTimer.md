@@ -19,6 +19,7 @@ void RESET_VEHICLE_STUCK_TIMER(Vehicle p0, int p1);
  "rva": "0x04A8D900",
  "calls": 15,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x23298B468F7D88B6 (RESET_VEHICLE_STUCK_TIMER)"
 }
 ```

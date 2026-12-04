@@ -20,8 +20,6 @@ void _SET_INVESTIGATIONS_SUPPRESSED(BOOL p0);
  "calls": 82,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "LAW::_SET_INVESTIGATIONS_SUPPRESSED",
- "estimate_confidence": "low",
- "estimate_evidence": "143e96260 sets bit 6 of global byte 0x14a1e8940 (0xD41C sets bit 5); bits 2/4/6 make the incident update functions skip; 79 calls always paired with 0xD41C during cutscenes"
+ "evidence": "LOW: sets bit 6 of law flag byte 14a1e8940 (bit5 _SET_FORCE_SUPPRESS_CRIMES, bit3 _DISABLE_INCIDENTS_THIS_FRAME, bit7 _SET_WANTED_SUPPRESSED); bits 2/4/6 skip incident updates; 79 of 82 calls paired with 0xD41C in cutscenes"
 }
 ```

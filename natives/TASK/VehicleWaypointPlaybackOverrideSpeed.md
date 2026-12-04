@@ -19,6 +19,7 @@ void VEHICLE_WAYPOINT_PLAYBACK_OVERRIDE_SPEED(Vehicle p0, float p1);
  "rva": "0x04A96F40",
  "calls": 114,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x121F0593E0A431D7 (VEHICLE_WAYPOINT_PLAYBACK_OVERRIDE_SPEED)"
 }
 ```

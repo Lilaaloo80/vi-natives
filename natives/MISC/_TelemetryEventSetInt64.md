@@ -1,6 +1,6 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _TELEMETRY_EVENT_SET_INT64
 
@@ -21,8 +21,6 @@ void _TELEMETRY_EVENT_SET_INT64(int p0, int p1, Any p2);
  "calls": 8,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "MISC::_TELEMETRY_EVENT_SET_INT64",
- "estimate_confidence": "low",
- "estimate_evidence": "141730b90: event instance via 143dda010, field descriptor stride 0x50 must have type byte 3 (else assert), writes an 8-byte value; scripts set field 4 on an id from 0x4B19 (event create) after 0x7530 sets field 0"
+ "evidence": "Event field setter: descriptor stride 0x50 must have type byte 3 (else non-fatal error), writes 8 bytes; scripts pass a long (often a _TELEMETRY_CREATE_UNIQUE_ID value) to field 4; sits between EVENT_SET_ENTITY (type 9) and the type-2 setter"
 }
 ```

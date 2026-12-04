@@ -1,6 +1,6 @@
 ---
 ns: PED
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _RESET_PED_SENSES_PROFILE
 
@@ -19,8 +19,6 @@ void _RESET_PED_SENSES_PROFILE(Ped p0);
  "calls": 9,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "PED::_RESET_PED_SENSES_PROFILE",
- "estimate_confidence": "low",
- "estimate_evidence": "(ped) -> 144be4370: perception component 142d9eb10(comp,0) clears profile hash +0x15c (set by 0x98BD55FC51470162) and rebuilds component 0xB; called right after 0xF83F on the same peds"
+ "evidence": "(ped): zeroes comp 0x40 sub-profile slot +0x15C that 0x98BD sets and rebuilds comp 0xB (14136B860); called right after 0xF83F; sorts after _RESET_PED_PERCEPTION_PROFILE, before _RESET_PED_STAMINA"
 }
 ```

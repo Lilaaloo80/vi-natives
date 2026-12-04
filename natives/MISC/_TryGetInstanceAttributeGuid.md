@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xD4A05A2A942363DA
-BOOL _TRY_GET_INSTANCE_ATTRIBUTE_GUID(int p0, int p1, int p2, Any* p3);
+BOOL _TRY_GET_INSTANCE_ATTRIBUTE_GUID(int p0, int p1, Hash p2, Any* p3);
 ```
 
 ## Parameters
@@ -25,8 +25,6 @@ BOOL _TRY_GET_INSTANCE_ATTRIBUTE_GUID(int p0, int p1, int p2, Any* p3);
  "calls": 1,
  "arg_cells": 4,
  "return_cells": 1,
- "estimate": "MISC::_TRY_GET_INSTANCE_ATTRIBUTE_GUID",
- "estimate_confidence": "low",
- "estimate_evidence": "Store 0x149e25720 (+0x180): binary search by attribute key, then by 64-bit id (idHigh<<32|idLow), in the typed table at +0x80, 16-byte value; script Method_12 falls back to Guid.Empty. One of 7 typed twins; type suffix inferred from width and default, order kept."
+ "evidence": "LOW: *0x149e25720+0x180 store, table +0x80 by attribute then key (loc<<32|idx), 16-byte value; Method_12, Guid.Empty default. Same table offsets as _TRY_GET_LOCATION_ATTRIBUTE_GUID; key = sublocation index of a location, noun kept in rva order"
 }
 ```

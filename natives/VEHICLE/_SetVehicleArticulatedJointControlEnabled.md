@@ -1,7 +1,7 @@
 ---
 ns: VEHICLE
 aliases: ["_SET_VEHICLE_ARTICULATED_JOINT_FLAG"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _SET_VEHICLE_ARTICULATED_JOINT_CONTROL_ENABLED
 
@@ -21,8 +21,6 @@ void _SET_VEHICLE_ARTICULATED_JOINT_CONTROL_ENABLED(Vehicle p0, BOOL p1);
  "calls": 2,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "VEHICLE::_SET_VEHICLE_ARTICULATED_JOINT_CONTROL_ENABLED",
- "estimate_confidence": "low",
- "estimate_evidence": "(vehicle, bool): component 0x15 parts list, every articulated part (type 3) byte +0x6f = bool; set 1 at vehicle setup before _SET_VEHICLE_DIGGER_ARM_POSITION and the per-axis 0x2EC822AA99C53D68 calls"
+ "evidence": "Every articulated part (type 3) byte +0x6F = bool; set 1 at vehicle setup before _SET_VEHICLE_DIGGER_ARM_POSITION and the per-axis _USE_TARGET calls. Between _ANGLE and _LIMITS."
 }
 ```

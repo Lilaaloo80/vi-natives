@@ -20,6 +20,7 @@ BOOL IS_ENTITY_WAITING_FOR_WORLD_COLLISION(Entity p0);
  "rva": "0x03C0E830",
  "calls": 11,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x5E1CC2E8DC3111DD (IS_ENTITY_WAITING_FOR_WORLD_COLLISION)"
 }
 ```

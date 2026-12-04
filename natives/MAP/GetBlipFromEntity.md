@@ -21,6 +21,7 @@ Blip GET_BLIP_FROM_ENTITY(Entity p0, Hash p1);
  "rva": "0x044CC350",
  "calls": 411,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x6D2C41A8BD6D6FD0 (GET_BLIP_FROM_ENTITY)"
 }
 ```

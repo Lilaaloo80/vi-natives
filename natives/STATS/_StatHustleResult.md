@@ -1,6 +1,6 @@
 ---
 ns: STATS
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _STAT_HUSTLE_RESULT
 
@@ -21,8 +21,6 @@ void _STAT_HUSTLE_RESULT(int p0, int p1, Any p2);
  "calls": 1,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "STATS::_STAT_HUSTLE_RESULT",
- "estimate_confidence": "low",
- "estimate_evidence": "Posts stats event via 143334f00 (ctor 14332c050) with two ints and an int64; one caller gamemodes.story000 passes (p1.f_80, p1.f_50, 0). Noun a guess."
+ "evidence": "0x04463C70->0x0447ca80->0x143334f00 posts (int,int,int64) stats event (ctor 0x14332c050) to pool 0x148568a78. Single caller gamemodes.story000:272529 passes (p1.f_80, p1.f_50, 0) then logs cloud time; sorts between _STAT_HUNTER_PED_SOLD and STAT_ID_GET_BOOL."
 }
 ```

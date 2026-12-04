@@ -20,6 +20,7 @@ BOOL IS_ENTITY_ATTACHED_TO_ANY_PED(Entity p0);
  "rva": "0x03C0DB60",
  "calls": 29,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xC841153DED2CA89A (IS_ENTITY_ATTACHED_TO_ANY_PED)"
 }
 ```

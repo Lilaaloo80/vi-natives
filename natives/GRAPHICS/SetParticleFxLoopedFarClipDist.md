@@ -19,6 +19,7 @@ void SET_PARTICLE_FX_LOOPED_FAR_CLIP_DIST(int p0, float p1);
  "rva": "0x03C18180",
  "calls": 12,
  "arg_cells": 2,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x9B04D471DA0AD7AA (SET_PARTICLE_FX_LOOPED_FAR_CLIP_DIST)"
 }
 ```

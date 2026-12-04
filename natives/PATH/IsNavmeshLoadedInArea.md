@@ -21,6 +21,7 @@ BOOL IS_NAVMESH_LOADED_IN_AREA(Vector3 p0, Entity p1);
  "rva": "0x04BCFAE0",
  "calls": 1,
  "arg_cells": 4,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xF813C7E63F9062A5 (IS_NAVMESH_LOADED_IN_AREA)"
 }
 ```

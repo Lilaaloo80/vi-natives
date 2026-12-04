@@ -18,6 +18,7 @@ void TASK_EXIT_TRANSPORT(Any* p0);
  "rva": "0x04BFA0A0",
  "calls": 143,
  "arg_cells": 1,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xC273A5B8488F7838 (TASK_EXIT_TRANSPORT)"
 }
 ```

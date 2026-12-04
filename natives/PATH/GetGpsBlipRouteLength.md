@@ -17,6 +17,7 @@ int GET_GPS_BLIP_ROUTE_LENGTH();
  "rva": "0x0445E060",
  "calls": 31,
  "arg_cells": 0,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xBBB45C3CF5C8AA85 (GET_GPS_BLIP_ROUTE_LENGTH)"
 }
 ```

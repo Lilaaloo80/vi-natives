@@ -30,9 +30,6 @@ int _TRIGGER_PARTICLE_FX_NON_LOOPED_AT_COORD(int effectName, Vector3 coords, Vec
  "calls": 58,
  "arg_cells": 11,
  "return_cells": 1,
- "evidence": "143c222e0 calls the trigger core shared only with _TRIGGER_PARTICLE_FX_NON_LOOPED_ON_ENTITY(_BONE) with no entity; scripts call it after USE_PARTICLE_FX_ASSET with fx hash, coords, rot, scale; returns 0; sorts before ..._ON_ENTITY_BONE",
- "estimate": "GRAPHICS::START_PARTICLE_FX_NON_LOOPED_AT_COORD",
- "estimate_confidence": "medium",
- "estimate_evidence": "order-audit: local: odd one out among STOP_PARTICLE_FX_LOOPED < STOP_ROUTE_IN_GPS_SLOT < SUPPRESS_AGITATION_EVENTS_NEXT_FRAME < SUPPRESS_SHOCKING_EVENTS_NEXT_FRAME < START_PARTICLE_FX_NON_LOOPED_AT_COORD < TRIGGER_PARTICLE_FX_NON_LOOPED_ON_ENTITY_BONE < TRIGGER_PARTICLE_FX_NON_LOOPED_ON_ENTITY < UNPIN_MAP_ENTITY < UNREGISTER_ENTITY_EVENT_HANDLER; "
+ "evidence": "143c222e0 calls the trigger core shared only with _TRIGGER_PARTICLE_FX_NON_LOOPED_ON_ENTITY(_BONE) with no entity; scripts call it after USE_PARTICLE_FX_ASSET with fx hash, coords, rot, scale; returns 0; sorts before ..._ON_ENTITY_BONE"
 }
 ```

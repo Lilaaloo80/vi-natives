@@ -22,8 +22,6 @@ Any _GET_DYNAMIC_HASH_STRING(const char* p0);
  "calls": 3,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "MISC::_GET_DYNAMIC_HASH_STRING",
- "estimate_confidence": "low",
- "estimate_evidence": "Takes a script string, passes its chars to the GET_HASH_KEY-family helper with mode 6, returns a 64-bit value. Only used by native.cs wrappers converting a non-empty string to a value (else 0L). Same shape as 0xB328 (mode 0). Noun guessed."
+ "evidence": "LOW: script string -> GET_HASH_KEY-family 64-bit hasher with namespace 6 (B328=0, B89B=1, 3B78=2, class name=10, field name=11). Only native.cs wrappers (non-empty else 0L). Noun is a placeholder; window GET_COORDS_OF_PROJECTILE..GET_FRAME_COUNT."
 }
 ```

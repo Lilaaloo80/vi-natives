@@ -20,6 +20,7 @@ BOOL DOES_ANIM_DICT_EXIST(int p0);
  "rva": "0x04468BB0",
  "calls": 7,
  "arg_cells": 1,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x537F44CB0D7F150D (DOES_ANIM_DICT_EXIST)"
 }
 ```

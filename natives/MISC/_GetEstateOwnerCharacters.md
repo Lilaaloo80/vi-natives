@@ -1,12 +1,12 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _GET_ESTATE_OWNER_CHARACTERS
 
 ```c
 // 0x53C4A60D683DA651
-Any _GET_ESTATE_OWNER_CHARACTERS(int p0);
+Any _GET_ESTATE_OWNER_CHARACTERS(Hash p0);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ Any _GET_ESTATE_OWNER_CHARACTERS(int p0);
  "calls": 22,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "MISC::_GET_ESTATE_OWNER_CHARACTERS",
- "estimate_confidence": "low",
- "estimate_evidence": "(hash) -> script u32 array from the 147bd5a40 record via thread service 0xfb9ed3d410edb0d9; 22 call sites iterate it and compare elements with the player's character hash"
+ "evidence": "Estate hash -> record with u32 count +4 / array +8 copied into a hash array (class 0xFB9ED3D4); 22 sites loop it against _GET_PLAYER_CHARACTER_HASH(GET_PLAYER_INDEX()). Sorts after _GET_ESTATE_OF_GROUP, before 0DA3"
 }
 ```

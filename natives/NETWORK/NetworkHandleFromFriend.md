@@ -19,6 +19,7 @@ void NETWORK_HANDLE_FROM_FRIEND(int p0, Any* p1);
  "rva": "0x04C14D00",
  "calls": 1,
  "arg_cells": 2,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xD45CB817D7E177D2 (NETWORK_HANDLE_FROM_FRIEND)"
 }
 ```

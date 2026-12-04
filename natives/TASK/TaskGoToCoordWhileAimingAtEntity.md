@@ -1,6 +1,6 @@
 ---
 ns: TASK
-confidence: rage.tools model-listed
+confidence: rage.tools hash-proven
 ---
 ## TASK_GO_TO_COORD_WHILE_AIMING_AT_ENTITY
 
@@ -26,6 +26,7 @@ void TASK_GO_TO_COORD_WHILE_AIMING_AT_ENTITY(Entity p0, Vector3 p1, Entity p2, f
  "rva": "0x044C6040",
  "calls": 485,
  "arg_cells": 13,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xB2A16444EAD9AE47 (TASK_GO_TO_COORD_WHILE_AIMING_AT_ENTITY)"
 }
 ```

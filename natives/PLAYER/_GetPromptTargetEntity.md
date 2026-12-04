@@ -18,8 +18,6 @@ Entity _GET_PROMPT_TARGET_ENTITY();
  "calls": 1,
  "arg_cells": 0,
  "return_cells": 2,
- "estimate": "PLAYER::_GET_PROMPT_TARGET_ENTITY",
- "estimate_confidence": "low",
- "estimate_evidence": "No args: local player ped component 0x33 record +0x1080, if flag +0xb4 bit 2 set returns the entity in its handle as a script ref; the one script checks the entity's model against a list. Noun a guess."
+ "evidence": "LOW: no args; local player comp +0x1080, if +0xb4 bit 1 set returns entity handle +0xf8 as a script ref (0 otherwise); story000 checks its model against a list. Shares source with 0x181F. Noun guessed."
 }
 ```

@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x8157FC4FAB4EF884
-void _SET_GAMEPLAY_RESTRICTED_MODE(int p0, BOOL p1);
+void _SET_GAMEPLAY_RESTRICTED_MODE(Player p0, BOOL p1);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ void _SET_GAMEPLAY_RESTRICTED_MODE(int p0, BOOL p1);
  "calls": 7,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "PLAYER::_SET_GAMEPLAY_RESTRICTED_MODE",
- "estimate_confidence": "low",
- "estimate_evidence": "(player, bool): player-info +0x100A bit 6 = bool; scripts set it beside _CHAL_DISABLE_ALL_GOALS, PAUSE_CLOCK and SET_PED_CONFIG_FLAG 668; field meaning guessed"
+ "evidence": "LOW: player-info +0x100A bit 6 = bool; heist/kidnap/drug-trip scripts set 1 beside PAUSE_CLOCK, config flag 668 and wanted-action inhibits, 0 in cleanup. Bit meaning unknown; rva before HUD::_SET_HUD_ENABLED."
 }
 ```

@@ -20,8 +20,6 @@ Hash GET_HASH_KEY(const char* p0);
  "rva": "0x03E85A60",
  "calls": 5,
  "arg_cells": 1,
- "return_cells": 1,
- "scripthook_vi_guess": "GET_HASH_KEY",
- "scripthook_vi_confidence": "inferred-medium"
+ "return_cells": 1
 }
 ```

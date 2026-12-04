@@ -23,6 +23,7 @@ BOOL HAS_ENTITY_CLEAR_LOS_TO_ENTITY(Entity p0, Entity p1, BOOL p2, BOOL p3);
  "rva": "0x03C0D2C0",
  "calls": 402,
  "arg_cells": 6,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xFCDFF7B72D23A1AC (HAS_ENTITY_CLEAR_LOS_TO_ENTITY)"
 }
 ```

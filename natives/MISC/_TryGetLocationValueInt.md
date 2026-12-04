@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x4120447EF3E09F9E
-BOOL _TRY_GET_LOCATION_VALUE_INT(int p0, Any p1);
+BOOL _TRY_GET_LOCATION_VALUE_INT(int p0, Any* p1);
 ```
 
 ## Parameters
@@ -23,8 +23,6 @@ BOOL _TRY_GET_LOCATION_VALUE_INT(int p0, Any p1);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "MISC::_TRY_GET_LOCATION_VALUE_INT",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_14450db90: second store, binary search of 32-byte entries at +0x28 (count +0x30) by id, out = int at entry+8; Method_11 of the typed-value wrapper class."
+ "evidence": "LOW: flow_routes +0x28/+0x30 32-byte node records bsearched by id, out = int +8 (record +0xc is 0xC1C1); Method_11 of the flow-routes class."
 }
 ```

@@ -20,6 +20,7 @@ void SET_PARTICLE_FX_NON_LOOPED_COLOUR(float p0, float p1, float p2);
  "rva": "0x03C168C0",
  "calls": 2,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x60B85BED6577A35B (SET_PARTICLE_FX_NON_LOOPED_COLOUR)"
 }
 ```

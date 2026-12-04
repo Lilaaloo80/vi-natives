@@ -19,6 +19,7 @@ void PLAY_ENTITY_SCRIPTED_ANIM(Entity p0, Any* p1);
  "rva": "0x044C15B0",
  "calls": 33,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x77A1EEC547E7FCF1 (PLAY_ENTITY_SCRIPTED_ANIM)"
 }
 ```

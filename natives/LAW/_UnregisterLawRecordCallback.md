@@ -19,8 +19,6 @@ void _UNREGISTER_LAW_RECORD_CALLBACK(Any p0);
  "calls": 1,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "LAW::_UNREGISTER_LAW_RECORD_CALLBACK",
- "estimate_confidence": "low",
- "estimate_evidence": "143c1b5f0 finds the delegate in callback map 0x147bdbbb0 (400-byte entries) and removes it from list 0; shared.cs removes the same func_02B5A8 that 0xCF65 registered."
+ "evidence": "LOW: finds the delegate in list 0 of callback map 0x147bdbbb0 and removes it; shared.cs removes func_02B5A8, the delegate 0xCF65 registered. Twin of _REGISTER_LAW_RECORD_CALLBACK."
 }
 ```

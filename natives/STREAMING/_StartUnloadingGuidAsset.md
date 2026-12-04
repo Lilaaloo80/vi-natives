@@ -22,8 +22,6 @@ BOOL _START_UNLOADING_GUID_ASSET(Entity p0);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "STREAMING::_START_UNLOADING_GUID_ASSET",
- "estimate_confidence": "low",
- "estimate_evidence": "(Guid) -> bool: resolves the Guid to an id via map 0x147ed5820 (shared resolver); returns 1 for no id, else 0x14292eff0 on manager 0x1499aa6b8, the manager D439 adds requests to; one gamemodes loop call, result ignored."
+ "evidence": "LOW: Guid -> id (map 0x147ed5820); 14292eff0 on manager 0x1499aa6b8 takes its 0x50 record off active list +0x20 and releases it unless still loaded, else re-adds; returns 1 if released or no id; undoes 0xD439. Window START_TRACKING_ACTIVITY..STOP_CAM_POINTING."
 }
 ```

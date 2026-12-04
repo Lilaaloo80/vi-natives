@@ -22,6 +22,6 @@ Entity _GET_TRAIN_BY_CARRIAGE(Vehicle p0);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 2,
- "evidence": "vehicle of type 12..14, 1458dab70 follows the train component (144e2a320) link +0x28 to the front car and returns its handle; the old _GET_TRAIN_CAR sorts after GET_TRAIN_CARRIAGE (a prefix sorts after) but this handler sits before it"
+ "evidence": "vehicle of type 12..14, 1458dab70 follows the train component (144e2a320) link +0x28 to the front car and returns its handle; the old _GET_TRAIN_CAR sorts after GET_TRAIN_CARRIAGE (a prefix sorts after) but this handler sits before it [RDR2 same native: _GET_TRAIN_CAR] [RDR2 same native: _GET_TRAIN_CAR] [RDR2 same nati"
 }
 ```

@@ -19,8 +19,6 @@ void _SET_SCRIPT_AUDIO_MODE(int p0);
  "calls": 30,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "AUDIO::_SET_SCRIPT_AUDIO_MODE",
- "estimate_confidence": "low",
- "estimate_evidence": "(int): if the calling script's audio slot exists (PREPARE_MUSIC_EVENT/SET_AUDIO_FLAG resolvers) writes the value to global DAT_14a9fbdcc; missions pass 3 at start, 2 mid-mission and 0 at cleanup; meaning of the mode guessed"
+ "evidence": "LOW: when the calling script has an audio slot, writes the int to global 14a9fbdcc, which _NOTIFY_PLAYER_ARRESTED tests for 3; missions pass 3 at start, 2 mid-mission, 0 at cleanup. Meaning of the mode unread."
 }
 ```

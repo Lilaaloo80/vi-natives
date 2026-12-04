@@ -21,6 +21,7 @@ BOOL STAT_ID_SET_INT(Any* p0, int p1);
  "rva": "0x044640B0",
  "calls": 15,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xA4DDF5DF95E65EEE (STAT_ID_SET_INT)"
 }
 ```

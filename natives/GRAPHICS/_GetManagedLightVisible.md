@@ -1,7 +1,7 @@
 ---
 ns: GRAPHICS
 aliases: ["_GET_LIGHT_VISIBLE"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _GET_MANAGED_LIGHT_VISIBLE
 
@@ -22,8 +22,6 @@ BOOL _GET_MANAGED_LIGHT_VISIBLE(int p0);
  "calls": 2,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "GRAPHICS::_GET_MANAGED_LIGHT_VISIBLE",
- "estimate_confidence": "low",
- "estimate_evidence": "light record byte +0x40; gamemodes shows it as a toggle (UI slot 43) and defaults to true when no light is selected; meaning of the flag is a guess"
+ "evidence": "Light record byte +0x40, the field _SET_LIGHT_VISIBLE writes (dirty +0x81); gamemodes shows it as a toggle, true when no light selected. Sorts TYPE < x < _GET_MINIGAME_ACTION_PROGRESS."
 }
 ```

@@ -45,6 +45,6 @@ print(('Script name hash: 0x%X'):format(scriptName))
  "calls": 3,
  "arg_cells": 1,
  "return_cells": 1,
- "evidence": "(thread id) -> hash: 145e52510 maps the id to the thread (+0x348, 144f61f30) and returns +0x2b8, the script name hash GET_HASH_OF_THIS_SCRIPT_NAME reads (1420f36c0), 0 for a dying thread (state +0x344 4..7); GTA V's name, a hash for the string as VI does; RDR's GET_HASH_OF_THREAD fits the code but sorts before GET_IDEAL_PLAYER_SWITCH_TYPE"
+ "evidence": "(thread id) -> hash: 145e52510 maps the id to the thread (+0x348, 144f61f30) and returns +0x2b8, the script name hash GET_HASH_OF_THIS_SCRIPT_NAME reads (1420f36c0), 0 for a dying thread (state +0x344 4..7); GTA V's name, a hash for the string as VI does; RDR's GET_HASH_OF_THREAD fits the code but sorts before GET_IDEA"
 }
 ```

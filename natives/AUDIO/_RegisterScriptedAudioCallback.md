@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x0207ADBAA8BE3B91
-void _REGISTER_SCRIPTED_AUDIO_CALLBACK(Any p0, int p1);
+void _REGISTER_SCRIPTED_AUDIO_CALLBACK(Any* p0, Hash p1);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ void _REGISTER_SCRIPTED_AUDIO_CALLBACK(Any p0, int p1);
  "calls": 7,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "AUDIO::_REGISTER_SCRIPTED_AUDIO_CALLBACK",
- "estimate_confidence": "low",
- "estimate_evidence": "144c049e0 builds a 0x20-byte command (vtable 1466e5670, kind 0) with the delegate, hash and current script id and queues it (147efe954); scripts call it next to 214E with Hash(\"fasttravel\")/\"entityinteraction\""
+ "evidence": "LOW: queues a 0x20-byte command (kind 0) with the hash and script id on list 147efe954 unless flag 147eff158; used with _REGISTER_SCRIPTED_AUDIO_BANK, contexts fasttravel/entityinteraction; 3C7E removes the delegate."
 }
 ```

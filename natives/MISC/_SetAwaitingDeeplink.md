@@ -19,8 +19,6 @@ void _SET_AWAITING_DEEPLINK(BOOL p0);
  "calls": 7,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "MISC::_SET_AWAITING_DEEPLINK",
- "estimate_confidence": "low",
- "estimate_evidence": "Writes byte +0x10 of the singleton 0x147bb4f18 that 0x98CB releases and 0x3D57 reads; scripts only call it with 0 when 0x3D5707022479A126 is true."
+ "evidence": "LOW: 1/0: writes the bool to byte singleton+0x10, the flag _IS_AWAITING_DEEPLINK reads and _RELEASE_DEEPLINK clears; scripts call it with false only when _IS_AWAITING_DEEPLINK is true. Sorts after _SET_ACTIVE_CONTENT_LOCATION."
 }
 ```

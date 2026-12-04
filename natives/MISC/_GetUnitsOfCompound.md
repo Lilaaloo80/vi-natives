@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xAC82BA573EF4F584
-Entity _GET_UNITS_OF_COMPOUND(int p0);
+Any _GET_UNITS_OF_COMPOUND(Hash p0);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ Entity _GET_UNITS_OF_COMPOUND(int p0);
  "calls": 10,
  "arg_cells": 1,
  "return_cells": 2,
- "estimate": "MISC::_GET_UNITS_OF_COMPOUND",
- "estimate_confidence": "low",
- "estimate_evidence": "(compound hash) -> 2-cell array view {pointer +0xa0, ushort count +0xa8, element size 0x10} of the compound record. Scripts iterate it when _IS_STATE_FLAG_OF_COMPOUND_SET(c, 2 or 4) is false. Noun is a guess."
+ "evidence": "LOW: compound record (142afa5a0) array view {ptr +0xa0, count +0xa8, elem 0x10}; scripts match element +0 to a key and copy the 16-byte entry, iterating it when _IS_STATE_FLAG_OF_COMPOUND_SET(c,2|4) is false. Sorts _GET_TOTAL_OF.. < x < _GET_UNRESOLVED.."
 }
 ```

@@ -21,8 +21,6 @@ BOOL _IS_THREATENED(Ped p0);
  "calls": 22,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "LAW::_IS_THREATENED",
- "estimate_confidence": "low",
- "estimate_evidence": "Returns byte +0x245 of the same law/crime component (slot 0x10) whose +0x244 0xD9B76CBFB7A7D4EB reads; scripts OR it with 0x62F1DE37E51C3AF3(ped,1) for player and partner as a blocker. Noun is a guess."
+ "evidence": "LOW: returns byte +0x245 of the same law component (slot 0x10) whose +0x244 _IS_SUSPECT_VISIBLE reads; story000 ORs it with _SHOULD_PED_DEFER_INTERACTION(ped,1) for player and partner on foot as a blocker. Noun is a guess."
 }
 ```

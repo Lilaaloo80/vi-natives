@@ -26,6 +26,7 @@ void SHOOT_SINGLE_BULLET_BETWEEN_COORDS(Vector3 p0, Vector3 p1, int p2, BOOL p3,
  "rva": "0x03E844A0",
  "calls": 49,
  "arg_cells": 12,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x867654CBC7606F2C (SHOOT_SINGLE_BULLET_BETWEEN_COORDS)"
 }
 ```

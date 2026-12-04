@@ -20,6 +20,7 @@ void SET_PLAYER_MODEL(int p0, Hash p1, BOOL p2);
  "rva": "0x044FCDC0",
  "calls": 1,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xED40380076A31506 (SET_PLAYER_MODEL)"
 }
 ```

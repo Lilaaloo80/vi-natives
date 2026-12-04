@@ -24,6 +24,7 @@ BOOL GET_LINE_PLANE_INTERSECTION(Vector3 p0, Vector3 p1, Vector3 p2, Vector3 p3,
  "rva": "0x03E82560",
  "calls": 1,
  "arg_cells": 9,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xAB6A04CEC428258B (GET_LINE_PLANE_INTERSECTION)"
 }
 ```

@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x67680E44A9AF860E
-void _CLEAR_FORCED_EVENT_PED(int p0, Ped p1);
+void _CLEAR_FORCED_EVENT_PED(Hash p0, Ped p1);
 ```
 
 ## Parameters
@@ -20,8 +20,6 @@ void _CLEAR_FORCED_EVENT_PED(int p0, Ped p1);
  "calls": 13,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "MISC::_CLEAR_FORCED_EVENT_PED",
- "estimate_confidence": "low",
- "estimate_evidence": "if ped resolves, 144487e40 builds a command (vtable 146622fc0, ped pool handle) and passes it to 142deebf0 for the hash-keyed record in the 142de module; scripts pass a hash and persistent-character/player peds at cleanup"
+ "evidence": "LOW: builds a ped filter (vtable 146622fc0, pool handle) and removes it from the hash's list in map 14ab76cf8, dropping the entry when empty; remove twin of _CLAIM_FORCED_EVENT_PERSCHAR, test twin 0xAF22. Robbery cleanup with player ped."
 }
 ```

@@ -20,8 +20,6 @@ void _SET_SCRIPTED_VEHICLE_DRIVER_FLAG(Vehicle p0, BOOL p1);
  "calls": 7,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "VEHICLE::_SET_SCRIPTED_VEHICLE_DRIVER_FLAG",
- "estimate_confidence": "low",
- "estimate_evidence": "(vehicle, bool): driver/transport flags component 0x30011 (144e24670) +0x10 bit 3 stored inverted, notify 3; proofing helper passes !invincible, race setups pass 0 beside SET_VEHICLE_IS_RACING"
+ "evidence": "LOW: vehicle AI component 0x30011 flags +0x10 bit 3 stored inverted, notify 3; race and protected-vehicle setups pass 0 beside SET_VEHICLE_IS_RACING and damage proofing. Noun guessed."
 }
 ```

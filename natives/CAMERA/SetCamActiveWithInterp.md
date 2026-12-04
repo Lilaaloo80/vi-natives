@@ -22,6 +22,7 @@ void SET_CAM_ACTIVE_WITH_INTERP(Cam p0, Cam p1, int p2, int p3, int p4);
  "rva": "0x03CD6440",
  "calls": 56,
  "arg_cells": 5,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x8B15AE2987C1AC8F (SET_CAM_ACTIVE_WITH_INTERP)"
 }
 ```

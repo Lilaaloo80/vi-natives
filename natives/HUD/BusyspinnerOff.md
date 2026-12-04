@@ -15,6 +15,7 @@ void BUSYSPINNER_OFF();
  "rva": "0x044BCCC0",
  "calls": 7,
  "arg_cells": 0,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x58F441B90EA84D06 (BUSYSPINNER_OFF)"
 }
 ```

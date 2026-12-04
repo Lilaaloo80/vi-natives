@@ -24,6 +24,7 @@ void TASK_REACT(Ped p0, Entity p1, Vector3 p2, Hash p3, float p4, float p5, int 
  "rva": "0x044C7EF0",
  "calls": 231,
  "arg_cells": 10,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xC4C32C31920E1B70 (TASK_REACT)"
 }
 ```

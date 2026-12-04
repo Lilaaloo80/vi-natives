@@ -24,9 +24,6 @@ BOOL _MOVE_STORED_CHARACTER_ITEM(Hash character, int fromSlot, int toSlot);
  "calls": 2,
  "arg_cells": 3,
  "return_cells": 1,
- "evidence": "Slots < 0x17, from != to: in the perschar record (DAT_1478aba10) moves the 0x58-byte slot from into an empty slot to and clears from. Script calls it after MISC._GET_STORED_CHARACTER_ITEM_IN_SLOT on the same character.",
- "estimate": "PERSCHAR::_MOVE_PERSCHAR_SLOT",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (perschar hash, slot a, slot b), slots < 0x17 and a != b: swaps two 0x58-byte slots at +0x68 of the 0x948-byte perschar record (DAT_1478aba10); script passes the jason/lucia player hashes; sorts before NUM_CRIMES_SUPPRESSED"
+ "evidence": "Slots < 0x17, from != to: in the perschar record (DAT_1478aba10) moves the 0x58-byte slot from into an empty slot to and clears from. Script calls it after MISC._GET_STORED_CHARACTER_ITEM_IN_SLOT on the same character."
 }
 ```

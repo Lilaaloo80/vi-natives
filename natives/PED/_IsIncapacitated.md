@@ -23,8 +23,6 @@ BOOL _IS_INCAPACITATED(Ped p0, BOOL p1, BOOL p2);
  "calls": 72,
  "arg_cells": 4,
  "return_cells": 1,
- "estimate": "PED::_IS_INCAPACITATED",
- "estimate_confidence": "low",
- "estimate_evidence": "(ped, bool, bool) -> task tree +0x350 holds task 0x13f and, per the bools, not sub-tasks 0x132/0x12f, and not 0x12c; scripts OR it with IS_PED_RAGDOLL and 0xDD4463DDB0170BA1 before reacting; noun guessed"
+ "evidence": "LOW: task tree +0x350 runs task 0x13f, and not 0x12c, nor 0x132 when p1, nor 0x12f when p2. Scripts OR it with IS_PED_RAGDOLL/_IS_PED_LYING_DOWN and test it beside _IN_DOWNED_MOTION_STATE. Sorts _IS_FRIENDLY_WITH_PED < x < IS_INSTANTLY_*."
 }
 ```

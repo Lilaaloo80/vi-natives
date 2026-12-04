@@ -17,6 +17,7 @@ int GET_CLOCK_YEAR();
  "rva": "0x03CD0F50",
  "calls": 160,
  "arg_cells": 0,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xE136DCA28C4A48BA (GET_CLOCK_YEAR)"
 }
 ```

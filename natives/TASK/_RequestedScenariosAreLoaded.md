@@ -21,8 +21,6 @@ BOOL _REQUESTED_SCENARIOS_ARE_LOADED(int p0);
  "calls": 1,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "TASK::_REQUESTED_SCENARIOS_ARE_LOADED",
- "estimate_confidence": "low",
- "estimate_evidence": "Scans the scenario point manager 14ab5d000 groups (+0x2940/+0x2948); false if any entry with level >= arg is not resident (state 5); script calls it with 0 and retries on a timer"
+ "evidence": "LOW: walks scenario point manager 14ab5d000 groups (+0x2940/+0x2948); false if a point with level >= arg has an unloaded asset or its scenario info state != 5. Script calls (0) and retries on a 500 ms timer. Window RequestThreadExit..ResetScenario."
 }
 ```

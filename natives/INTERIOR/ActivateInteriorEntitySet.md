@@ -21,6 +21,7 @@ void ACTIVATE_INTERIOR_ENTITY_SET(Interior p0, int p1, int p2, BOOL p3);
  "rva": "0x03E82440",
  "calls": 312,
  "arg_cells": 4,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x174D0AAB11CED739 (ACTIVATE_INTERIOR_ENTITY_SET)"
 }
 ```

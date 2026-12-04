@@ -50,8 +50,6 @@ end
  "calls": 58,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "PERSCHAR::_DOES_PERSCHAR_MATCH_OUTFIT_CONDITION",
- "estimate_confidence": "low",
- "estimate_evidence": "perschar hash -> its ped, then the same outfit condition table 0x14ab569e0 check (0x1427a3dc0); scripts pass _GET_PLAYER_CHARACTER_HASH / _GET_PARTNER_PLAYER_CHARACTER_HASH with 0x434FA23F, 0x9D84E0AF, 0x57CFC611"
+ "evidence": "perschar hash->ped, same condition table 0x14AB569E0: counts matching kit items (+bonus byte +0x1D if perschar record +0x30 set) and returns count >= threshold byte +0x1E. Club/prison scripts test player_jason/partner hashes. Perschar twin of 0x96E9."
 }
 ```

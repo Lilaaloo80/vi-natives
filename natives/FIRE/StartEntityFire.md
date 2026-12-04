@@ -21,6 +21,7 @@ void START_ENTITY_FIRE(Entity p0, float p1, int p2, int p3);
  "rva": "0x03C16D70",
  "calls": 37,
  "arg_cells": 5,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xC4DC7418A44D6822 (START_ENTITY_FIRE)"
 }
 ```

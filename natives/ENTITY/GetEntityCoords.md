@@ -57,6 +57,7 @@ print(('The seat is %.2f m from the vehicle position'):format(#(seatPosition - v
  "rva": "0x03C09D00",
  "calls": 31227,
  "arg_cells": 3,
- "return_cells": 2
+ "return_cells": 2,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xA86D5F069399F44D (GET_ENTITY_COORDS)"
 }
 ```

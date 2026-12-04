@@ -1,6 +1,6 @@
 ---
 ns: SCRIPT
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _SET_PROGRAM_GUID_FOR_THREAD
 
@@ -21,8 +21,6 @@ void _SET_PROGRAM_GUID_FOR_THREAD(int p0, Entity p1, int p2);
  "calls": 2,
  "arg_cells": 4,
  "return_cells": 0,
- "estimate": "SCRIPT::_SET_PROGRAM_GUID_FOR_THREAD",
- "estimate_confidence": "low",
- "estimate_evidence": "1454bfed0 maps the id to a script thread; unless its state +0x344 is 4..7, stores the 16-byte guid at thread +0x410 and the int at +0x420 once (+0x398 latch) and notifies a manager; gamemodes passes a program handle"
+ "evidence": "Resolves thread id; unless thread state +0x344 is 4..7 latches (+0x398) the 16-byte guid at +0x410 and int at +0x420, then notifies manager 0x14a922f78. gamemodes calls it before _SETUP_SCRIPT_THREAD_GUID_ACTIVE."
 }
 ```

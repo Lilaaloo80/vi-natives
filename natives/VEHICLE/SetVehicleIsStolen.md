@@ -19,6 +19,7 @@ void SET_VEHICLE_IS_STOLEN(Vehicle p0, BOOL p1);
  "rva": "0x04A93AF0",
  "calls": 29,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x6C32FC81DFF25C9A (SET_VEHICLE_IS_STOLEN)"
 }
 ```

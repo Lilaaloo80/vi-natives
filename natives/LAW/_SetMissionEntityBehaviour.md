@@ -1,7 +1,7 @@
 ---
 ns: LAW
 aliases: ["_SET_PED_LAW_BEHAVIOUR", "_SET_MISSION_ENTITY_FLAGS"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _SET_MISSION_ENTITY_BEHAVIOUR
 
@@ -21,8 +21,6 @@ void _SET_MISSION_ENTITY_BEHAVIOUR(Ped p0, int p1);
  "calls": 33,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "LAW::_SET_MISSION_ENTITY_BEHAVIOUR",
- "estimate_confidence": "low",
- "estimate_evidence": "143e95f80 resolves the ped, stores the value in a ped component (145812650) and updates a pooled flag bit; scripts pass 1 for combat cops and 2 for cop-group peds (third-party name _SET_PED_LAW_BEHAVIOUR does not sort here)"
+ "evidence": "0x03E90CC0->0x03E95F80 resolves ped, ORs behaviourFlags into ped intelligence/law component +0x3c (0x145812650) and updates pooled bit 0x80 at 0x14ab72e08. 33 calls pass 1/2 on cop-faction peds. Not SET_MIN_TIME_BEFORE_HORSE_BUCKING. Window SET_MAX_WANTED_LEVEL..SET_MISSION_FLAG [RDR2 same native: _SET_PED_LAW_BEHAVIOU"
 }
 ```

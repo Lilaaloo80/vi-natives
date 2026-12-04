@@ -26,6 +26,6 @@ void TASK_START_SCENARIO_IN_PLACE(Ped p0, Entity p1, const char* p2, int p3, BOO
  "calls": 13,
  "arg_cells": 9,
  "return_cells": 0,
- "evidence": "(ped, scenario string (2 cells, string-unpack), int, int, floats) -> FUN_1444dd820, script task 0xb6, the same as TASK_START_SCENARIO_IN_PLACE_HASH; GTA V name, untaken, sorts right after _HASH ('_' below end of name)"
+ "evidence": "(ped, scenario string (2 cells, string-unpack), int, int, floats) -> FUN_1444dd820, script task 0xb6, the same as TASK_START_SCENARIO_IN_PLACE_HASH; GTA V name, untaken, sorts right after _HASH ('_' below end of name) [RDR2 same native: _TASK_START_SCENARIO_IN_PLACE_2] [RDR2 same native: _TASK_START_SCENARIO_IN_PLACE_2"
 }
 ```

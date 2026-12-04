@@ -1,7 +1,7 @@
 ---
 ns: ENTITY
 aliases: ["_SET_CAN_ATTACH_TO_ENTITY"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _SET_BEING_TOWED
 
@@ -21,8 +21,6 @@ void _SET_BEING_TOWED(Entity p0, BOOL p1);
  "calls": 10,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "ENTITY::_SET_BEING_TOWED",
- "estimate_confidence": "low",
- "estimate_evidence": "(entity, BOOL) writes byte +0x70 of the attachment/transport component (shared with tow-truck, cargobob, trailer, boat-anchor natives); atmrobbery sets 1 on a prop just before _ATTACH_ENTITY_TO_TOW_TRUCK. Meaning of the byte unread."
+ "evidence": "0x03C12760->0x03C285A0: resolves entity, writes byte +0x70 of transport/attachment comp 0x144dc3fe0 (shared with _ATTACH_ENTITY_TO_TOW_TRUCK/SET_BOAT_ANCHOR); atmrobbery sets 1 before towing prop, vehicle scripts clear 0. Sorts before SET_BINK_MOVIE_AUDIO_FRONTEND."
 }
 ```

@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x12BE9A65F39CEAC2
-Any _GET_WEATHER_DESCRIPTION(int p0);
+Any _GET_WEATHER_DESCRIPTION(Hash p0);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ Any _GET_WEATHER_DESCRIPTION(int p0);
  "calls": 1,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "MISC::_GET_WEATHER_DESCRIPTION",
- "estimate_confidence": "low",
- "estimate_evidence": "Maps the weather type hash to its index in the weather table (0x38 stride), returns the 64-bit label at UI record +0x30 -> +0x18; gamemodes stores it in a weather UI binding field. Exact noun guessed."
+ "evidence": "LOW: weather hash -> table index (0x38 stride), returns 64-bit label at UI record +0x30 -> +0x18; siblings read +0x8 (_GET_WEATHER_NAME), +0x10 (_AT_NIGHT), +0x20 (_ICON). gamemodes binds it to a weather UI field. Sorts before _GET_WEATHER_ICON."
 }
 ```

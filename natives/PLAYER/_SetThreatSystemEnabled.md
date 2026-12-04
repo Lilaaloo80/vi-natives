@@ -20,8 +20,6 @@ void _SET_THREAT_SYSTEM_ENABLED(BOOL p0);
  "calls": 64,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "PLAYER::_SET_THREAT_SYSTEM_ENABLED",
- "estimate_confidence": "low",
- "estimate_evidence": "writes only the global byte DAT_146d318b0, read by one engine function (bit 0), consumer unidentified; scripts set 0 at club/party/heist scene start (with sirens, audio flags) and 1 at cleanup; noun is a guess"
+ "evidence": "LOW: writes the global byte 0x146d318b0 only; 64 calls set 0 at club/party/heist scene start (with sirens, audio flags) and 1 at cleanup. Consumer unidentified; window TENSION_RANGE..TIME_OF_LAST_ARREST."
 }
 ```

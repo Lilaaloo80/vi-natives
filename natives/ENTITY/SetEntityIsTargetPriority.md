@@ -19,6 +19,7 @@ void SET_ENTITY_IS_TARGET_PRIORITY(Entity p0, BOOL p1);
  "rva": "0x03C14430",
  "calls": 204,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x0A5D170C44CB2189 (SET_ENTITY_IS_TARGET_PRIORITY)"
 }
 ```

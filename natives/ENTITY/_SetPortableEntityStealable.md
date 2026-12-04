@@ -1,7 +1,7 @@
 ---
 ns: ENTITY
 aliases: ["_SET_PROP_TWO_HANDED"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _SET_PORTABLE_ENTITY_STEALABLE
 
@@ -21,8 +21,6 @@ void _SET_PORTABLE_ENTITY_STEALABLE(Entity p0, BOOL p1);
  "calls": 2,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "ENTITY::_SET_PORTABLE_ENTITY_STEALABLE",
- "estimate_confidence": "low",
- "estimate_evidence": "component 0x2f flags +0x10 bit 0, notifies its listener with 0; set and cleared together with CA83 on carried props (cubanintro, 0xD72B258A); bit meaning guessed"
+ "evidence": "0x03C15CD0->143c240c0 gets/creates comp 0x2f (140adfbd0/14052a0c0), sets bit 0 of +0x10 and notifies listener(comp+0x18,0); cubanintro/overpassidiots clear beside 0xCA83 & _SET_ENTITY_CARRYING_FLAG; not SET_PICK_UP_BY_CARGOBOB_DISABLED."
 }
 ```

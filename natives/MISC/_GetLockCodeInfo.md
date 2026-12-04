@@ -1,12 +1,12 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _GET_LOCK_CODE_INFO
 
 ```c
 // 0x0D3B02C0A1B2C9A8
-BOOL _GET_LOCK_CODE_INFO(int p0, Any p1);
+BOOL _GET_LOCK_CODE_INFO(Hash p0, Any* p1);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ BOOL _GET_LOCK_CODE_INFO(int p0, Any p1);
  "calls": 6,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "MISC::_GET_LOCK_CODE_INFO",
- "estimate_confidence": "low",
- "estimate_evidence": "(hash, &obj) -> bool: 141d40120 finds the hash in map 14ab76a80 (0x88-byte entries) and copies +0x48 to f_8 and an int list (+0x50, count +0x70) to f_C..; used by robberbankjob/control-panel scripts; noun guessed"
+ "evidence": "Map 0x14ab76a80 (0x88-byte entries): copies +0x48 to f_8, a digit list (+0x50, count +0x70) to f_C.. and count to f_2C; robberbankjob feeds four digits 0-9 to a combination check. Window _GET_JUNCTION_ID.. < x < _GET_LOT_INDEX.."
 }
 ```

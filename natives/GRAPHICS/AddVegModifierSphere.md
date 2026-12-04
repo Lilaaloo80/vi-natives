@@ -24,6 +24,7 @@ int ADD_VEG_MODIFIER_SPHERE(Vector3 p0, float p1, int p2, int p3, Entity p4);
  "rva": "0x03C05190",
  "calls": 3,
  "arg_cells": 7,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xFA50F79257745E74 (ADD_VEG_MODIFIER_SPHERE)"
 }
 ```

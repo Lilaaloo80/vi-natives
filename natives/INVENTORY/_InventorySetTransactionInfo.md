@@ -1,7 +1,7 @@
 ---
 ns: INVENTORY
 aliases: ["_INVENTORY_SET_TRANSACTION_DATA"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _INVENTORY_SET_TRANSACTION_INFO
 
@@ -24,8 +24,6 @@ BOOL _INVENTORY_SET_TRANSACTION_INFO(int p0, int p1, Any* p2);
  "calls": 8,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "INVENTORY::_INVENTORY_SET_TRANSACTION_INFO",
- "estimate_confidence": "low",
- "estimate_evidence": "(inventory, transaction id, object typed 0xB28E5FA5CA551F78): copies its fields into the transaction record +0x114/+0x118/+0x11c/+0x134/+0x13c; script calls it right after creating a transaction"
+ "evidence": "(inventory, transaction id from a commit/sell, object type 0xB28E5FA5CA551F78 {vendor hash e.g. 'tyrone', action e.g. 'sell', 2 ints, guid}) copied into the transaction record +0x114..+0x13c; called right after the commit. Exe SetItemChangedCallback<X"
 }
 ```

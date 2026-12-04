@@ -1,6 +1,6 @@
 ---
 ns: TASK
-confidence: rage.tools listing-guess
+confidence: rage.tools iter1-high
 ---
 ## _TASK_BOARD_VEHICLE
 
@@ -23,6 +23,7 @@ void _TASK_BOARD_VEHICLE(Ped p0, Vehicle p1, int p2, int p3, float p4, int p5);
  "rva": "0x04BF9CB0",
  "calls": 4,
  "arg_cells": 8,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "0x04BF9CB0->0x1459bab00 resolves vehicle, builds boarding task (flag 0x200000) and submits ScriptTaskTypes::SCRIPT_TASK_BOARD_VEHICLE (0xf) via 0x141a5f680; exact match to RDR3 community TASK::_TASK_BOARD_VEHICLE (8/0 cells); compoundkoltdocks.cs:4964, lifeguardtower.cs:21125."
 }
 ```

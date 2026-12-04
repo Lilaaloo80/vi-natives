@@ -24,8 +24,6 @@ BOOL _IS_TRESPASSING_IN_AREA(Ped p0, int p1, int p2);
  "calls": 1,
  "arg_cells": 4,
  "return_cells": 1,
- "estimate": "LAW::_IS_TRESPASSING_IN_AREA",
- "estimate_confidence": "low",
- "estimate_evidence": "Same law component and kind mask (1,2,4) as 0xC5A271146D698CDF, but FUN_1401141c0 looks up one zone record by id in the 0x1b10 hash map; true when a level is 0. Script loops over a list of ids with the player ped and mask 7."
+ "evidence": "LOW: same law comp, kind mask and level rule as _IS_TRESPASSING_IN_ANY_AREA but looks up one area record by id in the +0x1e0 hash map, plus volume entries +0x1f0 tested by containment; true when level 0. Script loops ids with player, mask 7."
 }
 ```

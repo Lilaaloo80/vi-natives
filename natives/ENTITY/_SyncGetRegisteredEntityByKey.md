@@ -1,7 +1,7 @@
 ---
 ns: ENTITY
 aliases: ["_SYNC_GET_RECORD"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _SYNC_GET_REGISTERED_ENTITY_BY_KEY
 
@@ -23,8 +23,6 @@ BOOL _SYNC_GET_REGISTERED_ENTITY_BY_KEY(Any* p0, Any* p1);
  "calls": 2,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "ENTITY::_SYNC_GET_REGISTERED_ENTITY_BY_KEY",
- "estimate_confidence": "low",
- "estimate_evidence": "1420f3050: builds a lookup key from the 8-byte value, finds it in the entity registry map 147bd7930 (14101c480) and writes the entity ref via 1402a6520(.., 2); returns found. Same registry as 0x6E17; caller clears out on failure."
+ "evidence": "Looks the 8-byte request key up in registry 147bd7930 (14101c480, as _SYNC_GET_REGISTERED_ENTITY_FROM_GUID) and writes the entity ref; returns found. shared.cs feeds it the key from _LOAD_GUID_ASSET(_WITH_KEY). Sorts before FROM_GUID."
 }
 ```

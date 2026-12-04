@@ -1,6 +1,6 @@
 ---
 ns: OBJECT
-confidence: rage.tools listing
+confidence: rage.tools hash-proven
 ---
 ## BLOCK_PICKUP_FROM_PLAYER_COLLECTION
 
@@ -19,6 +19,7 @@ void BLOCK_PICKUP_FROM_PLAYER_COLLECTION(Entity p0, BOOL p1);
  "rva": "0x04C17810",
  "calls": 2,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xB8F5062070BB6DBD (BLOCK_PICKUP_FROM_PLAYER_COLLECTION)"
 }
 ```

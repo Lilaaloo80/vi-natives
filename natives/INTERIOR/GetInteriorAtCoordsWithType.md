@@ -21,6 +21,7 @@ Interior GET_INTERIOR_AT_COORDS_WITH_TYPE(Vector3 p0, const char* p1);
  "rva": "0x03E85CE0",
  "calls": 30,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xAAD6170AA33B13C0 (GET_INTERIOR_AT_COORDS_WITH_TYPE)"
 }
 ```

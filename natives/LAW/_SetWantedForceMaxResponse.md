@@ -1,6 +1,6 @@
 ---
 ns: LAW
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _SET_WANTED_FORCE_MAX_RESPONSE
 
@@ -19,8 +19,6 @@ void _SET_WANTED_FORCE_MAX_RESPONSE(int p0);
  "calls": 30,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "LAW::_SET_WANTED_FORCE_MAX_RESPONSE",
- "estimate_confidence": "low",
- "estimate_evidence": "On a type-1 incident raises the response level to 3 via the escalation helper shared with _ESCALATE_INCIDENT_RESPONSE and sets bit 5 of +0xb245; scripts call it when the player is close to the scene."
+ "evidence": "On a type-1 incident raises response level to 3 via the escalation helper shared with _ESCALATE_INCIDENT_RESPONSE and sets bit 5 of +0xb245; called with _IMMEDIATELY_REPORT_INCIDENT. Sorts _SET_WANTED_ESCAPE_TIME < x < _SET_WANTED_LEVEL_*."
 }
 ```

@@ -17,6 +17,7 @@ float GET_GAMEPLAY_CAM_FOV();
  "rva": "0x03CD1EA0",
  "calls": 10,
  "arg_cells": 0,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xF6A96E5ACEEC6E50 (GET_GAMEPLAY_CAM_FOV)"
 }
 ```

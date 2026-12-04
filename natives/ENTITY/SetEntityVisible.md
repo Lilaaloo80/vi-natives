@@ -19,6 +19,7 @@ void SET_ENTITY_VISIBLE(Entity p0, BOOL p1);
  "rva": "0x03C14F80",
  "calls": 3225,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x1794B4FCC84D812F (SET_ENTITY_VISIBLE)"
 }
 ```

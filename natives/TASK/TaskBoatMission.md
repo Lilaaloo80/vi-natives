@@ -27,6 +27,7 @@ void TASK_BOAT_MISSION(Ped p0, Vehicle p1, Vehicle p2, Ped p3, Vector3 p4, int p
  "rva": "0x044C44D0",
  "calls": 87,
  "arg_cells": 15,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x15C86013127CE63F (TASK_BOAT_MISSION)"
 }
 ```

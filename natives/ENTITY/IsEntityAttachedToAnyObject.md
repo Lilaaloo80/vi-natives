@@ -20,6 +20,7 @@ BOOL IS_ENTITY_ATTACHED_TO_ANY_OBJECT(Entity p0);
  "rva": "0x03C0DB00",
  "calls": 8,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x306C1F6178F01AB3 (IS_ENTITY_ATTACHED_TO_ANY_OBJECT)"
 }
 ```

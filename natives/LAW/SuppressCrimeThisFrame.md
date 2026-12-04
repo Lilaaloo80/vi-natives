@@ -22,6 +22,7 @@ void SUPPRESS_CRIME_THIS_FRAME(Ped p0, Hash p1, int p2, int p3, int p4);
  "rva": "0x03E926E0",
  "calls": 355,
  "arg_cells": 6,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x785177E4D57D7389 (SUPPRESS_CRIME_THIS_FRAME)"
 }
 ```

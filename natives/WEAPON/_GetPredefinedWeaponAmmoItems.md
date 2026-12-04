@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x790B3ACEB11C5D0E
-void _GET_PREDEFINED_WEAPON_AMMO_ITEMS(int p0, Any p1);
+void _GET_PREDEFINED_WEAPON_AMMO_ITEMS(Hash p0, Any* p1);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ void _GET_PREDEFINED_WEAPON_AMMO_ITEMS(int p0, Any p1);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "WEAPON::_GET_PREDEFINED_WEAPON_AMMO_ITEMS",
- "estimate_confidence": "low",
- "estimate_evidence": "collects the +0x20 hashes of items in table DAT_14aae38b8 whose +0x28 parent item hash equals the weapon into the script array; shared.cs then takes the min max-ammo over them; noun guessed"
+ "evidence": "LOW: collects +0x20 hashes of items in table 14aae38b8 whose +0x28 parent item hash is the weapon into the array; shared.cs takes the min _GET_MAX_AMMO_IN_CLIP_BY_ITEM over them to top up ammo. Noun guessed; GetPredefinedVehicle<x<GetPreferred."
 }
 ```

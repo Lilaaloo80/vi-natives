@@ -1,7 +1,7 @@
 ---
 ns: PED
 aliases: ["CLONE_PED"]
-confidence: rage.tools exe-ghidra-consensus
+confidence: rage.tools iter1-medium
 ---
 ## _CLONE_PED_ASYNC
 
@@ -28,6 +28,6 @@ Any _CLONE_PED_ASYNC(Ped p0, BOOL p1, BOOL p2, Any p3, BOOL p4, Any cancelToken,
  "calls": 6,
  "arg_cells": 8,
  "return_cells": 1,
- "evidence": "(ped, b, b, -, b, token, type) -> Task<Handle>: clone core FUN_145c4f370(ped, 1, ...) with async completion; drone/heist scripts await it for the cloned ped | blind second reading: _CLONE_PED_ASYNC"
+ "evidence": "0x04BC8A50->144bedde0 calls ped clone core FUN_145c4f370(ped,1,isNetwork,bScriptHostPed,copyHeadBlendFlag,6) -> Task<Handle> (async Task adaptation matching official CREATE_OBJECT/CREATE_PED); untaken official GTA5/RDR3 name sorting after flag=0 variant 0XF6BF. [skeptic: 8 cells vs CLONE_PED's 5 (extra unread cell 4 + "
 }
 ```

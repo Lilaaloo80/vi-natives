@@ -20,6 +20,7 @@ void TASK_PARACHUTE(Ped p0, BOOL p1, BOOL p2);
  "rva": "0x044C7670",
  "calls": 5,
  "arg_cells": 4,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xD2F1C53C97EE81AB (TASK_PARACHUTE)"
 }
 ```

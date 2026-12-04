@@ -1,6 +1,6 @@
 ---
 ns: MAP
-confidence: rage.tools listing-guess
+confidence: rage.tools iter1-high
 ---
 ## _CLEAR_BLIP
 
@@ -42,6 +42,7 @@ end
  "rva": "0x044BCF00",
  "calls": 1,
  "arg_cells": 1,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "0x044BCF00->0x044f7bf0: exact RDR3 MAP::_CLEAR_BLIP match (BOOL(Blip)); resolves blip, clears +0x128 via 140c1c620/142a57d70 (shared with _CLEAR_BUDDY_BLIP). True C++ window is ChangeBlipScale..ClearLookAt (both SET_BLIP_SCALE & TASK_CLEAR_LOOK_AT are C++ bumps)."
 }
 ```

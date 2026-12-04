@@ -20,6 +20,7 @@ int TASK_GRAPPLE(int p0);
  "rva": "0x044C67F0",
  "calls": 31,
  "arg_cells": 1,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x779A2FFACEFAEA7B (TASK_GRAPPLE)"
 }
 ```

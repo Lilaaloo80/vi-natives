@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x46C772BF4E1AA13F
-BOOL _GET_OPEN_ROBBERY_SITE_FLAG(int p0, int p1);
+BOOL _GET_OPEN_ROBBERY_SITE_FLAG(Hash p0, int p1);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ BOOL _GET_OPEN_ROBBERY_SITE_FLAG(int p0, int p1);
  "calls": 6,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "SCRIPT::_GET_OPEN_ROBBERY_SITE_FLAG",
- "estimate_confidence": "low",
- "estimate_evidence": "14446cd70: site binary-searched in DAT_14ab76980, then one of four site checks 142dd8dc0/93e0/9490/9590 by index 0..3 (members of type 2, state +0x18c, flags 0x400084); bank script tests (site, 1) == 0 before a message; word OPEN is a guess"
+ "evidence": "LOW: robbery site binary-searched in 14ab76980, then one of four site checks by index 0..3 (142dd8dc0: role-2 members, flags 0x400084, item counts); bank script tests (site,1). Sits _GET_NEAREST_ROBBERY_SITE < x < _GET_POSITION_BY_SIDE_OF_ROAD_*."
 }
 ```

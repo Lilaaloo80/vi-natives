@@ -20,8 +20,6 @@ void _REMOVE_SCENARIO_BLOCKING_VOLUME(int p0);
  "calls": 1,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "PED::_REMOVE_SCENARIO_BLOCKING_VOLUME",
- "estimate_confidence": "low",
- "estimate_evidence": "Looks the id up in table 147bdb960 and removes it through 142223670, shared with REMOVE_SCENARIO_BLOCKING_AREAS; one shared.cs call; noun guessed"
+ "evidence": "LOW: erases the 32-bit id from map 147bdb968, the map 0xC219 writes; shared.cs sets p1.f_50 bit 32, drops the id from its list, then calls this. Sorts after REMOVE_SCENARIO_BLOCKING_AREAS; noun inconsistent with 0xC219 and unproven."
 }
 ```

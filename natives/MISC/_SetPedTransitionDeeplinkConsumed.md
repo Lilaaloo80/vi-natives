@@ -17,8 +17,6 @@ void _SET_PED_TRANSITION_DEEPLINK_CONSUMED();
  "calls": 2,
  "arg_cells": 0,
  "return_cells": 0,
- "estimate": "MISC::_SET_PED_TRANSITION_DEEPLINK_CONSUMED",
- "estimate_confidence": "low",
- "estimate_evidence": "(): 0x143cdce00 frees the current 0x28-byte request of the 0x147bb4f18 manager (the object _IS/_SET_AWAITING_DEEPLINK 3D57/8085 read and write), clears its flag, and promotes the pending one; scripts call it when a state is 5. PED noun forced by the window."
+ "evidence": "LOW: 143cdce00 is _RELEASE_DEEPLINK(true) without the arg: frees the current record of singleton 147bb4f18, clears +0x10, promotes the pending one; scripts call it when a state is 5, then clear awaiting. PED word forced by the SetPed window."
 }
 ```

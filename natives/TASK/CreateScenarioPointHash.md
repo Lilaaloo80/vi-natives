@@ -26,6 +26,7 @@ Entity CREATE_SCENARIO_POINT_HASH(Entity p0, Hash p1, Vector3 p2, float p3, Any 
  "rva": "0x0445D190",
  "calls": 176,
  "arg_cells": 9,
- "return_cells": 2
+ "return_cells": 2,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x94B745CE41DB58A1 (CREATE_SCENARIO_POINT_HASH)"
 }
 ```

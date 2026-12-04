@@ -18,6 +18,7 @@ void SET_NO_LOADING_SCREEN(BOOL p0);
  "rva": "0x04460930",
  "calls": 3,
  "arg_cells": 1,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x5CB83156AA038F95 (SET_NO_LOADING_SCREEN)"
 }
 ```

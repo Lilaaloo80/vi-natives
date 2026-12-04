@@ -22,8 +22,6 @@ BOOL _DOES_PED_HAVE_COMBAT_STANCE(Ped p0);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "PED::_DOES_PED_HAVE_COMBAT_STANCE",
- "estimate_confidence": "low",
- "estimate_evidence": "Tests a motion-flag bit (mask set 2, bit 1) in the ped's move component +0x1EB0->+0x20; script saves it with combat attributes 28 and 61 and later restores it through 0xD7E6."
+ "evidence": "LOW: ped comp +0x1EB0->+0x20 tests motion flag (set 2, bit 1). Script saves it with combat attributes 28/61 and restores via 0xD7E6 (_ENABLE_PED_COMBAT_STANCE); sits between _CLEAR_ and _ENABLE_PED_COMBAT_STANCE. Noun follows siblings."
 }
 ```

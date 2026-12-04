@@ -1,12 +1,12 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _TRY_GET_LOCATION_SUBLOCATION_AT_INDEX
 
 ```c
 // 0xA879DC766CAD02DF
-BOOL _TRY_GET_LOCATION_SUBLOCATION_AT_INDEX(int p0, int p1, Any p2);
+BOOL _TRY_GET_LOCATION_SUBLOCATION_AT_INDEX(int p0, int p1, Any* p2);
 ```
 
 ## Parameters
@@ -23,8 +23,6 @@ BOOL _TRY_GET_LOCATION_SUBLOCATION_AT_INDEX(int p0, int p1, Any p2);
  "calls": 1,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "MISC::_TRY_GET_LOCATION_SUBLOCATION_AT_INDEX",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_14450dd20: same store entry; when index < count +0x44, out = qword (+0x48)[index]; scripts loop i < 0x5200(id) and build a child object from each element."
+ "evidence": "Location map entry by id: when index < count +0x34, out = qword (+0x38)[index]; shared loops i < _TRY_GET_LOCATION_NUM_SUBLOCATIONS(id) and builds a child object from each. After NUM_SUBLOCATIONS."
 }
 ```

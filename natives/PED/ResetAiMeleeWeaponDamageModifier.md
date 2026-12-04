@@ -15,6 +15,7 @@ void RESET_AI_MELEE_WEAPON_DAMAGE_MODIFIER();
  "rva": "0x04BDD150",
  "calls": 1,
  "arg_cells": 0,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x46E56A7CD1D63C3F (RESET_AI_MELEE_WEAPON_DAMAGE_MODIFIER)"
 }
 ```

@@ -21,6 +21,7 @@ float GET_CONTROL_UNBOUND_NORMAL(int p0, Hash p1);
  "rva": "0x04BCA9E0",
  "calls": 6,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x5B84D09CEC5209C5 (GET_CONTROL_UNBOUND_NORMAL)"
 }
 ```

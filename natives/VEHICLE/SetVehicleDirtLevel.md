@@ -19,6 +19,7 @@ void SET_VEHICLE_DIRT_LEVEL(Vehicle p0, float p1);
  "rva": "0x04A92AA0",
  "calls": 64,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x758C3460EE915D0A (SET_VEHICLE_DIRT_LEVEL)"
 }
 ```

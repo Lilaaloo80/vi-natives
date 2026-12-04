@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x58BECE7D02A750A7
-void _NETWORK_ACTIVITY_REPORT_RESULT(int p0, Any p1, BOOL p2, Any p3);
+void _NETWORK_ACTIVITY_REPORT_RESULT(Hash p0, int p1, BOOL p2, int p3);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ void _NETWORK_ACTIVITY_REPORT_RESULT(int p0, Any p1, BOOL p2, Any p3);
  "calls": 1,
  "arg_cells": 4,
  "return_cells": 0,
- "estimate": "NETWORK::_NETWORK_ACTIVITY_REPORT_RESULT",
- "estimate_confidence": "low",
- "estimate_evidence": "(hash, int, int, int) -> looks the hash up in the activity registry DAT_14aae3810 and only logs when missing (body stripped); story000 calls it with 0x4EF9B888 at the bil finale, the hash 0x7C2B sets."
+ "evidence": "LOW: 4/0 cells; looks the hash up in the activity table 0x14aae3810 shared only with _NETWORK_ACTIVITY_SET_CURRENT and logs on a miss (body stripped). story000 passes (0x4EF9B888,-1,1,-1) at the bil finale. Sorts before SET_CURRENT."
 }
 ```

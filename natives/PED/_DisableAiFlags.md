@@ -21,8 +21,6 @@ void _DISABLE_AI_FLAGS(Ped p0, int p1);
  "calls": 3,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "PED::_DISABLE_AI_FLAGS",
- "estimate_confidence": "low",
- "estimate_evidence": "ORs flags&0xff into +0x37c of the ped's decision-maker component (FUN_144fdf400 +0x6440); scripts pass 7 or 1 while making peds inert, next to SET_BLOCKING_OF_NON_TEMPORARY_EVENTS and _SUPPRESS_PED_EVENT_TYPE"
+ "evidence": "LOW: ORs flags&0xff into +0x37C of the decision-maker sub-object (+0x6440); no clear twin found; scripts pass 7 or 1 while making peds inert beside SET_BLOCKING_OF_NON_TEMPORARY_EVENTS and _SUPPRESS_PED_EVENT_TYPE"
 }
 ```

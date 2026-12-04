@@ -20,6 +20,7 @@ void SET_POSITION_FOR_NULL_CONV_PED(int p0, int p1, Vector3 p2);
  "rva": "0x04BF9220",
  "calls": 104,
  "arg_cells": 4,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x33E3C6C6F2F0B506 (SET_POSITION_FOR_NULL_CONV_PED)"
 }
 ```

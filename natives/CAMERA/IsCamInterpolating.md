@@ -20,6 +20,7 @@ BOOL IS_CAM_INTERPOLATING(Cam p0);
  "rva": "0x03CD3B40",
  "calls": 10,
  "arg_cells": 1,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x578F8F1CAA17BD2B (IS_CAM_INTERPOLATING)"
 }
 ```

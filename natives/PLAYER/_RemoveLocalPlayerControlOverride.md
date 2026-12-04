@@ -20,8 +20,6 @@ void _REMOVE_LOCAL_PLAYER_CONTROL_OVERRIDE(Player player);
  "calls": 17,
  "arg_cells": 1,
  "return_cells": 0,
- "evidence": "Stub: empty handler. Called with GET_PLAYER_INDEX() when the script clears flag 2 in the 0xE77C20FCE7C8AA9F() branch; the counterpart of stub 0x6C70 (player, 0) called when that flag is set. | blind second reading: _REMOVE_LOCAL_PLAYER_STATE_OVERRIDE",
- "scripthook_vi_guess": "REMOVE_OBJECT_HIGH_DETAIL_MODEL",
- "scripthook_vi_confidence": "inferred-medium"
+ "evidence": "Stub: empty handler. Called with GET_PLAYER_INDEX() when the script clears flag 2 in the 0xE77C20FCE7C8AA9F() branch; the counterpart of stub 0x6C70 (player, 0) called when that flag is set. | blind second reading: _REMOVE_LOCAL_PLAYER_STATE_OVERRIDE"
 }
 ```

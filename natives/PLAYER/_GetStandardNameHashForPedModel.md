@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xCE0179A02562841D
-int _GET_STANDARD_NAME_HASH_FOR_PED_MODEL(Any p0, int p1, int p2);
+Hash _GET_STANDARD_NAME_HASH_FOR_PED_MODEL(Hash p0, int p1, int p2);
 ```
 
 ## Parameters
@@ -24,8 +24,6 @@ int _GET_STANDARD_NAME_HASH_FOR_PED_MODEL(Any p0, int p1, int p2);
  "calls": 1,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "PLAYER::_GET_STANDARD_NAME_HASH_FOR_PED_MODEL",
- "estimate_confidence": "low",
- "estimate_evidence": "(model, int, int) -> name hash: model-info lookup, discoverable-name manager (shared with _GET_IS_DISCOVERED_CHARACTER_NAME_KNOWN) returns the name if discovered, else 0 or fallback hash 0x5524A1B5/0xB849CC12; wrapper sits beside _GET_DISCOVERABLE_NAME_HASH_FOR_MODEL."
+ "evidence": "LOW: (model,int,int): discoverable-name lookup returns the name when the player has discovered it, 0 for one category, else gender fallback 0x5524A1B5/0xB849CC12. Fits GetStandaloneInteractionEntity < x < GetStateOfObjectJoint."
 }
 ```

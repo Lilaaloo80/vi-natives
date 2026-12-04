@@ -21,10 +21,6 @@ void _HIDE_OBJECT_WHEN_DETACHED(Object p0, BOOL p1);
  "calls": 10,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "OBJECT::_HIDE_OBJECT_WHEN_DETACHED",
- "estimate_confidence": "low",
- "estimate_evidence": "(object, bool) -> object component 144dd11e0 +0x304 bit 29 = toggle; scripts set 1 during cleanup of carried objects; like HIDE_PORTABLE_PICKUP_WHEN_DETACHED (that name is taken).",
- "scripthook_vi_guess": "HIDE_PORTABLE_PICKUP_WHEN_DETACHED",
- "scripthook_vi_confidence": "inferred-medium"
+ "evidence": "LOW: (object,bool) -> object component (SharedBy60, same flag word +0x304 as _SET_OBJECT_KICKABLE) bit 29 = toggle; set 1 after physics is activated on a dropped object, 0 when the player takes it. Window HAS_OBJECT_BEEN_BROKEN..IS_COMMERCE_*; noun a guess."
 }
 ```

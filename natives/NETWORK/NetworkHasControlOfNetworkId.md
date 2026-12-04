@@ -20,6 +20,7 @@ int NETWORK_HAS_CONTROL_OF_NETWORK_ID(Entity p0);
  "rva": "0x04C14EE0",
  "calls": 34,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x4D36070FE0215186 (NETWORK_HAS_CONTROL_OF_NETWORK_ID)"
 }
 ```

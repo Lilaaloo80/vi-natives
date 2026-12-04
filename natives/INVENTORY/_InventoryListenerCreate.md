@@ -1,17 +1,18 @@
 ---
 ns: INVENTORY
 aliases: ["INVENTORY_GET_OBJECT_INVENTORY_ID"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _INVENTORY_LISTENER_CREATE
 
 ```c
 // 0xE34EDF9C15A49831
-int _INVENTORY_LISTENER_CREATE(Entity p0);
+int _INVENTORY_LISTENER_CREATE(Any* p0, Any* p1);
 ```
 
 ## Parameters
 * **p0**:
+* **p1**:
 
 ## Return value
 
@@ -22,8 +23,6 @@ int _INVENTORY_LISTENER_CREATE(Entity p0);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "INVENTORY::_INVENTORY_LISTENER_CREATE",
- "estimate_confidence": "low",
- "estimate_evidence": "two script delegates -> slot index (0/1) of a 2-entry table at 0x1498f7f60, registered via 142ed9ad0, -1 on failure; script creates it lazily and 0x54BB releases the same slot when the subscriber count hits 0"
+ "evidence": "Two script delegates (1-arg and 3-arg) registered via 142ed9ad0 in a free slot of the 2-entry table 0x1498f7f60; returns slot or -1. Global twin of CHANGE_LISTENER_CREATE (per inventory, 20 slots); 0x54BB destroys it. Exe IsWeapon..<X<Lookup"
 }
 ```

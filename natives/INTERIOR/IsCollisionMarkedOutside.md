@@ -20,6 +20,7 @@ BOOL IS_COLLISION_MARKED_OUTSIDE(Vector3 p0);
  "rva": "0x03E934B0",
  "calls": 43,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xF291396B517E25B2 (IS_COLLISION_MARKED_OUTSIDE)"
 }
 ```

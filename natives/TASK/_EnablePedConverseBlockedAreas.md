@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x6BE8C71E50E68923
-void _ENABLE_PED_CONVERSE_BLOCKED_AREAS(Ped p0, Any p1);
+void _ENABLE_PED_CONVERSE_BLOCKED_AREAS(Ped p0, Any* p1);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ void _ENABLE_PED_CONVERSE_BLOCKED_AREAS(Ped p0, Any p1);
  "calls": 10,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "TASK::_ENABLE_PED_CONVERSE_BLOCKED_AREAS",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_1444f6910(ped, array): ped task 0xDD (follow-and-converse family), appends each nonzero script-area id to the growable list +0x4a8/+0x4b0; scripts pass _TAG_GET_AREA arrays while task status 60 runs. Must sort before EVALUATE_*."
+ "evidence": "LOW: ped task 0xDD, appends nonzero _TAG_GET_AREA ids to list +0x4a8; pairs with EDAA BLOCKED_VOLUMES (+0x478); sorts after AE52 ALLOWED_VOLUMES, before EVALUATE_PED_CARRIABLE_STRUGGLE_AVAILABLE. Allowed/blocked split a guess."
 }
 ```

@@ -1,7 +1,7 @@
 ---
 ns: PED
 aliases: ["_REQUEST_PED_DETACH_ALL_PROPS"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _REQUEST_PED_ALL_PROPS_VISIBILITY
 
@@ -21,8 +21,6 @@ void _REQUEST_PED_ALL_PROPS_VISIBILITY(Ped p0, BOOL p1);
  "calls": 13,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "PED::_REQUEST_PED_ALL_PROPS_VISIBILITY",
- "estimate_confidence": "low",
- "estimate_evidence": "For each of up to 6 objects attached to the ped: if held by the ped's task set ped comp +0x53 bit 0x40, else 141bd34a0(obj comp, BOOL, 2 = script module). Scripts pass (PLAYER_PED_ID, 0) and undo with 0xCAFC; visibility reading guessed."
+ "evidence": "Up to 6 carried objects of the ped: task-held item sets +0x53|0x40, else 141bd34a0 sets render flag bit22/clears bit23 per requester; undone by _RESET_ALL_PED_PROPS_VISIBILITY (0xCAFC). Order forces Request(G..S) vs Reset(A..E)"
 }
 ```

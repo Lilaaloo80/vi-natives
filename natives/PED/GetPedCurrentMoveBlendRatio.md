@@ -22,6 +22,7 @@ BOOL GET_PED_CURRENT_MOVE_BLEND_RATIO(Ped p0, Vector3* p1, Vector3* p2);
  "rva": "0x04BCC240",
  "calls": 29,
  "arg_cells": 4,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xF60165E1D2C5370B (GET_PED_CURRENT_MOVE_BLEND_RATIO)"
 }
 ```

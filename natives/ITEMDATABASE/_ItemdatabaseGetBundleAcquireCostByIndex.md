@@ -25,6 +25,6 @@ BOOL _ITEMDATABASE_GET_BUNDLE_ACQUIRE_COST_BY_INDEX(Hash p0, int p1, Any* p2, in
  "calls": 2,
  "arg_cells": 4,
  "return_cells": 1,
- "evidence": "Finds the key in the cost database DAT_14abb9aa8 and fills the index-th cost; scripts loop i < _ITEMDATABASE_GET_BUNDLE_ACQUIRE_COSTS_COUNT(bundle); renamed so it sorts before that count, of which GET_BUNDLE_ACQUIRE_COST is a prefix"
+ "evidence": "Finds the key in the cost database DAT_14abb9aa8 and fills the index-th cost; scripts loop i < _ITEMDATABASE_GET_BUNDLE_ACQUIRE_COSTS_COUNT(bundle); renamed so it sorts before that count, of which GET_BUNDLE_ACQUIRE_COST is a prefix [RDR2 same native: _ITEMDATABASE_GET_BUNDLE_ACQUIRE_COST] [RDR2 same native: _ITEMDATAB"
 }
 ```

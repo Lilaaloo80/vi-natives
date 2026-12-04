@@ -21,6 +21,7 @@ Hash GET_RELATIONSHIP_BETWEEN_PEDS(Ped p0, Ped p1);
  "rva": "0x04BCE450",
  "calls": 4,
  "arg_cells": 4,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xEBA5AD3A0EAF7121 (GET_RELATIONSHIP_BETWEEN_PEDS)"
 }
 ```

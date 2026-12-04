@@ -18,6 +18,7 @@ void REMOVE_PICKUP(Entity p0);
  "rva": "0x04C16310",
  "calls": 15,
  "arg_cells": 2,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x3288D8ACAECD2AB2 (REMOVE_PICKUP)"
 }
 ```

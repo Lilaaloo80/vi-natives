@@ -22,8 +22,6 @@ BOOL _SET_LONGARM_CARRY_LIMIT(int p0, int p1);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "INVENTORY::_SET_LONGARM_CARRY_LIMIT",
- "estimate_confidence": "low",
- "estimate_evidence": "(inventoryId, int) -> bool found: inventory map DAT_14a922bd8 record, 141aac8d0(rec+400, n) clamps a carry limit and drops excess weapon items (140d52a40, shared with _GET_HAS_PED_GOT_WEAPON); caller passes _INVENTORY_GET_INVENTORY_ID_FROM_PED, 1"
+ "evidence": "LOW: (inventoryId,n)->found: 141AAC8D0 clamps n to max +0x24C into +0x234, counts carried weapons of class 3 (+0x30==3) and removes/drops the excess (reason 0x8F86DE4F); reset twin 0xE099; class 3 = longarm is a guess"
 }
 ```

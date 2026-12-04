@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x19DE3EEC8CAE3A6A
-void _SET_ACTIVE_SCENE_AUDIO_HASH(int p0);
+void _SET_ACTIVE_SCENE_AUDIO_HASH(Hash p0);
 ```
 
 ## Parameters
@@ -19,8 +19,6 @@ void _SET_ACTIVE_SCENE_AUDIO_HASH(int p0);
  "calls": 8,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "AUDIO::_SET_ACTIVE_SCENE_AUDIO_HASH",
- "estimate_confidence": "low",
- "estimate_evidence": "stores the hash in DAT_14aaf3d1c; 144862410(hash,key,data) acts only when its hash equals it and looks keys up in maps 0x14aaf3d20/da0/e20/ea0; scripts set the activity hash (0xF1B97A3B, 0xF45B702C) at mission setup; 0xF905 zeroes it."
+ "evidence": "LOW: leaf, stores the hash in DAT_14aaf3d1c, which gates audio events written into the music slot maps 0x14aaf3d20..; clublaunchparty passes the anim-scene hash right after creating it; 0xF905 zeroes it."
 }
 ```

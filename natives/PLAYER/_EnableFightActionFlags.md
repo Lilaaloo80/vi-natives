@@ -1,7 +1,7 @@
 ---
 ns: PLAYER
 aliases: ["_ENABLE_GAMEPLAY_FEATURES"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _ENABLE_FIGHT_ACTION_FLAGS
 
@@ -20,8 +20,6 @@ void _ENABLE_FIGHT_ACTION_FLAGS(int p0);
  "calls": 9,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "PLAYER::_ENABLE_FIGHT_ACTION_FLAGS",
- "estimate_confidence": "low",
- "estimate_evidence": "local player component (shared with _SET_PED_TARGET_ACTION_DISABLE_FLAGS), dirty bits 10/9, ORs mask&0xff into +0x10868 obj +0xc; inverse of 0xEF83; scripts pass 32/182"
+ "evidence": "Local player melee component: dirty bits 10 on/9 off, ORs flags&0xff into +0x10868 obj +0xC; inverse twin of _DISABLE_FIGHT_ACTION_FLAGS; script passes 182 entering action mode beside _SET_PED_MELEE_TARGET_RANGE; noun inferred"
 }
 ```

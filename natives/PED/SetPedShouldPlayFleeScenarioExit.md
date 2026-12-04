@@ -22,6 +22,7 @@ BOOL SET_PED_SHOULD_PLAY_FLEE_SCENARIO_EXIT(Ped p0, Vector3 p1, int p2);
  "rva": "0x044623F0",
  "calls": 69,
  "arg_cells": 5,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xEEED8FAFEC331A70 (SET_PED_SHOULD_PLAY_FLEE_SCENARIO_EXIT)"
 }
 ```

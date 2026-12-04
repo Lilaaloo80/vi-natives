@@ -19,6 +19,7 @@ void REQUEST_VEHICLE_ASSET(Hash p0, int p1);
  "rva": "0x04A8D640",
  "calls": 2,
  "arg_cells": 2,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x81A15811460FAB3A (REQUEST_VEHICLE_ASSET)"
 }
 ```

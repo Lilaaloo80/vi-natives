@@ -20,6 +20,7 @@ void CLEAR_PED_TASKS(Ped p0, BOOL p1, BOOL p2);
  "rva": "0x044BD630",
  "calls": 2586,
  "arg_cells": 4,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xE1EF3C1216AFF2CD (CLEAR_PED_TASKS)"
 }
 ```

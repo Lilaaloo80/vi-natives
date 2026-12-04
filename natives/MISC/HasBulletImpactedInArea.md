@@ -23,6 +23,7 @@ BOOL HAS_BULLET_IMPACTED_IN_AREA(Vector3 p0, float p1, BOOL p2, BOOL p3);
  "rva": "0x03E88DD0",
  "calls": 12,
  "arg_cells": 5,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xC153E5BCCF411814 (HAS_BULLET_IMPACTED_IN_AREA)"
 }
 ```

@@ -21,6 +21,7 @@ BOOL UNLOCK_IS_UNLOCKED(Hash p0, int p1);
  "rva": "0x044CB870",
  "calls": 205,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xC4B660C7B6040E75 (UNLOCK_IS_UNLOCKED)"
 }
 ```

@@ -30,6 +30,7 @@ void TASK_FOLLOW_WAYPOINT_RECORDING_ADVANCED(Ped p0, Any p1, Any p2, Any p3, Any
  "rva": "0x04A95B60",
  "calls": 379,
  "arg_cells": 14,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x0CFC13EBC19BCA52 (TASK_FOLLOW_WAYPOINT_RECORDING_ADVANCED)"
 }
 ```

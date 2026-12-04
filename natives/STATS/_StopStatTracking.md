@@ -17,8 +17,6 @@ void _STOP_STAT_TRACKING();
  "calls": 3,
  "arg_cells": 0,
  "return_cells": 0,
- "estimate": "STATS::_STOP_STAT_TRACKING",
- "estimate_confidence": "low",
- "estimate_evidence": "() -> 14447bd30 posts an empty message (332e8f0) to the stats service 0x14a922f98; three scripts call it from their Method_52 override (an end/cleanup hook, Method_51 empty)"
+ "evidence": "LOW: posts an empty message (vtable 14332e8f0) to the stats queue 0x148568a78; only three switch-opportunity scripts call it, from their cleanup override Method_52; sits _STOP_ROAD_TRAFFIC.. < x < _STROLL_IN_AREA."
 }
 ```

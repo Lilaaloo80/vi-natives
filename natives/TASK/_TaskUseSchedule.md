@@ -1,13 +1,13 @@
 ---
 ns: TASK
 aliases: ["_TASK_USE_SCRIPTED_DYNAMIC_BEHAVIOUR"]
-confidence: rage.tools exe-behaviour
+confidence: rage.tools iter1-high
 ---
 ## _TASK_USE_SCHEDULE
 
 ```c
 // 0x71D00491649F6893
-void _TASK_USE_SCHEDULE(Ped p0, int p1, BOOL p2);
+void _TASK_USE_SCHEDULE(Ped p0, Hash p1, BOOL p2);
 ```
 
 ## Parameters
@@ -22,6 +22,6 @@ void _TASK_USE_SCHEDULE(Ped p0, int p1, BOOL p2);
  "calls": 776,
  "arg_cells": 4,
  "return_cells": 0,
- "evidence": "the handler starts script task 0xc4 (R8D to the task starter 141a5f680); the GTA VI parser schema ScriptTaskTypes value 0xc4 is the hash 0x63F1FE5E = case-kept joaat of SCRIPT_TASK_USE_SCHEDULE, which sorts between its named neighbours USE_SCENARIO_POINT and USE_WALKIE_TALKIE"
+ "evidence": "0x044C8C90->0x044dc4b0: ScriptTaskTypes[0xc4] (0x63F1FE5E=SCRIPT_TASK_USE_SCHEDULE); resolves dynamic schedule hash (compounds/dynamic/* in 776 calls) and optional bool setting +0x430=1; sorts directly after _TASK_USE_SCHEDULE_SET."
 }
 ```

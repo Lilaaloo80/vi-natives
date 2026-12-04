@@ -21,8 +21,6 @@ BOOL _IS_PED_HIDING(Ped p0);
  "calls": 29,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "PED::_IS_PED_HIDING",
- "estimate_confidence": "low",
- "estimate_evidence": "ped -> move component (slot 0x2c) +0x1db8 state object whose +0x18 == 0x784D94AD; scripts skip line-of-sight and item interaction for the player when true; the state name is not resolved"
+ "evidence": "LOW: ped motion comp (slot 0x2c, mood stack +0x1db0) state object +0x1db8 whose +0x18 == 0x784D94AD. Scripts skip interactions/ambush for the player when true. State unresolved; window HEADING_TOWARDS_POSITION..IS_PED_HUMAN."
 }
 ```

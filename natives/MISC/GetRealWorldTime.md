@@ -17,6 +17,7 @@ Hash GET_REAL_WORLD_TIME();
  "rva": "0x03E87170",
  "calls": 4,
  "arg_cells": 0,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x2E036F0480B8BF02 (GET_REAL_WORLD_TIME)"
 }
 ```

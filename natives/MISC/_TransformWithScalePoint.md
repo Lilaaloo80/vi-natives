@@ -27,8 +27,6 @@ Vector3 _TRANSFORM_WITH_SCALE_POINT(Any p0, Any p1, Any p2, Any p3, Entity p4, V
  "calls": 1,
  "arg_cells": 8,
  "return_cells": 2,
- "evidence": "pure math: (quaternion, position, scale) transform + vector in, vector out; callee computes q*(scale*point)+position via the 2*cross quaternion rotation; sibling of _TRANSFORM_POINT",
- "estimate": "MISC::VECTOR_TRANSFORM_VECTOR",
- "estimate_confidence": "low"
+ "evidence": "pure math: (quaternion, position, scale) transform + vector in, vector out; callee computes q*(scale*point)+position via the 2*cross quaternion rotation; sibling of _TRANSFORM_POINT"
 }
 ```

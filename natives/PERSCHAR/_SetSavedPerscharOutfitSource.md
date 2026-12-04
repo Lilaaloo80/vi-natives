@@ -43,8 +43,6 @@ SetSavedPerscharOutfitSource(perscharHash, outfit, 3)
  "calls": 5,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "PERSCHAR::_SET_SAVED_PERSCHAR_OUTFIT_SOURCE",
- "estimate_confidence": "low",
- "estimate_evidence": "Binary-searches the perschar table 0x1478aba10 by hash, then its outfit list (+0x10, 16-byte entries) by outfit hash and writes the int at entry+0xc; scripts pass 0 right after _SET_HANDLE_OF_PERSCHAR_OUTFIT and 0xF33E (which writes +0x8)."
+ "evidence": "LOW: binary-searches perschar table 0x1478aba10, then its outfit list (16-byte {hash,handle,+8,+0xc}) and writes +0xc. Scripts zero it after _SET_HANDLE_OF_PERSCHAR_OUTFIT, paired with 0xF33E (+8). Field meaning guessed."
 }
 ```

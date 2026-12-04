@@ -23,6 +23,7 @@ float GET_ANGLE_BETWEEN_2D_VECTORS(float p0, float p1, float p2, float p3);
  "rva": "0x03E84B50",
  "calls": 4,
  "arg_cells": 4,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xD0DFE1C486097BBB (GET_ANGLE_BETWEEN_2D_VECTORS)"
 }
 ```

@@ -18,8 +18,6 @@ BOOL _SAVEGAME_IS_LOAD_PENDING();
  "calls": 4,
  "arg_cells": 0,
  "return_cells": 1,
- "estimate": "SCRIPT::_SAVEGAME_IS_LOAD_PENDING",
- "estimate_confidence": "low",
- "estimate_evidence": "Returns global 149df77c0, set by a load state machine (142afe850); bankheistfinale and shared skip player-character checks and the 0x32F9 query while it is set; wording guessed"
+ "evidence": "LOW: 0/1 leaf returning byte 149df77c0, the flag that makes _REQUEST_SAVE refuse; set by a load state machine. bankheistfinale returns early and shared skips 0x32F9 while true. Sorts _SAVEGAME_IS_IN_PROGRESS < x < _SAVEGAME_IS_PERSCHAR_DATA_VALID."
 }
 ```

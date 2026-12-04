@@ -24,6 +24,7 @@ void TASK_VEHICLE_ESCORT(Ped p0, Vehicle p1, Vehicle p2, int p3, float p4, Hash 
  "rva": "0x044C9520",
  "calls": 11,
  "arg_cells": 10,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x0FA6E4B75F302400 (TASK_VEHICLE_ESCORT)"
 }
 ```

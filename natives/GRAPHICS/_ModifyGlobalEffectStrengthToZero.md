@@ -1,6 +1,6 @@
 ---
 ns: GRAPHICS
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _MODIFY_GLOBAL_EFFECT_STRENGTH_TO_ZERO
 
@@ -19,8 +19,6 @@ void _MODIFY_GLOBAL_EFFECT_STRENGTH_TO_ZERO(int p0);
  "calls": 2,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "GRAPHICS::_MODIFY_GLOBAL_EFFECT_STRENGTH_TO_ZERO",
- "estimate_confidence": "low",
- "estimate_evidence": "sets target DAT_147658390 = 0 and rate (0 - current)/ms; the same blend as 0x54BD with target 0; scripts pass 10000"
+ "evidence": "Leaf: target 147658390=0, rate 147658398=(0-current)/ms; exact twin of _MODIFY_GLOBAL_EFFECT_STRENGTH (same globals) with target 0. Scripts pass 10000. Sorts just before its twin (longer form first)."
 }
 ```

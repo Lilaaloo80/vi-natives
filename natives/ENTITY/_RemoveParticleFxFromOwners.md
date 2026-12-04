@@ -22,8 +22,6 @@ BOOL _REMOVE_PARTICLE_FX_FROM_OWNERS(Entity p0);
  "calls": 9,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "ENTITY::_REMOVE_PARTICLE_FX_FROM_OWNERS",
- "estimate_confidence": "low",
- "estimate_evidence": "Only for type byte 2 (vehicle): walks owner component entries (0x30 bytes, flag +0x25 bit 2) and releases each, returns TRUE; scripts call it right before _SET_ENTITY_OWNER on the same vehicle. Name forced by the ptfx window."
+ "evidence": "LOW: vehicles only (type byte 2): walks owner-comp entries (0x30 bytes, flag +0x25 bit 2) and releases each, returns TRUE; scripts call it right before _SET_ENTITY_OWNER on the same vehicle. Name forced by the official ptfx window."
 }
 ```

@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xF876C0378780331F
-void _SET_SNEAK_NOISE_MULTIPLIERS(int p0, float p1, float p2);
+void _SET_SNEAK_NOISE_MULTIPLIERS(Player p0, float p1, float p2);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ void _SET_SNEAK_NOISE_MULTIPLIERS(int p0, float p1, float p2);
  "calls": 2,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "PLAYER::_SET_SNEAK_NOISE_MULTIPLIERS",
- "estimate_confidence": "low",
- "estimate_evidence": "player-info +0x10c8 object +0x1464/+0x1468 = the two floats; bankheistsetup sets (2.0, 1.5) beside the 40.0 radius of 0x3AF1 and special-ability disable; meaning of the floats is a guess"
+ "evidence": "LOW: player-info +0x10c8 object +0x1464/+0x1468 = the floats; reset to -1 by 0xEE16. bankheistsetup sets (2.0,1.5) beside 0x3AF1 radius 40 (+0x1460). Noun shared with 0x3AF1, guessed."
 }
 ```

@@ -22,8 +22,6 @@ BOOL _IS_PED_ON_VEHICLE_AND_IDLE(Ped p0);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "PED::_IS_PED_ON_VEHICLE_AND_IDLE",
- "estimate_confidence": "low",
- "estimate_evidence": "ped -> 140b436b0(ped,2) (shared with IS_PED_ON_VEHICLE, IS_PED_ENTERING/EXITING_TRANSPORT) must be true, then false if any engine task 0x93,0x85,0x24,0x9a,0x9e,0x9f,0x49 runs; one story000 call on a perschar ped switches to state 21."
+ "evidence": "LOW: ped passes the in-vehicle check (140b436b0 mode 2) and runs none of engine tasks 0x93/0x85/0x24/0x9a/0x9e/0x9f/0x49; story000 moves to state 21 when true. lo_only window, subblocks interleave here (RESTART_SCRIPTED_CONVERSATION)"
 }
 ```

@@ -42,6 +42,7 @@ print(before, value)
  "rva": "0x03CDA430",
  "calls": 11945,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x44DB62727762FD9B (DECOR_GET_INT)"
 }
 ```

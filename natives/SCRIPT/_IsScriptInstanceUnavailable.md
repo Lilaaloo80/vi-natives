@@ -1,12 +1,12 @@
 ---
 ns: SCRIPT
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _IS_SCRIPT_INSTANCE_UNAVAILABLE
 
 ```c
 // 0xBF689561B112C108
-Hash _IS_SCRIPT_INSTANCE_UNAVAILABLE(int p0);
+int _IS_SCRIPT_INSTANCE_UNAVAILABLE(int p0);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ Hash _IS_SCRIPT_INSTANCE_UNAVAILABLE(int p0);
  "calls": 2,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "SCRIPT::_IS_SCRIPT_INSTANCE_UNAVAILABLE",
- "estimate_confidence": "low",
- "estimate_evidence": "Pool DAT_14a922ec8 handle (index<<8|generation): returns 5 when stale, else status from 141890420(record) which walks the GUID map; story script skips an entry (return 0) when non-zero."
+ "evidence": "Instance pool 14a922ec8 handle (index<<8|gen): returns 5 when stale, else a status code from the GUID-map walk; 0 means usable. story000 skips entries on non-zero. Pool shared with _RECORD_SCRIPT_INSTANCE_OUTCOME. Window IsRoute..IsSeatWarpOnly."
 }
 ```

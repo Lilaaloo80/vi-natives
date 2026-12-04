@@ -22,8 +22,6 @@ BOOL _GET_LOCAL_PLAYER_INTERACTION_ACTIVE(Hash p0);
  "calls": 9,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "PLAYER::_GET_LOCAL_PLAYER_INTERACTION_ACTIVE",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_144517c00: true when the hash is in the player-action library DAT_14a9b3e18 list +0xE94/+0xE98 or in a live pool entry (+0x24 == hash); scripts gate weapon/anim behaviour on 0xE7298C29, 0xCA2A4B00"
+ "evidence": "LOW: true when the hash is in action library 0x14a9b3e18 list +0xE94/+0xE98 or a live pool entry (+0x24 == hash); scripts gate weapon/anim behaviour on 0xE7298C29. Sits between InputForInteraction and InteractionTypeInMask"
 }
 ```

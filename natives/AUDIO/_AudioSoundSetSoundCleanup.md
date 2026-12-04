@@ -20,8 +20,6 @@ void _AUDIO_SOUND_SET_SOUND_CLEANUP(int sound);
  "calls": 1,
  "arg_cells": 1,
  "return_cells": 0,
- "evidence": "Decrements the refcount (+0x20, recursively through +0x18) of a sound-set sound slot (16 x 0x80 pool); called from a destructor that then resets the handle to -1; shares the release path with _AUDIO_SOUND_SET_CLEANUP.",
- "estimate": "AUDIO::AUDIO_TRIGGER_STOP",
- "estimate_confidence": "low"
+ "evidence": "Decrements the refcount (+0x20, recursively through +0x18) of a sound-set sound slot (16 x 0x80 pool); called from a destructor that then resets the handle to -1; shares the release path with _AUDIO_SOUND_SET_CLEANUP."
 }
 ```

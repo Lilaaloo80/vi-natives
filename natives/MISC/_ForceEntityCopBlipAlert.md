@@ -1,18 +1,17 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-stub
 ---
 ## _FORCE_ENTITY_COP_BLIP_ALERT
 
 ```c
 // 0x1B2FD25990E7ED74
-void _FORCE_ENTITY_COP_BLIP_ALERT(Any p0, Any p1, BOOL p2);
+void _FORCE_ENTITY_COP_BLIP_ALERT(Entity p0, BOOL p1);
 ```
 
 ## Parameters
 * **p0**:
 * **p1**:
-* **p2**:
 
 ## Research
 ```json
@@ -21,8 +20,6 @@ void _FORCE_ENTITY_COP_BLIP_ALERT(Any p0, Any p1, BOOL p2);
  "calls": 4,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "MISC::_FORCE_ENTITY_COP_BLIP_ALERT",
- "estimate_confidence": "low",
- "estimate_evidence": "Empty stub in retail (takes the lock, reads nothing). Script calls (entity,1) when the cop-blip state is 2, (entity,0) by default, paired with D738 for state 1."
+ "evidence": "Empty body in retail (lock only). shared.cs calls (entity,1) for blip_style_cop/_persistent entities in state 2, (entity,0) by default, beside D738 for state 1. Window FORCE_APPLY_OUTFIT..<x<FORCE_LIGHTNING_FLASH."
 }
 ```

@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x83425A3D6CC38D18
-BOOL _COLLECTABLE_GET_PART_FOUND(int p0, int p1);
+BOOL _COLLECTABLE_GET_PART_FOUND(Hash p0, int p1);
 ```
 
 ## Parameters
@@ -23,8 +23,6 @@ BOOL _COLLECTABLE_GET_PART_FOUND(int p0, int p1);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "COLLECTABLE::_COLLECTABLE_GET_PART_FOUND",
- "estimate_confidence": "low",
- "estimate_evidence": "143ce9e50 resolves the collectable record (14154f340 with 0) and returns its vfunc +0x60(index) bool; gamemodes wraps it next to a method returning _COLLECTABLE_GET_NUM_FOUND(p1)."
+ "evidence": "LOW: resolves the collectable save record (flag 0) and returns its vfunc +0x60(index) bool; gamemodes exposes it beside _COLLECTABLE_GET_NUM_FOUND(c) in one interface. Order _GET_NUM_FOUND.._GET_REGION; 'part' guessed"
 }
 ```

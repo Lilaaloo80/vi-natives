@@ -20,8 +20,6 @@ void _NOTIFY_HUD_METER_CHANGED(int p0);
  "calls": 4,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "HUD::_NOTIFY_HUD_METER_CHANGED",
- "estimate_confidence": "low",
- "estimate_evidence": "thunk FUN_1458485c0(int) -> FUN_1458fb060(value,2,0,0) fires a UI signal list; shared.cs passes 0 next to GET_ENTITY_HEALTH/GET_PED_MAX_HEALTH and 3 after changing the special ability meter"
+ "evidence": "LOW: broadcasts (meter,2,0,0) on HUD meter bus 149e24ba0 (event 0 = boosts, 3 = _SIGNAL_STAMINA_HUD_METER). meter 0 next to GET_ENTITY_HEALTH, 3 after _CHANGE_PED_SPECIAL_ABILITY_METER. Run _MARK_SCRIPT_RESOURCE.. < x < _NOTIFY_MAP_AREA."
 }
 ```

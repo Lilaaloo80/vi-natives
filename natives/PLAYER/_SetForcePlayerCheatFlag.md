@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x080FFE81EDA3499E
-void _SET_FORCE_PLAYER_CHEAT_FLAG(int p0, BOOL p1);
+void _SET_FORCE_PLAYER_CHEAT_FLAG(Player p0, BOOL p1);
 ```
 
 ## Parameters
@@ -20,8 +20,6 @@ void _SET_FORCE_PLAYER_CHEAT_FLAG(int p0, BOOL p1);
  "calls": 2,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "PLAYER::_SET_FORCE_PLAYER_CHEAT_FLAG",
- "estimate_confidence": "low",
- "estimate_evidence": "143e96430 toggles bit 5 of the same obfuscated player-info byte +0x10a that 0xFC2F uses for bit 4; set on and off from the story000 cheat dispatcher only; which cheat is unread"
+ "evidence": "LOW: twin of 0xFC2F on bit 5 of the same obfuscated player-info cheat byte +0x10a; story000 cheat 0xFB44E82B (mask 2) sets 1/0 unconditionally. Window SetForceLawIgnorePed < x < SetForceSuppressCrimes forces SET_FORCE_*; cheat unread."
 }
 ```

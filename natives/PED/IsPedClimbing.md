@@ -20,6 +20,7 @@ BOOL IS_PED_CLIMBING(Ped p0);
  "rva": "0x04BCFF40",
  "calls": 81,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x53E8CB4F48BFE623 (IS_PED_CLIMBING)"
 }
 ```

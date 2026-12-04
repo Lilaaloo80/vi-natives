@@ -19,8 +19,6 @@ float _GET_SUNSET_TIME();
  "calls": 6,
  "arg_cells": 0,
  "return_cells": 1,
- "evidence": "() -> float: global DAT_148617fcc * 24.0; the upper bound of the same daylight test as 0x60C3 (hours < this - 1)",
- "scripthook_vi_guess": "GET_TV_VOLUME",
- "scripthook_vi_confidence": "inferred-medium"
+ "evidence": "() -> float: global DAT_148617fcc * 24.0; the upper bound of the same daylight test as 0x60C3 (hours < this - 1)"
 }
 ```

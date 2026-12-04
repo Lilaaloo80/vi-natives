@@ -17,6 +17,7 @@ BOOL IS_PLAYER_TELEPORT_ACTIVE();
  "rva": "0x04503460",
  "calls": 36,
  "arg_cells": 0,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x085EEAEB8783FEB5 (IS_PLAYER_TELEPORT_ACTIVE)"
 }
 ```

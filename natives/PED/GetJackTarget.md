@@ -20,6 +20,7 @@ Ped GET_JACK_TARGET(Ped p0);
  "rva": "0x04BCB490",
  "calls": 8,
  "arg_cells": 2,
- "return_cells": 2
+ "return_cells": 2,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x5486A79D9FBD342D (GET_JACK_TARGET)"
 }
 ```

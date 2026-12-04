@@ -22,6 +22,6 @@ BOOL _IS_VEHICLE_WORLD_LOCK_REQUEST_VALID(int request);
  "calls": 9,
  "arg_cells": 1,
  "return_cells": 1,
- "evidence": "Byte index into lock-request array (SharedBy5 with volume natives, stride 0x100), returns +0xf8 bit 0; scripts call _RELEASE_LOCK_VOLUME when true. Window IS_VEHICLE_WINDOW_INTACT..IS_VEHICLE_WRECKED forbids the guide's VOLUME name. | third blind reading agrees: _IS_VEHICLE_WORLD_LOCK_REQUEST_VALID"
+ "evidence": "Byte index into lock-request array (SharedBy5 with volume natives, stride 0x100), returns +0xf8 bit 0; scripts call _RELEASE_LOCK_VOLUME when true. Window IS_VEHICLE_WINDOW_INTACT..IS_VEHICLE_WRECKED forbids the guide's VOLUME name. | third blind reading agrees: _IS_VEHICLE_WORLD_LOCK_REQUEST_VALID [RDR2 same native: _"
 }
 ```

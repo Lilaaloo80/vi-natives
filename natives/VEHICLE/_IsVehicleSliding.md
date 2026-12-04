@@ -1,7 +1,7 @@
 ---
 ns: VEHICLE
 aliases: ["IS_VEHICLE_SPRAYABLE", "_IS_VEHICLE_SNAGGED"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _IS_VEHICLE_SLIDING
 
@@ -22,10 +22,6 @@ BOOL _IS_VEHICLE_SLIDING(Vehicle p0);
  "calls": 6,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "VEHICLE::_IS_VEHICLE_SLIDING",
- "estimate_confidence": "low",
- "estimate_evidence": "Gate 140203f50 (as 0xE8C4) then physics component 1450bb780 vector from 144e409c0 (shared with _IS_VEHICLE_GOING_BACKWARDS) with squared length >= 1.0; scripts treat it as a failure state beside 0xF6EE/0xE8C4.",
- "scripthook_vi_guess": "IS_VEHICLE_SPRAYABLE",
- "scripthook_vi_confidence": "inferred-medium"
+ "evidence": "0x04A8A840->0x04aa6e30: gates on 0x140203f50 (+0x398!=0, shared with _IS_VEHICLE_ROLLED_OVER) then physics comp 0x1450bb780 rel-velocity (0x144e409c0) sq >=1.0; scripts check crash/ram loss of control. Not IS_VEHICLE_SPRAYABLE; window IS_VEHICLE_SIREN_ON..IS_VEHICLE_STOLEN."
 }
 ```

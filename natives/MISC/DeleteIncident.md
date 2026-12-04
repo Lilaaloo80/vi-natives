@@ -18,6 +18,7 @@ void DELETE_INCIDENT(int p0);
  "rva": "0x03E83AB0",
  "calls": 17,
  "arg_cells": 1,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x5CFD0F0D6AAE0AEE (DELETE_INCIDENT)"
 }
 ```

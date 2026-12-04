@@ -1,6 +1,6 @@
 ---
 ns: AUDIO
-confidence: rage.tools listing
+confidence: rage.tools hash-proven
 ---
 ## IS_MISSION_NEWS_STORY_UNLOCKED
 
@@ -20,6 +20,7 @@ BOOL IS_MISSION_NEWS_STORY_UNLOCKED(int p0);
  "rva": "0x04BF5920",
  "calls": 2,
  "arg_cells": 1,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x66E49BF55B4B1874 (IS_MISSION_NEWS_STORY_UNLOCKED)"
 }
 ```

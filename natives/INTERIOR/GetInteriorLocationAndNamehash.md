@@ -20,6 +20,7 @@ void GET_INTERIOR_LOCATION_AND_NAMEHASH(Interior p0, Vector3* p1, Hash* p2);
  "rva": "0x03E85EB0",
  "calls": 3,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x8451E87D3C2B0286 (GET_INTERIOR_LOCATION_AND_NAMEHASH)"
 }
 ```

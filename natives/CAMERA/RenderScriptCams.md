@@ -23,6 +23,7 @@ void RENDER_SCRIPT_CAMS(BOOL p0, BOOL p1, int p2, BOOL p3, BOOL p4, int p5);
  "rva": "0x03CD5EE0",
  "calls": 394,
  "arg_cells": 6,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x33281167E4942E4F (RENDER_SCRIPT_CAMS)"
 }
 ```

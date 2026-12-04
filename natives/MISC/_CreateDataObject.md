@@ -18,8 +18,6 @@ Any _CREATE_DATA_OBJECT();
  "calls": 89,
  "arg_cells": 0,
  "return_cells": 1,
- "estimate": "MISC::_CREATE_DATA_OBJECT",
- "estimate_confidence": "low",
- "estimate_evidence": "Zero-arg factory: 141cbd830 instantiates script type 0x8D9FCAE49342FD98 (pool 0x148012b80, size 0x58, several array members). 89 sites store it and set Method_5(index,1) flags; class not identified."
+ "evidence": "LOW: 0-arg factory of class 0x8D9FCAE49342FD98 (0x58 bytes); none of its 13 method hashes decode; 89 sites call Method_5(idx,1) at scene start and (idx,0) at cleanup. Kept generic noun."
 }
 ```

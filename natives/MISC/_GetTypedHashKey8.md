@@ -22,8 +22,6 @@ int _GET_TYPED_HASH_KEY_8(const char* p0);
  "calls": 3,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "MISC::_GET_TYPED_HASH_KEY_8",
- "estimate_confidence": "low",
- "estimate_evidence": "Hashes the string with hash function slot 8 (32-bit result) via the engine hash table; native.cs wraps it as a typed-hash constructor. Slot 8's namespace is unknown."
+ "evidence": "LOW: 32-bit typed-hash function, namespace slot 8 (table 1499fed18); native.cs wraps it as a typed-hash constructor. Slot noun unknown; slot-numbered like _GET_TYPED_HASH_KEY_2/_7, sorts before _GET_VEHICLE_FROM_INDEXED_ITEM."
 }
 ```

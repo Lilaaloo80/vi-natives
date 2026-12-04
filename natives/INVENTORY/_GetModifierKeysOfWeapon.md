@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x63D7BB8E3FF9C42E
-BOOL _GET_MODIFIER_KEYS_OF_WEAPON(int p0, Any p1, Any* p2);
+BOOL _GET_MODIFIER_KEYS_OF_WEAPON(int p0, Any* p1, Any* p2);
 ```
 
 ## Parameters
@@ -23,8 +23,6 @@ BOOL _GET_MODIFIER_KEYS_OF_WEAPON(int p0, Any p1, Any* p2);
  "calls": 3,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "INVENTORY::_GET_MODIFIER_KEYS_OF_WEAPON",
- "estimate_confidence": "low",
- "estimate_evidence": "(inventory id from _INVENTORY_GET_INVENTORY_ID_FROM_PED, &guid of current ped weapon, &int[]) -> weapon table DAT_14a922bd8, guid instance lookup, 142ee4170 lists hashes into the array; true when found; noun guessed"
+ "evidence": "LOW: (inventory id, &guid from _GET_CURRENT_PED_WEAPON_GUID, &int[]): inventory 14a922bd8 lookup, guid instance, 142ee4170 lists its modifier keys into the array; true when found. Inventory twin of 0xA090; sorts after it."
 }
 ```

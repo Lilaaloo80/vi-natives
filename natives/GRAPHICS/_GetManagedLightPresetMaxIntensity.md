@@ -1,7 +1,7 @@
 ---
 ns: GRAPHICS
 aliases: ["_GET_LIGHT_PRESET_MAX_INTENSITY"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _GET_MANAGED_LIGHT_PRESET_MAX_INTENSITY
 
@@ -22,8 +22,6 @@ float _GET_MANAGED_LIGHT_PRESET_MAX_INTENSITY(int p0);
  "calls": 7,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "GRAPHICS::_GET_MANAGED_LIGHT_PRESET_MAX_INTENSITY",
- "estimate_confidence": "low",
- "estimate_evidence": "preset entry +0x2B0 float; gamemodes uses it as the upper bound of the easing lerp whose result goes to _SET_LIGHT_INTENSITY"
+ "evidence": "Preset entry float +0x2B0; gamemodes uses it as the upper bound of the easing lerp that feeds _SET_LIGHT_INTENSITY. Sorts INTENSITY_CURVE < x < TEXTURE_DICT in the GetManagedLightPreset* run."
 }
 ```

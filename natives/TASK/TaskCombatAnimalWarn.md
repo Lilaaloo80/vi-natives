@@ -20,6 +20,7 @@ void TASK_COMBAT_ANIMAL_WARN(Ped p0, Ped p1, int p2);
  "rva": "0x044C4800",
  "calls": 3,
  "arg_cells": 5,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xF960F3D57B660E96 (TASK_COMBAT_ANIMAL_WARN)"
 }
 ```

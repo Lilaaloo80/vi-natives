@@ -18,6 +18,7 @@ void VEHICLE_WAYPOINT_PLAYBACK_USE_DEFAULT_SPEED(Vehicle p0);
  "rva": "0x04A970C0",
  "calls": 33,
  "arg_cells": 2,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x5CEB25A7D2848963 (VEHICLE_WAYPOINT_PLAYBACK_USE_DEFAULT_SPEED)"
 }
 ```

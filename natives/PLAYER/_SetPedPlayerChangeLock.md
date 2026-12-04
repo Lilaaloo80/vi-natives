@@ -20,8 +20,6 @@ void _SET_PED_PLAYER_CHANGE_LOCK(BOOL p0);
  "calls": 1,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "PLAYER::_SET_PED_PLAYER_CHANGE_LOCK",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_1444eda90: player singleton (shared with _CHANGE_PLAYER_TO_PED) byte +0xd0 = bool; one call in hangoutpartnerfreeroamintro after placing the partner ped; meaning a guess, named to keep local order"
+ "evidence": "LOW: writes bool to byte +0xD0 of the player singleton that _CHANGE_PLAYER_TO_PED uses; one call in hangoutpartnerfreeroamintro after placing the partner ped. Sorts _SET_PED_ITEM_INTERACTION_OVERRIDE < x < _SET_PED_SIDE_AIM_DIRECTION."
 }
 ```

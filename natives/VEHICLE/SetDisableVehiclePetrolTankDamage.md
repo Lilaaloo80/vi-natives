@@ -19,6 +19,7 @@ void SET_DISABLE_VEHICLE_PETROL_TANK_DAMAGE(Vehicle p0, BOOL p1);
  "rva": "0x04A808D0",
  "calls": 39,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x5795FBE7A2001C14 (SET_DISABLE_VEHICLE_PETROL_TANK_DAMAGE)"
 }
 ```

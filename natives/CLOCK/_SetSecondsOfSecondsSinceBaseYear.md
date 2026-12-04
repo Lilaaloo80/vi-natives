@@ -1,6 +1,6 @@
 ---
 ns: CLOCK
-confidence: rage.tools exe-behaviour
+confidence: rage.tools iter1-high
 ---
 ## _SET_SECONDS_OF_SECONDS_SINCE_BASE_YEAR
 
@@ -20,6 +20,6 @@ void _SET_SECONDS_OF_SECONDS_SINCE_BASE_YEAR(Any* p0, int p1);
  "calls": 7,
  "arg_cells": 2,
  "return_cells": 0,
- "evidence": "(int* seconds, int s): 0x145dad1a0 splits (0x1451acfb0), rewrites the time with 0x144ebb720(&h, h +0x10, m +0x14, s = arg, 0), re-encodes from 1970 (0x145351dc0, 0x7b2); same family as _SET_MINUTES_OF_SECONDS_SINCE_BASE_YEAR"
+ "evidence": "0x03CD8910->0x145dad1a0 splits timestamp, sets seconds via SharedBy8_SetClockTime(&t,h,m,sec,0) and re-encodes from 1970 (0x7b2); paired with _SET_HOURS/_MINUTES/_MONTH/_YEAR_OF_SECONDS_SINCE_BASE_YEAR. Proves win_hi SET_PED_WALLA_DENSITY (0x03CD8960) is a C++ bump."
 }
 ```

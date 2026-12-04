@@ -1,7 +1,7 @@
 ---
 ns: SCRIPT
 aliases: ["_RECORD_SCRIPT_HANDLE_VALUE"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _RECORD_SCRIPT_INSTANCE_OUTCOME
 
@@ -21,8 +21,6 @@ void _RECORD_SCRIPT_INSTANCE_OUTCOME(int p0, int p1);
  "calls": 10,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "SCRIPT::_RECORD_SCRIPT_INSTANCE_OUTCOME",
- "estimate_confidence": "low",
- "estimate_evidence": "Resolves an instance handle in pool DAT_14a922ec8, gets its guid, then the same outcome logic as 0x0E08 (codes 12/13/14 bump counters); gamemodes calls it with 12/13 on events."
+ "evidence": "Instance handle in pool 0x14a922ec8 -> its guid -> same outcome path as 0x0E08 (12/13/14 counters, 142b26fe0 outcome table and cooldowns); gamemodes passes 13/12 on events. SCRIPT_INSTANCE as _REFRESH_SCRIPT_INSTANCE_TIMER."
 }
 ```

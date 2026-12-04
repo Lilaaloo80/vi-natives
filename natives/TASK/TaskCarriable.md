@@ -22,6 +22,7 @@ void TASK_CARRIABLE(Entity p0, Hash p1, Ped p2, Hash p3, int p4);
  "rva": "0x044C45B0",
  "calls": 530,
  "arg_cells": 7,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xF0B4F759F35CC7F5 (TASK_CARRIABLE)"
 }
 ```

@@ -26,6 +26,7 @@ void TASK_VEHICLE_DRIVE_TO_COORD(Ped p0, Vehicle p1, Vector3 p2, float p3, int p
  "rva": "0x044C9120",
  "calls": 24,
  "arg_cells": 12,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xE2A2AA2F659D77A7 (TASK_VEHICLE_DRIVE_TO_COORD)"
 }
 ```

@@ -1,6 +1,6 @@
 ---
 ns: MISC
-confidence: rage.tools context+layout+scripthook-vi
+confidence: rage.tools hash-proven
 ---
 ## GET_PROJECTILE_OF_PROJECTILE_TYPE_WITHIN_DISTANCE
 
@@ -26,6 +26,7 @@ BOOL GET_PROJECTILE_OF_PROJECTILE_TYPE_WITHIN_DISTANCE(Ped p0, Hash p1, float p2
  "rva": "0x03E86F10",
  "calls": 5,
  "arg_cells": 8,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x9578986A6105A6AD (GET_PROJECTILE_OF_PROJECTILE_TYPE_WITHIN_DISTANCE)"
 }
 ```

@@ -1,6 +1,6 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _TRY_GET_LOCATION_TRAIT_AT_INDEX
 
@@ -23,8 +23,6 @@ BOOL _TRY_GET_LOCATION_TRAIT_AT_INDEX(int p0, int p1, Any* p2);
  "calls": 1,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "MISC::_TRY_GET_LOCATION_TRAIT_AT_INDEX",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_14450dc20: FUN_142b31d00(store DAT_149e25720, &tmp, id) copies an int array; out = tmp[index] when 0<=index<count, then frees tmp; scripts loop i < 0x62AE(id)."
+ "evidence": "Copies the location's int array (142b31d00 on *0x149e25720), out = arr[index] when 0<=index<count, frees the copy; shared.cs loops i < _GET_NUM_LOCATION_TRAITS(id) (0x62AE) and adds each value. TemplatE<x<Value sort holds."
 }
 ```

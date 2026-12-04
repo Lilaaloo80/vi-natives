@@ -22,8 +22,6 @@ BOOL _IS_PED_RUNNING_ITEM_USE_TASK(Ped p0, BOOL p1);
  "calls": 3,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "TASK::_IS_PED_RUNNING_ITEM_USE_TASK",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_1444f4010: task 0x1C3 in tree +0x650 (or +0x658 when the bool is set), else the ped item interaction with +0x770 == 0xB and FUN_1412a8910 true; story treats it as already done"
+ "evidence": "LOW: task 0x1C3 in tree +0x650 (or +0x658 when the bool is set), else item-interaction task with mode +0x770 == 0xB passing 1412a8910; story treats true as done. Task noun a guess. _IS_PED_RIDING_ON_VEHICLE < x < IS_PED_RUNNING_TASK_ITEM_INTERACTION"
 }
 ```

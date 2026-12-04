@@ -21,6 +21,7 @@ void TASK_WANDER_AND_CONVERSE_WITH_PED(Ped p0, Ped p1, BOOL p2, BOOL p3);
  "rva": "0x044CA590",
  "calls": 5,
  "arg_cells": 6,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x8AC76D1408731732 (TASK_WANDER_AND_CONVERSE_WITH_PED)"
 }
 ```

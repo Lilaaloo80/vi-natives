@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x2A61DAEA1893CA35
-BOOL _GET_ALL_VALUES_FOR_PLAYER_CHARACTER_CATEGORY(int p0, int p1, Any* p2);
+BOOL _GET_ALL_VALUES_FOR_PLAYER_CHARACTER_CATEGORY(Hash p0, Hash p1, Any* p2);
 ```
 
 ## Parameters
@@ -24,8 +24,6 @@ BOOL _GET_ALL_VALUES_FOR_PLAYER_CHARACTER_CATEGORY(int p0, int p1, Any* p2);
  "calls": 4,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "MISC::_GET_ALL_VALUES_FOR_PLAYER_CHARACTER_CATEGORY",
- "estimate_confidence": "low",
- "estimate_evidence": "(character hash e.g. player_lucia, category hash 0x487504D8/0x26958CF0, &HashString[]) -> bool; binary-searches the player-character table 14ab569c8 by character then category and copies up to 31 hashes into the array."
+ "evidence": "LOW: table 14ab569c8 keyed by game mode (14aae3b70, as _GET_CURRENT_GAME_MODE_PLAYER_CHARACTERS), variant, character; copies up to 31 hashes whose category matches; scripts pass Hash(\"player_lucia\"),0x487504D8,&HashString[]. Noun 'values' unproven."
 }
 ```

@@ -19,8 +19,6 @@ void _SET_WANTED_RESPONSE_MODE(int p0);
  "calls": 4,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "LAW::_SET_WANTED_RESPONSE_MODE",
- "estimate_confidence": "low",
- "estimate_evidence": "(int 0..6): 0x143cdc730 stores it in global 0x148efe7d8, read only by a law entity test using the ped law component; shared.cs sets 3/4 per state and caches the last value."
+ "evidence": "LOW: stores int into global 0x148efe7d8. shared.cs incident state machine sets 3/4/5 by player distance from the incident (0..6 elsewhere) and caches the last value. Sorts before _SET_WORLD_HASH_REMAP; noun guessed."
 }
 ```

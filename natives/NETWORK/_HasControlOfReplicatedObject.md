@@ -1,12 +1,12 @@
 ---
 ns: NETWORK
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-stub
 ---
 ## _HAS_CONTROL_OF_REPLICATED_OBJECT
 
 ```c
 // 0x3B2296A3689A826F
-int _HAS_CONTROL_OF_REPLICATED_OBJECT(Any p0);
+BOOL _HAS_CONTROL_OF_REPLICATED_OBJECT(Any p0);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ int _HAS_CONTROL_OF_REPLICATED_OBJECT(Any p0);
  "calls": 20,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "NETWORK::_HAS_CONTROL_OF_REPLICATED_OBJECT",
- "estimate_confidence": "low",
- "estimate_evidence": "Stub: always returns 1, argument unused; scripts check it together with 0x92C3 and 0x217B on the same script object before replication_barrier writes."
+ "evidence": "Stub: always returns 1, argument unused; scripts test it with 0x217B and 0x92C3 on the same replicated object before replication_barrier writes. Sorts before HAS_OBJECT_BEEN_BROKEN."
 }
 ```

@@ -1,12 +1,12 @@
 ---
 ns: ENTITY
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _GET_INTERACTION_POINT_COORDS
 
 ```c
 // 0x29903C7A0C637A32
-BOOL _GET_INTERACTION_POINT_COORDS(Entity p0, int p1, Any* p2, Any* p3, Any* p4);
+BOOL _GET_INTERACTION_POINT_COORDS(Entity p0, Hash p1, Any* p2, Any* p3, Any* p4);
 ```
 
 ## Parameters
@@ -25,8 +25,6 @@ BOOL _GET_INTERACTION_POINT_COORDS(Entity p0, int p1, Any* p2, Any* p3, Any* p4)
  "calls": 5,
  "arg_cells": 6,
  "return_cells": 1,
- "estimate": "ENTITY::_GET_INTERACTION_POINT_COORDS",
- "estimate_confidence": "low",
- "estimate_evidence": "143c2f2d0: archetype extension (vfunc +0x120, slot 0x14a95df40), hash table of points keyed by pointHash; writes two vectors and a bool. shared.cs calls it right after 0x9076 with the same entity and hash."
+ "evidence": "Same archetype point table as _GET_INTERACTION_POINT_TRANSFORM: point type!=8/9 writes vec +0x40 and NaN second vec, else computes both (14003a520), bool=type 8/9. shared.cs calls it right after TRANSFORM. Sorts before it."
 }
 ```

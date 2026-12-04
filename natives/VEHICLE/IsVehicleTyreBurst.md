@@ -22,8 +22,6 @@ BOOL IS_VEHICLE_TYRE_BURST(Vehicle p0, int p1, BOOL p2);
  "rva": "0x04A8AAF0",
  "calls": 42,
  "arg_cells": 4,
- "return_cells": 1,
- "scripthook_vi_guess": "IS_VEHICLE_TYRE_BURST",
- "scripthook_vi_confidence": "inferred-medium"
+ "return_cells": 1
 }
 ```

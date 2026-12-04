@@ -21,10 +21,6 @@ void _SET_VEHICLE_AI_CAN_USE_SIREN(Vehicle p0, BOOL p1);
  "calls": 51,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "VEHICLE::_SET_VEHICLE_AI_CAN_USE_SIREN",
- "estimate_confidence": "low",
- "estimate_evidence": "(vehicle, bool): vehicle flags component 0x30011 +0x10 bit0, notify 0, then posts an on/off event (1402e5b80); set 1 on armoured/police vehicles with engine on and SET_VEHICLE_INFLUENCES_WANTED_LEVEL; modpapi ACT_AS_IF_HAS_SIREN_ON sorts outside window",
- "scripthook_vi_guess": "SET_VEHICLE_ACT_AS_IF_HAS_SIREN_ON",
- "scripthook_vi_confidence": "inferred-medium"
+ "evidence": "LOW: vehicle behaviour flag 0 (AI comp +0x10 bit0, notify 0) then posts an on/off event; set 1 on police/armoured vehicles with SET_VEHICLE_INFLUENCES_WANTED_LEVEL and _SET_EMERGENCY_VEHICLE_SIREN_STATE. Window after SET_VEHICLE_AI_CAN_USE_EXCLUSIVE_SEATS."
 }
 ```

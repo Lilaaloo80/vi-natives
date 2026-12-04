@@ -22,6 +22,7 @@ BOOL GET_MAX_AMMO(Ped p0, int* p1, Hash p2);
  "rva": "0x04A842E0",
  "calls": 18,
  "arg_cells": 4,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xDC16122C7A20C933 (GET_MAX_AMMO)"
 }
 ```

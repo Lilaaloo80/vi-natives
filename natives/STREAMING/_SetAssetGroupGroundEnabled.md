@@ -20,8 +20,6 @@ void _SET_ASSET_GROUP_GROUND_ENABLED(BOOL p0);
  "calls": 2,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "STREAMING::_SET_ASSET_GROUP_GROUND_ENABLED",
- "estimate_confidence": "low",
- "estimate_evidence": "Same toggle as 0x576D on group 1478b27e8 (hash 0x3E48D700) via 140cacaf0; gamemodes drives it from mask bit 4 next to 0x576D; the three groups are created together in 141e3d620; group noun guessed"
+ "evidence": "LOW: same toggle for requester [1478b27e8], tag 0x3E48D700; gamemodes drives it from mask bit 4 beside the bit-2 gameplay toggle."
 }
 ```

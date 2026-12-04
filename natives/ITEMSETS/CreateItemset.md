@@ -32,6 +32,7 @@ Handle of the new itemset, to pass to the other ITEMSETS natives.
  "rva": "0x03E83890",
  "calls": 866,
  "arg_cells": 1,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xA1AF16083320065A (CREATE_ITEMSET)"
 }
 ```

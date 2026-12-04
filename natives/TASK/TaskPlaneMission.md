@@ -29,6 +29,7 @@ void TASK_PLANE_MISSION(Ped p0, Vehicle p1, Vehicle p2, Ped p3, Vector3 p4, int 
  "rva": "0x044C7920",
  "calls": 9,
  "arg_cells": 19,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x23703CD154E83B88 (TASK_PLANE_MISSION)"
 }
 ```

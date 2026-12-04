@@ -22,6 +22,7 @@ void BRING_VEHICLE_TO_HALT(Vehicle p0, float p1, int p2, BOOL p3, BOOL p4);
  "rva": "0x04A7F340",
  "calls": 1,
  "arg_cells": 6,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x260BE8F09E326A20 (BRING_VEHICLE_TO_HALT)"
 }
 ```

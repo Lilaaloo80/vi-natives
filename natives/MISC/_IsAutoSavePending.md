@@ -1,6 +1,6 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _IS_AUTO_SAVE_PENDING
 
@@ -18,8 +18,6 @@ BOOL _IS_AUTO_SAVE_PENDING();
  "calls": 2,
  "arg_cells": 0,
  "return_cells": 1,
- "estimate": "MISC::_IS_AUTO_SAVE_PENDING",
- "estimate_confidence": "low",
- "estimate_evidence": "()->bool: savegame state 149df77c4 == 7, else an operation of type 0x12 queued in the same ring as 0F62; shared refuses to save while true; meaning of state 7 unknown"
+ "evidence": "0x0445F840->0x04482e20 returns true if savegame state 0x149df77c4==7 or 24-slot ring 0x1478ccca0 holds op kind 0x12 (cf. _IS_AUTOSAVE_QUEUED op 0x10, _IS_SAVE_IN_PROGRESS state 6). shared.cs:788964 gates save resets; op 0x12 unproved as GTA5 IS_AUTO_SAVE_IN_PROGRESS."
 }
 ```

@@ -1,7 +1,7 @@
 ---
 ns: MISC
 aliases: ["REPLAY_SYSTEM_HAS_REQUESTED_A_SCRIPT_CLEANUP"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _REQUEST_AUTO_SAVE
 
@@ -19,8 +19,6 @@ BOOL _REQUEST_AUTO_SAVE();
  "calls": 2,
  "arg_cells": 0,
  "return_cells": 1,
- "estimate": "MISC::_REQUEST_AUTO_SAVE",
- "estimate_confidence": "low",
- "estimate_evidence": "Unless flag 149df77c0 is set or operation 1478b2688 is already queued, resets it and pushes it into the 24-slot savegame operation ring; returns whether queued; shared.cs Task<bool> method"
+ "evidence": "Unless flag 149df77c0 set or op 1478b2688 already queued, resets the op and pushes it on the 24-slot savegame ring 1478ccca0 (as _REQUEST_SAVE with op 2680); returns queued. shared.cs Task<bool> method. AUTO_SAVE spelling as GTA V DO_AUTO_SAVE."
 }
 ```

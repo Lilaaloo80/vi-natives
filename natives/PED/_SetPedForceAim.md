@@ -20,8 +20,6 @@ void _SET_PED_FORCE_AIM(Ped p0, BOOL p1);
  "calls": 10,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "PED::_SET_PED_FORCE_AIM",
- "estimate_confidence": "low",
- "estimate_evidence": "(ped,bool): FUN_144be1260 writes bit 9 of +0x174 in the motion component (FUN_144d9f7c0); scripts set 1 after HIDE_PED_WEAPON_FOR_SCRIPTED_CUTSCENE(0)/SET_PLAYER_FORCED_AIM and before TASK_COMBAT_PED/TASK_COMBAT_HATED_TARGETS."
+ "evidence": "LOW: writes bit 9 of +0x174 in ped component 0x2C; scripts set 1 with HIDE_PED_WEAPON_FOR_SCRIPTED_CUTSCENE(false)/SET_PLAYER_FORCED_AIM and before TASK_COMBAT_HATED_TARGETS; window SetPedFlee..SetPedGameplayFlag"
 }
 ```

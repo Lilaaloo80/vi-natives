@@ -1,12 +1,12 @@
 ---
 ns: LAW
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _FORGET_PED_MEMORY_OF_ENTITY
 
 ```c
 // 0x308436E3C5EA8917
-void _FORGET_PED_MEMORY_OF_ENTITY(Entity p0, Entity p1);
+void _FORGET_PED_MEMORY_OF_ENTITY(Ped p0, Entity p1);
 ```
 
 ## Parameters
@@ -20,8 +20,6 @@ void _FORGET_PED_MEMORY_OF_ENTITY(Entity p0, Entity p1);
  "calls": 4,
  "arg_cells": 4,
  "return_cells": 0,
- "estimate": "LAW::_FORGET_PED_MEMORY_OF_ENTITY",
- "estimate_confidence": "low",
- "estimate_evidence": "Resolves two peds, takes the first ped's ECS component and walks its 0x180-byte memory records, clearing those about the second. robberbankjob calls it for every witness 920E collects with the player; another script on the perschar ped when wanted level is 0."
+ "evidence": "Walks the first ped's 0x180-byte memory records and clears those about the second entity; if none remain it resets crime-report state (callee shared with _MAKE_PED_REPORT_CRIME). robberbankjob calls it per witness with the player."
 }
 ```

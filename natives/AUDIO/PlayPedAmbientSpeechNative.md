@@ -1,6 +1,6 @@
 ---
 ns: AUDIO
-confidence: rage.tools listing
+confidence: rage.tools hash-proven
 ---
 ## PLAY_PED_AMBIENT_SPEECH_NATIVE
 
@@ -21,6 +21,7 @@ BOOL PLAY_PED_AMBIENT_SPEECH_NATIVE(Ped p0, Any* p1);
  "rva": "0x04BF3050",
  "calls": 1169,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x8E04FEDD28D42462 (PLAY_PED_AMBIENT_SPEECH_NATIVE)"
 }
 ```

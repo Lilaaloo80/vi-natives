@@ -1,13 +1,13 @@
 ---
 ns: ITEMDATABASE
 aliases: ["_GET_MODIFIER_LIST"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _GET_MODIFIER_TAGS
 
 ```c
 // 0x505F442D9B201ACE
-BOOL _GET_MODIFIER_TAGS(int p0, Any* p1);
+BOOL _GET_MODIFIER_TAGS(Hash p0, Any* p1);
 ```
 
 ## Parameters
@@ -23,8 +23,6 @@ BOOL _GET_MODIFIER_TAGS(int p0, Any* p1);
  "calls": 2,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "ITEMDATABASE::_GET_MODIFIER_TAGS",
- "estimate_confidence": "low",
- "estimate_evidence": "same table DAT_14a922f40 as 0x8C34ACCDBCC0A7F5, fills the script array from the record's +0x30 list; scripts call it alongside 0x8C34 on vehicle item lists; noun guessed"
+ "evidence": "Same table 14a922f40 as 0x8C34; copies the record's +0x30 list, the list 0x5E72 matches against its tag filter and model-tag natives share. Window GetModifierKeysOfWeapon<x<GetMudLevel. Called with 0x8C34 on mod kit items."
 }
 ```

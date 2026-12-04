@@ -21,6 +21,7 @@ BOOL BLIP_ADD_MODIFIER(Blip p0, Hash p1);
  "rva": "0x044BC2F0",
  "calls": 432,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x662D364ABF16DE2F (BLIP_ADD_MODIFIER)"
 }
 ```

@@ -19,6 +19,7 @@ void SET_PED_MAX_TIME_IN_WATER(Ped p0, float p1);
  "rva": "0x04BD99C0",
  "calls": 10,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x43C851690662113D (SET_PED_MAX_TIME_IN_WATER)"
 }
 ```

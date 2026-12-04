@@ -21,8 +21,6 @@ void _SET_DISABLE_PED_GROUP_FORMATION(Ped p0, BOOL p1);
  "calls": 2,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "PED::_SET_DISABLE_PED_GROUP_FORMATION",
- "estimate_confidence": "low",
- "estimate_evidence": "Sets bit0 of +0x10 in the group-member component (slot 0x23), the sibling of 0x5191's bit1; coastguardsnifferdog calls it with 1 right after SET_PED_AS_GROUP_LEADER/MEMBER."
+ "evidence": "LOW: sets bit0 of +0x10 in the ped's group-member component (slot 0x23); _SET_DISABLE_PED_GROUP_FOLLOW writes bit1 of the same word; sniffer-dog script sets 1 right after SET_PED_AS_GROUP_LEADER/MEMBER; sorts after ..._FOLLOW"
 }
 ```

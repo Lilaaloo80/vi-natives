@@ -21,6 +21,7 @@ BOOL GET_PED_LAST_DAMAGE_BONE(Ped p0, int* p1);
  "rva": "0x04BDCFE0",
  "calls": 2,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xD75960F6BD9EA49C (GET_PED_LAST_DAMAGE_BONE)"
 }
 ```

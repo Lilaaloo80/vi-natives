@@ -20,8 +20,6 @@ void _SET_MISSION_HUD_ITEM_PULSE(BOOL p0);
  "calls": 3,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "HUD::_SET_MISSION_HUD_ITEM_PULSE",
- "estimate_confidence": "low",
- "estimate_evidence": "(bool) -> 1444cf460 -> 142396110 mission HUD model byte +0x188 (binding +0x18); bankheist clears a struct byte and passes it right before setting the 0x2393 meter to 1.0. Meaning guessed."
+ "evidence": "LOW: gated mission HUD model byte +0x190 with notify; bankheistfinale clears model f_8 and passes it when the loot meter completes, right before _SET_MISSION_HUD_ITEM_METER_PROGRESS(1.0). Meaning guessed; order METER_PROGRESS < x < ITEM_STATE."
 }
 ```

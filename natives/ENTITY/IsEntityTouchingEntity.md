@@ -21,6 +21,7 @@ BOOL IS_ENTITY_TOUCHING_ENTITY(Entity p0, Entity p1);
  "rva": "0x03C0E5A0",
  "calls": 285,
  "arg_cells": 4,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x9A2304A64C3C8423 (IS_ENTITY_TOUCHING_ENTITY)"
 }
 ```

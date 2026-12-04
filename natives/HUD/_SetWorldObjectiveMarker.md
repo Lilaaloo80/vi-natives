@@ -1,13 +1,13 @@
 ---
 ns: HUD
 aliases: ["_SET_VOICE_POSITION_OVERRIDE"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _SET_WORLD_OBJECTIVE_MARKER
 
 ```c
 // 0x77105413AE30A73F
-void _SET_WORLD_OBJECTIVE_MARKER(int p0, int p1, int p2, Vector3 p3);
+void _SET_WORLD_OBJECTIVE_MARKER(Hash p0, Hash p1, Hash p2, Vector3 p3);
 ```
 
 ## Parameters
@@ -23,8 +23,6 @@ void _SET_WORLD_OBJECTIVE_MARKER(int p0, int p1, int p2, Vector3 p3);
  "calls": 4,
  "arg_cells": 5,
  "return_cells": 0,
- "estimate": "HUD::_SET_WORLD_OBJECTIVE_MARKER",
- "estimate_confidence": "low",
- "estimate_evidence": "(hash, hash, hash, coords): 144341c60 frees and recreates the singletons DAT_14aa553a0/98/90 from a hash lookup (142f6a010) plus the position; scripts call it beside UILOG_SET_CACHED_OBJECTIVE with a fixed position; operation guessed"
+ "evidence": "frees and recreates singletons 14aa553a0/98/90 from a hash lookup and the position, using blip_style_objective and script_objective; clubmeet calls it with fixed coords beside UILOG objectives. Window after _SET_USE_NULL_CONV_PED_FOR_VOICE"
 }
 ```

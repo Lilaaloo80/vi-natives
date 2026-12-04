@@ -25,8 +25,6 @@ void _ROBBERY_SET_LOCATION_STATE(Hash p0, int p1, int p2, int p3, int p4, BOOL p
  "calls": 17,
  "arg_cells": 6,
  "return_cells": 0,
- "estimate": "MISC::_ROBBERY_SET_LOCATION_STATE",
- "estimate_confidence": "low",
- "estimate_evidence": "Looks a location hash up in table 149e25070, needs state 3, sets properties 0x13/9/10/11 and recomputes property 7 from a bank module (0x3A15DB98); robberbankjob and motelmontage pass store location hashes (convenience_tw*) with (1,0,0,0,0)"
+ "evidence": "LOW: content location in state 3: sets bits 0x13/9/10/11 of +0x10, recomputes bit 7 from robbery-site counts (14ab76980, bank 0x3A15DB98) and notifies; robber scripts pass store hashes,1,0,0,0,0. _REVOKE_TAG_ENTRY_FOR_PLAYER<x<_ROPE_*."
 }
 ```

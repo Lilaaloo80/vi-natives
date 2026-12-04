@@ -21,6 +21,7 @@ BOOL IS_VEHICLE_MODEL(Vehicle p0, Hash p1);
  "rva": "0x04A8A2F0",
  "calls": 11,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x0045A54EC7A22455 (IS_VEHICLE_MODEL)"
 }
 ```

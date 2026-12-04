@@ -32,6 +32,7 @@ print(('Seconds on the in-game clock: %d'):format(seconds))
  "rva": "0x03CD0F00",
  "calls": 192,
  "arg_cells": 0,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xB6101ABE62B5F080 (GET_CLOCK_SECONDS)"
 }
 ```

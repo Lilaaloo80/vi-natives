@@ -22,8 +22,6 @@ Any _GET_LEGACY_STRING_HASH(const char* p0);
  "calls": 3,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "MISC::_GET_LEGACY_STRING_HASH",
- "estimate_confidence": "low",
- "estimate_evidence": "Script string chars passed to the GET_HASH_KEY-family helper with mode 0, 64-bit result; only native.cs wrappers converting a non-empty string (else 0L). Same shape as 0x953E (mode 6). Noun is a placeholder forced by the sort window."
+ "evidence": "LOW: script string -> GET_HASH_KEY-family 64-bit hasher with namespace 0; 32-bit sibling _GET_LEGACY_STRING_ID follows. Only native.cs wrappers (non-empty else 0L). Noun is a placeholder fitted to GET_KEY_FOR_ENTITY_IN_ROOM..GET_LENGTH_OF_LITERAL_STRING."
 }
 ```

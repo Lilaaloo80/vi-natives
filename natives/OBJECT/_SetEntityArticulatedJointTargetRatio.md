@@ -1,7 +1,7 @@
 ---
 ns: OBJECT
 aliases: ["_SET_ENTITY_ARTICULATED_JOINT_TARGET"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _SET_ENTITY_ARTICULATED_JOINT_TARGET_RATIO
 
@@ -22,8 +22,6 @@ void _SET_ENTITY_ARTICULATED_JOINT_TARGET_RATIO(Entity p0, int p1, float p2);
  "calls": 69,
  "arg_cells": 4,
  "return_cells": 0,
- "estimate": "OBJECT::_SET_ENTITY_ARTICULATED_JOINT_TARGET_RATIO",
- "estimate_confidence": "low",
- "estimate_evidence": "(entity,joint,float) -> FUN_144512550: same joint checks as 0x4EC4, FUN_140b38ae0(e,joint,value,1) sets the drive target; scripts pass the same value as SET_DRIVE_ARTICULATED_JOINT's target just before it; sorts after that name"
+ "evidence": "(entity, joint, float): same joint checks as the drive setters, sets the joint target via 140b38ae0(e,joint,v,1) and queues a pose update (list 1491f9150 shared with _SNAP_OBJECT_JOINT_TO_RATIO); scripts pass _GET_STATE_OF_OBJECT_JOINT values."
 }
 ```

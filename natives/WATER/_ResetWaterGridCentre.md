@@ -1,7 +1,7 @@
 ---
 ns: WATER
 aliases: ["_RESET_WATER_SIMULATION_FOCUS"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _RESET_WATER_GRID_CENTRE
 
@@ -17,8 +17,6 @@ void _RESET_WATER_GRID_CENTRE();
  "calls": 2,
  "arg_cells": 0,
  "return_cells": 0,
- "estimate": "WATER::_RESET_WATER_GRID_CENTRE",
- "estimate_confidence": "low",
- "estimate_evidence": "() sets 146dc9b90 = 1 and 14a4bc000 = 0: the focus mode 140844af0 reads (1 follows the gameplay camera, 2 an entity set by 0x0FFFD096); called beside _CLEAR_WATER_EFFECT_AREAS at cleanup"
+ "evidence": "(): sets the grid-centre mode global to 1 (follow the gameplay camera) and clears the entity global; siblings 0x0FFFC (_SET_WATER_GRID_CENTRE_COORDS, mode 4) and 0x0FFFD (_SET_WATER_GRID_CENTRE_ENTITY, mode 2). Called beside _CLEAR_WATER_EFFECT_AREAS."
 }
 ```

@@ -17,6 +17,7 @@ int GET_STATUS_OF_TAKE_HIGH_QUALITY_PHOTO();
  "rva": "0x03C0C860",
  "calls": 5,
  "arg_cells": 0,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x4A3DA74C3CCB1725 (GET_STATUS_OF_TAKE_HIGH_QUALITY_PHOTO)"
 }
 ```

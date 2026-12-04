@@ -1,6 +1,6 @@
 ---
 ns: TASK
-confidence: rage.tools listing
+confidence: rage.tools hash-proven
 ---
 ## TASK_VEHICLE_DRIVE_STRAIGHT_TO_POINT
 
@@ -24,6 +24,7 @@ void TASK_VEHICLE_DRIVE_STRAIGHT_TO_POINT(Ped p0, Vehicle p1, Vector3 p2, float 
  "rva": "0x044C9390",
  "calls": 94,
  "arg_cells": 10,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x089FF2FB965F0A29 (TASK_VEHICLE_DRIVE_STRAIGHT_TO_POINT)"
 }
 ```

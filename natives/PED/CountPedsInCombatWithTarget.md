@@ -21,6 +21,7 @@ int COUNT_PEDS_IN_COMBAT_WITH_TARGET(Ped p0, Hash p1);
  "rva": "0x03CCFA70",
  "calls": 113,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x5407B7288D0478B7 (COUNT_PEDS_IN_COMBAT_WITH_TARGET)"
 }
 ```

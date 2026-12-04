@@ -36,6 +36,7 @@ True if the weapon was selected, false otherwise (ped not in a vehicle that has 
  "rva": "0x04A8EB60",
  "calls": 103,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x75C55983C2C39DAA (SET_CURRENT_PED_VEHICLE_WEAPON)"
 }
 ```

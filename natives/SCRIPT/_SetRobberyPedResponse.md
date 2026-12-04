@@ -20,8 +20,6 @@ void _SET_ROBBERY_PED_RESPONSE(Ped p0, int p1);
  "calls": 1,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "SCRIPT::_SET_ROBBERY_PED_RESPONSE",
- "estimate_confidence": "low",
- "estimate_evidence": "ped component 0x4a (140d01e10) stores the byte at +0x5ec0; helper 142dc3ad0 also reached by _SET_ROBBERY_SITE_STATE; one call: player ped with 4 in intro setup; noun guessed"
+ "evidence": "LOW: resolves the ped and writes the int as a byte at +0x5ec0 of ped component 0x4a (resolver shared with LAW::_ABSOLVE_PED_BY_FACTION); one introprologue call (player, 4). Sorts between _SET_ROBBERY_FLAGS and _SET_ROBBERY_SAFE_STATE."
 }
 ```

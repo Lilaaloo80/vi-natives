@@ -18,8 +18,6 @@ BOOL _GET_CURRENT_TEMPERATURE_IS_NORMAL();
  "calls": 2,
  "arg_cells": 0,
  "return_cells": 1,
- "estimate": "MISC::_GET_CURRENT_TEMPERATURE_IS_NORMAL",
- "estimate_confidence": "low",
- "estimate_evidence": "Returns weather float 14ab49f68 == 0 (vcmpss eq); siblings 4022 (< 0) and 9587 (> 0). Story script: (4022 or 8633) and value < 22 means cool."
+ "evidence": "LOW: leaf, returns weather float 14ab49f68 == 0; twins 0x4022 (<0, _IS_COLD) and 0x9587 (>0, _IS_WARM) adjacent. story000: (cold || this) && value < 22 counts as cool weather. Temperature noun inferred from that test."
 }
 ```

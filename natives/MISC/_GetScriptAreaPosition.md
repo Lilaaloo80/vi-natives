@@ -22,8 +22,6 @@ Vector3 _GET_SCRIPT_AREA_POSITION(int p0);
  "calls": 940,
  "arg_cells": 1,
  "return_cells": 2,
- "evidence": "area id (144f1f810) -> shape (+0x18) vfunc +0x20 -> Vector3, zero if absent; scripthook-vi: VI_GET_AREA_COORDS; COORDS would sort before NAME_HASH, so POSITION",
- "scripthook_vi_guess": "VI_GET_AREA_COORDS",
- "scripthook_vi_confidence": "verified-descriptive"
+ "evidence": "area id (144f1f810) -> shape (+0x18) vfunc +0x20 -> Vector3, zero if absent; scripthook-vi: VI_GET_AREA_COORDS; COORDS would sort before NAME_HASH, so POSITION"
 }
 ```

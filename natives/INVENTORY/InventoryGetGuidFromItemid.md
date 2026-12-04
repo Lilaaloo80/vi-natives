@@ -24,6 +24,7 @@ BOOL INVENTORY_GET_GUID_FROM_ITEMID(int p0, Any* p1, Hash p2, Hash p3, Any* p4);
  "rva": "0x03E8A200",
  "calls": 1,
  "arg_cells": 5,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x886DFD3E185C8A89 (INVENTORY_GET_GUID_FROM_ITEMID)"
 }
 ```

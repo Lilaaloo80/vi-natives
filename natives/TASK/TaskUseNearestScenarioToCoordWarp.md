@@ -25,6 +25,7 @@ void TASK_USE_NEAREST_SCENARIO_TO_COORD_WARP(Ped p0, Vector3 p1, float p2, int p
  "rva": "0x044C8A30",
  "calls": 108,
  "arg_cells": 10,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x58E2E0F23F6B76C3 (TASK_USE_NEAREST_SCENARIO_TO_COORD_WARP)"
 }
 ```

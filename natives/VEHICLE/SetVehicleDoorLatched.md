@@ -22,6 +22,7 @@ void SET_VEHICLE_DOOR_LATCHED(Vehicle p0, int p1, BOOL p2, BOOL p3, BOOL p4);
  "rva": "0x04A92D40",
  "calls": 32,
  "arg_cells": 6,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x06F8A202EB312A3C (SET_VEHICLE_DOOR_LATCHED)"
 }
 ```

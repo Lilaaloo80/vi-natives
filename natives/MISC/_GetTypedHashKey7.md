@@ -22,8 +22,6 @@ int _GET_TYPED_HASH_KEY_7(const char* p0);
  "calls": 3,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "MISC::_GET_TYPED_HASH_KEY_7",
- "estimate_confidence": "low",
- "estimate_evidence": "Hashes the string with hash function slot 7 (32-bit result) via the engine hash table at 0x1499fed18; native.cs wraps it as a typed-hash constructor. Slot 7's namespace is unknown."
+ "evidence": "LOW: 32-bit typed-hash function, namespace slot 7 (table 1499fed18); native.cs wraps it as a typed-hash constructor. Slot noun unknown, so the slot-numbered form of sibling _GET_TYPED_HASH_KEY_2 (64-bit slot 2) is kept."
 }
 ```

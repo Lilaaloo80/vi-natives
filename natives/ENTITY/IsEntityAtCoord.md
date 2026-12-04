@@ -25,6 +25,7 @@ BOOL IS_ENTITY_AT_COORD(Entity p0, Vector3 p1, Vector3 p2, BOOL p3, BOOL p4, int
  "rva": "0x03C0D9A0",
  "calls": 3,
  "arg_cells": 9,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x5E58342602E94718 (IS_ENTITY_AT_COORD)"
 }
 ```

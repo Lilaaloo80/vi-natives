@@ -43,6 +43,7 @@ print(('Ragdoll after %d ms: %s'):format(GetGameTimer() - started, tostring(IsPe
  "rva": "0x04BD1410",
  "calls": 478,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x47E4E977581C5B55 (IS_PED_RAGDOLL)"
 }
 ```

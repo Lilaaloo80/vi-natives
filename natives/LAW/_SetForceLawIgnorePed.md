@@ -20,8 +20,6 @@ void _SET_FORCE_LAW_IGNORE_PED(Ped p0, BOOL p1);
  "calls": 13,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "LAW::_SET_FORCE_LAW_IGNORE_PED",
- "estimate_confidence": "low",
- "estimate_evidence": "143e96510 writes the bool to byte +0x5de0 of the ped law component (1420a0320); scripts set it on combat peds after REGISTER_TARGET and on the player ped, clear it on the player at mission end; meaning unread"
+ "evidence": "LOW: writes the bool to byte +0x5de0 of the ped law component (shared with _CLEAR_CRIME_RECORD_FOR_PED); set on player/combat peds, cleared at mission end; copscatter pairs it with 0x3F4D. Sorts _SET_EXPLOSIVE_AMMO_CHEAT < x < _SET_FORCE_PLAYER_*."
 }
 ```

@@ -25,6 +25,7 @@ void SET_IK_TARGET(Ped p0, int p1, Entity p2, int p3, Vector3 p4, int p5, int p6
  "rva": "0x04BD7220",
  "calls": 50,
  "arg_cells": 11,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xC32779C16FCEECD9 (SET_IK_TARGET)"
 }
 ```

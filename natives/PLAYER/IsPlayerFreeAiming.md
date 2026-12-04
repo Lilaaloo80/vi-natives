@@ -20,6 +20,7 @@ BOOL IS_PLAYER_FREE_AIMING(int p0);
  "rva": "0x04503140",
  "calls": 8,
  "arg_cells": 1,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x936F967D4BE1CE9D (IS_PLAYER_FREE_AIMING)"
 }
 ```

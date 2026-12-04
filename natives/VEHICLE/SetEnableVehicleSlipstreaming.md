@@ -18,6 +18,7 @@ void SET_ENABLE_VEHICLE_SLIPSTREAMING(BOOL p0);
  "rva": "0x04A8F420",
  "calls": 12,
  "arg_cells": 1,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x73F1E4F6DF26FE30 (SET_ENABLE_VEHICLE_SLIPSTREAMING)"
 }
 ```

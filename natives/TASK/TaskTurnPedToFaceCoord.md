@@ -20,6 +20,7 @@ void TASK_TURN_PED_TO_FACE_COORD(Ped p0, Vector3 p1, int p2);
  "rva": "0x044C8780",
  "calls": 162,
  "arg_cells": 5,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x1DDA930A0AC38571 (TASK_TURN_PED_TO_FACE_COORD)"
 }
 ```

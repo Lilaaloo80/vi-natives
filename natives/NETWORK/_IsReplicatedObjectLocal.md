@@ -1,12 +1,12 @@
 ---
 ns: NETWORK
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-stub
 ---
 ## _IS_REPLICATED_OBJECT_LOCAL
 
 ```c
 // 0x92C37C7C312577E2
-int _IS_REPLICATED_OBJECT_LOCAL(Any p0);
+BOOL _IS_REPLICATED_OBJECT_LOCAL(Any p0);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ int _IS_REPLICATED_OBJECT_LOCAL(Any p0);
  "calls": 20,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "NETWORK::_IS_REPLICATED_OBJECT_LOCAL",
- "estimate_confidence": "low",
- "estimate_evidence": "Stub: always returns 1, argument unused; called with 0x217B and 0x3B22 on the same script object before replicated writes."
+ "evidence": "Stub: always returns 1, argument unused; shops checks !0x217B || !0x92C3 || 0x3B22==0 on the same replicated object before writing. Sorts IsPropStorageBusy..IsReplicatedObjectRegistered."
 }
 ```

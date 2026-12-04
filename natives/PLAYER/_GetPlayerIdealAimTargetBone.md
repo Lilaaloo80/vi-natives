@@ -1,12 +1,12 @@
 ---
 ns: PLAYER
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _GET_PLAYER_IDEAL_AIM_TARGET_BONE
 
 ```c
 // 0x71A21D7AE3FF7F6C
-BOOL _GET_PLAYER_IDEAL_AIM_TARGET_BONE(int p0, Any* p1);
+BOOL _GET_PLAYER_IDEAL_AIM_TARGET_BONE(Player p0, int* p1);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ BOOL _GET_PLAYER_IDEAL_AIM_TARGET_BONE(int p0, Any* p1);
  "calls": 7,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "PLAYER::_GET_PLAYER_IDEAL_AIM_TARGET_BONE",
- "estimate_confidence": "low",
- "estimate_evidence": "local player info +0x10b0 weapon object +0xf80; FUN_1440f73f0 maps the targeting data +0x1038 to a skeleton bone tag (+0x1a8 skeleton); nonzero -> out, true; scripts call it beside the aim-target getter while the ped is aiming"
+ "evidence": "local player-info +0x10b0 weapon object (+0xf80 set): maps its targeting handle +0x1038 to a skeleton bone tag; nonzero -> out, true. Scripts call it beside 0x13EB while _IS_PED_AIMING. Sorts before 0x13EB (longer form first)."
 }
 ```

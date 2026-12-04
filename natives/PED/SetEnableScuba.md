@@ -21,8 +21,6 @@ void SET_ENABLE_SCUBA(Ped p0, BOOL p1);
  "calls": 3,
  "arg_cells": 3,
  "return_cells": 0,
- "evidence": "(ped, bool) -> 144be3170: component 144e63d10 +0x238 bit 29 = bool; GTA V SET_ENABLE_SCUBA(Ped, BOOL) sorts just after SET_ENABLE_HANDCUFFS and is untaken; coastguardraid clears it on a ped it detaches and re-physicalises",
- "scripthook_vi_guess": "SET_ENABLE_PED_ENVEFF_SCALE",
- "scripthook_vi_confidence": "inferred-medium"
+ "evidence": "(ped, bool) -> 144be3170: component 144e63d10 +0x238 bit 29 = bool; GTA V SET_ENABLE_SCUBA(Ped, BOOL) sorts just after SET_ENABLE_HANDCUFFS and is untaken; coastguardraid clears it on a ped it detaches and re-physicalises"
 }
 ```

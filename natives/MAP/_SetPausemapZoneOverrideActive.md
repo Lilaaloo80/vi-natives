@@ -20,8 +20,6 @@ void _SET_PAUSEMAP_ZONE_OVERRIDE_ACTIVE(BOOL p0);
  "calls": 12,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "MAP::_SET_PAUSEMAP_ZONE_OVERRIDE_ACTIVE",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_1444edc40: radar/map singleton FUN_14178a960 (shared with SET_MINIMAP_HIDE_FOW, _CLEAR_PAUSEMAP_COORDS) byte +0x486; set 1 with _SET_MINIMAP_ZONE(void) inside a jet interior, 0 with zone reset"
+ "evidence": "LOW: minimap manager (as _RESET_MAP_ZOOM, _SET_SHOW_MINIMAP_OVERRIDE +0x488) byte +0x486 = bool; 1 with _SET_CURRENT_MAP_ZONE(void) for the jet interior and in introprologue, 0 on reset. Reader not traced. _SET_PAUSEMAP_COORDS.. < x"
 }
 ```

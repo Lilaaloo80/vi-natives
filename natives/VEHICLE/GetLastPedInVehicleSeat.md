@@ -21,6 +21,7 @@ Ped GET_LAST_PED_IN_VEHICLE_SEAT(Vehicle p0, int p1);
  "rva": "0x04A83EA0",
  "calls": 10,
  "arg_cells": 3,
- "return_cells": 2
+ "return_cells": 2,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x74583B19FEEAFDA7 (GET_LAST_PED_IN_VEHICLE_SEAT)"
 }
 ```

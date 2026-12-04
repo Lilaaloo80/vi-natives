@@ -21,8 +21,6 @@ float _GET_RECT_LIGHT_HORIZONTAL_ANGLE(int p0);
  "calls": 2,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "GRAPHICS::_GET_RECT_LIGHT_HORIZONTAL_ANGLE",
- "estimate_confidence": "low",
- "estimate_evidence": "light record (stride 0x90, DAT_14a02d000+0x28) float +0x68 times deg-to-rad; gamemodes shows it x57.2958 only for light type 3"
+ "evidence": "LOW: light record float +0x68 * deg-to-rad; gamemodes shows it in degrees only for light type 3. Field is set by 0x68AB (labelled POSITIONED_LIGHT_MAX_PITCH). Exec order fixes GetRe[a-l]; axis guessed."
 }
 ```

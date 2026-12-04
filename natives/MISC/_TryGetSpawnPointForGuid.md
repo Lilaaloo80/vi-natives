@@ -25,8 +25,6 @@ BOOL _TRY_GET_SPAWN_POINT_FOR_GUID(Entity p0, int p1, Any* p2, Any* p3, Any* p4)
  "calls": 4,
  "arg_cells": 6,
  "return_cells": 1,
- "estimate": "MISC::_TRY_GET_SPAWN_POINT_FOR_GUID",
- "estimate_confidence": "low",
- "estimate_evidence": "144a99170 zeroes the outs, finds the guid's content entry (DAT_14a922c08), 141fc5960(entry, kind) finds a child component and returns its id or position/heading; scripts try kind 2 then 0."
+ "evidence": "LOW: zeroes outs, guid -> content map 14a922c08 entry, 141fc5960(entry, kind) child gives id +0x20, position, heading; player-switch script tries kind 2. Between _TRY_GET_RECORD_VALUE and _TRY_GET_STATE_FOR_GUID."
 }
 ```

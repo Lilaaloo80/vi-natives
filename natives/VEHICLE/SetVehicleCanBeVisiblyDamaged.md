@@ -19,6 +19,7 @@ void SET_VEHICLE_CAN_BE_VISIBLY_DAMAGED(Vehicle p0, BOOL p1);
  "rva": "0x04A92270",
  "calls": 52,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x4BF8131AE811541C (SET_VEHICLE_CAN_BE_VISIBLY_DAMAGED)"
 }
 ```

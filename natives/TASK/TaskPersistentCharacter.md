@@ -18,6 +18,7 @@ void TASK_PERSISTENT_CHARACTER(Ped p0);
  "rva": "0x044C7850",
  "calls": 88,
  "arg_cells": 2,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x4391700CBD89C3D8 (TASK_PERSISTENT_CHARACTER)"
 }
 ```

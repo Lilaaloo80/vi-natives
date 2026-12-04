@@ -20,6 +20,7 @@ BOOL IS_ENTITY_IN_AIR(Entity p0);
  "rva": "0x03C0DED0",
  "calls": 343,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x886E37EC497200B6 (IS_ENTITY_IN_AIR)"
 }
 ```

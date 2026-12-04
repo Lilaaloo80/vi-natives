@@ -21,6 +21,7 @@ void CREATE_MODEL_HIDE_EXCLUDING_SCRIPT_OBJECTS(Vector3 p0, float p1, Hash p2, B
  "rva": "0x03C06B50",
  "calls": 1,
  "arg_cells": 5,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xD136090A9AAAB17D (CREATE_MODEL_HIDE_EXCLUDING_SCRIPT_OBJECTS)"
 }
 ```

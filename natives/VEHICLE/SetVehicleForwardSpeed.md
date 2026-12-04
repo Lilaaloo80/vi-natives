@@ -20,6 +20,7 @@ void SET_VEHICLE_FORWARD_SPEED(Vehicle p0, float p1, BOOL p2);
  "rva": "0x04A933C0",
  "calls": 555,
  "arg_cells": 4,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xF9F92AF49F12F6E7 (SET_VEHICLE_FORWARD_SPEED)"
 }
 ```

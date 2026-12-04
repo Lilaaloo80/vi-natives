@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x432C7F795B63E048
-BOOL _BLIP_OVERRIDE_FLASHING(int p0, BOOL p1, BOOL p2);
+BOOL _BLIP_OVERRIDE_FLASHING(Blip p0, BOOL p1, BOOL p2);
 ```
 
 ## Parameters
@@ -23,8 +23,6 @@ BOOL _BLIP_OVERRIDE_FLASHING(int p0, BOOL p1, BOOL p2);
  "calls": 2,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "MAP::_BLIP_OVERRIDE_FLASHING",
- "estimate_confidence": "low",
- "estimate_evidence": "same override path as 0xB812 and _BLIP_OVERRIDE_POSITION; writes {enabled, bool} word at override +0xa8 or clears it; native.cs set/clear wrappers; property guessed"
+ "evidence": "LOW: same override block as 0xB812 and _BLIP_OVERRIDE_POSITION; writes {enabled,bool} at +0xa8 or clears it; only native.cs set/clear wrappers call it. Bool property guessed; sorts after 0xB812, before _BLIP_OVERRIDE_POSITION."
 }
 ```

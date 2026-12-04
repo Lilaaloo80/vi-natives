@@ -17,6 +17,7 @@ Hash CREATE_TRACKED_POINT();
  "rva": "0x03C06E50",
  "calls": 197,
  "arg_cells": 0,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xFB405CB357C69CB9 (CREATE_TRACKED_POINT)"
 }
 ```

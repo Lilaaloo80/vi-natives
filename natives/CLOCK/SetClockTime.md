@@ -33,6 +33,7 @@ print(('Clock set to %02d:%02d'):format(GetClockHours(), GetClockMinutes()))
  "rva": "0x03CD69A0",
  "calls": 158,
  "arg_cells": 4,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x3A52C59FFB2DEED8 (SET_CLOCK_TIME)"
 }
 ```

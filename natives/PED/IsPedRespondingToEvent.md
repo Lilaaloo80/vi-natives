@@ -21,6 +21,7 @@ BOOL IS_PED_RESPONDING_TO_EVENT(Ped p0, Hash p1);
  "rva": "0x04BD1630",
  "calls": 240,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x625B774D75C87068 (IS_PED_RESPONDING_TO_EVENT)"
 }
 ```

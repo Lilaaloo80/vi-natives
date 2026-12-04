@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xC46319F18F5AA1F3
-void _RESET_PRESET_STATE(int p0);
+void _RESET_PRESET_STATE(Hash p0);
 ```
 
 ## Parameters
@@ -20,8 +20,6 @@ void _RESET_PRESET_STATE(int p0);
  "calls": 90,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "GRAPHICS::_RESET_PRESET_STATE",
- "estimate_confidence": "low",
- "estimate_evidence": "(hash): murmur-hashes the key into the swiss table DAT_1475289b8/c0 (module 1423d2) and resets that record; the all-records reset is 0xC175. 89 calls pass constant hashes at camera/scene cleanup; subject guessed."
+ "evidence": "LOW: resets the key's record in the 1475289b8/c0/d0/e0 maps (state +0x34=-1, +0x38=0); reset twin of _SET_LIGHTS_GROUP_STATE (scripts switch reset/set on the same key, 68 co-calls). Window ResetParticle..<x<ResetProp.. forbids RESET_LIGHTS."
 }
 ```

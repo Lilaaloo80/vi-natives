@@ -20,8 +20,6 @@ void _SET_WANTED_CHASE_ENABLED(int p0, BOOL p1);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "LAW::_SET_WANTED_CHASE_ENABLED",
- "estimate_confidence": "low",
- "estimate_evidence": "Writes the bool to byte +0x2c24 of the wanted incident (beside the +0x2c20 bits); robbergetawaydriver sets 1 right after REPORT_POLICE_SPOTTED_PLAYER on the getaway ped."
+ "evidence": "LOW: writes the bool to byte +0x2c24 of the incident (no type check); one call, robbergetawaydriver sets 1 after _IMMEDIATELY_REPORT_INCIDENT and REPORT_POLICE_SPOTTED_PLAYER. Sorts before _SET_WANTED_CUSTOM_DISPATCH_RESPONSE."
 }
 ```

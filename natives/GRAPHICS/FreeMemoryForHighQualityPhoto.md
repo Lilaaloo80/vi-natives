@@ -15,6 +15,7 @@ void FREE_MEMORY_FOR_HIGH_QUALITY_PHOTO();
  "rva": "0x03C08970",
  "calls": 8,
  "arg_cells": 0,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xD45547D8396F002A (FREE_MEMORY_FOR_HIGH_QUALITY_PHOTO)"
 }
 ```

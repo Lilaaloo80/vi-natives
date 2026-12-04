@@ -48,6 +48,7 @@ local removedAgain = RemoveShockingEvent(eventId)
  "rva": "0x03C11630",
  "calls": 344,
  "arg_cells": 1,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xE8BB3CC253A34559 (REMOVE_SHOCKING_EVENT)"
 }
 ```

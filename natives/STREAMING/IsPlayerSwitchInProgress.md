@@ -36,6 +36,7 @@ print(('Player switch in progress: %s'):format(tostring(inProgress)))
  "rva": "0x0445FE00",
  "calls": 352,
  "arg_cells": 0,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xED20CB1F5297791D (IS_PLAYER_SWITCH_IN_PROGRESS)"
 }
 ```

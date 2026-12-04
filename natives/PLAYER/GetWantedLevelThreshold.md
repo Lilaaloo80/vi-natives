@@ -20,6 +20,7 @@ int GET_WANTED_LEVEL_THRESHOLD(int p0);
  "rva": "0x03E88540",
  "calls": 131,
  "arg_cells": 1,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x1B1A3B358F7D8F07 (GET_WANTED_LEVEL_THRESHOLD)"
 }
 ```

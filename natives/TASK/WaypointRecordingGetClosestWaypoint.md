@@ -24,6 +24,7 @@ BOOL WAYPOINT_RECORDING_GET_CLOSEST_WAYPOINT(int p0, Vector3 p1, int* p2, int p3
  "rva": "0x04A978F0",
  "calls": 755,
  "arg_cells": 6,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xB629A298081F876F (WAYPOINT_RECORDING_GET_CLOSEST_WAYPOINT)"
 }
 ```

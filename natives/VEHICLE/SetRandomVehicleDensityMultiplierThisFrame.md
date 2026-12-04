@@ -18,6 +18,7 @@ void SET_RANDOM_VEHICLE_DENSITY_MULTIPLIER_THIS_FRAME(float p0);
  "rva": "0x04A90FD0",
  "calls": 113,
  "arg_cells": 1,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x1F91D44490E1EA0C (SET_RANDOM_VEHICLE_DENSITY_MULTIPLIER_THIS_FRAME)"
 }
 ```

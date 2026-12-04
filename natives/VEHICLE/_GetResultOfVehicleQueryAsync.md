@@ -27,8 +27,6 @@ Any _GET_RESULT_OF_VEHICLE_QUERY_ASYNC(Vehicle p0, int p1, BOOL p2, BOOL p3, Any
  "calls": 14,
  "arg_cells": 7,
  "return_cells": 1,
- "estimate": "VEHICLE::_GET_RESULT_OF_VEHICLE_QUERY_ASYNC",
- "estimate_confidence": "low",
- "estimate_evidence": "async: cancellation token + CVehicle + index + two bools start a task (14582fbd0) from a manager entry 0x83E22DA82B9AC644; scripts await it and read a float result f_8; exact result guessed"
+ "evidence": "LOW: async: starts task 14582fbd0 from manager entry 0x83E22DA82B9AC644 with vehicle, index 0/1, two bools; scripts await and read a Vector3-sized result f_8. What is computed is unknown; window GetRandomVehicleInXyArea<x<GetSegment."
 }
 ```

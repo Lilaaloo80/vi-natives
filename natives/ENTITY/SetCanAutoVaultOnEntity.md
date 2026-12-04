@@ -19,6 +19,7 @@ void SET_CAN_AUTO_VAULT_ON_ENTITY(Entity p0, BOOL p1);
  "rva": "0x03C12930",
  "calls": 5,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x80646744FA88F9D7 (SET_CAN_AUTO_VAULT_ON_ENTITY)"
 }
 ```

@@ -21,8 +21,6 @@ float _GET_RECT_LIGHT_VERTICAL_ANGLE(int p0);
  "calls": 2,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "GRAPHICS::_GET_RECT_LIGHT_VERTICAL_ANGLE",
- "estimate_confidence": "low",
- "estimate_evidence": "light record float +0x70 times deg-to-rad, the companion of 0xEF7E (+0x68); shown with it for light type 3"
+ "evidence": "LOW: light record float +0x70 * deg-to-rad, companion of 0xEF7E (+0x68), shown for light type 3; set by 0x83F2. Sorts after HORIZONTAL and before _GET_RELATIONSHIP_STAT_INT; axis guessed."
 }
 ```

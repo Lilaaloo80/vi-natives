@@ -24,6 +24,7 @@ void TASK_VEHICLE_PARK(Ped p0, Vehicle p1, Vector3 p2, float p3, int p4, float p
  "rva": "0x044C9C00",
  "calls": 10,
  "arg_cells": 10,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x0F3E34E968EA374E (TASK_VEHICLE_PARK)"
 }
 ```

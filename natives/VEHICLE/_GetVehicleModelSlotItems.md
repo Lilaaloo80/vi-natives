@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xC08ADF8833F50C7F
-BOOL _GET_VEHICLE_MODEL_SLOT_ITEMS(int p0, int p1, Any* p2);
+BOOL _GET_VEHICLE_MODEL_SLOT_ITEMS(Hash p0, Hash p1, Any* p2);
 ```
 
 ## Parameters
@@ -23,8 +23,6 @@ BOOL _GET_VEHICLE_MODEL_SLOT_ITEMS(int p0, int p1, Any* p2);
  "calls": 46,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "VEHICLE::_GET_VEHICLE_MODEL_SLOT_ITEMS",
- "estimate_confidence": "low",
- "estimate_evidence": "Table DAT_14a922f48 by key, record +0x10 list searched by sub key (1432ebc70), its ints copied into a script array, true when non-empty; scripts pass fixed hash pairs and scan the items."
+ "evidence": "LOW: table 14a922f48 by first key, record list searched by second key (one call passes _GET_CURRENT_VEHICLE_ITEM), its ints copied into the array, true when non-empty. Window NumberOfSeats<x<ModelValue (span 1)."
 }
 ```

@@ -20,6 +20,7 @@ BOOL IS_PED_RESPONDING_TO_THREAT(Ped p0);
  "rva": "0x04BD16B0",
  "calls": 267,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x77525BBF433F2CD6 (IS_PED_RESPONDING_TO_THREAT)"
 }
 ```

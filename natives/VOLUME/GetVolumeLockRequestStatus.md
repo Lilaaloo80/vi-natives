@@ -20,6 +20,7 @@ int GET_VOLUME_LOCK_REQUEST_STATUS(int p0);
  "rva": "0x04A87750",
  "calls": 37,
  "arg_cells": 1,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xB33A604345F58202 (GET_VOLUME_LOCK_REQUEST_STATUS)"
 }
 ```

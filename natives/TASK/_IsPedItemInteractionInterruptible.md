@@ -22,8 +22,6 @@ BOOL _IS_PED_ITEM_INTERACTION_INTERRUPTIBLE(Ped p0);
  "calls": 2,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "TASK::_IS_PED_ITEM_INTERACTION_INTERRUPTIBLE",
- "estimate_confidence": "low",
- "estimate_evidence": "Player-style ped -> 144f3e9a0(id,0,-1) task/held-item record (the one _GET_MOBILE_PHONE_STATE_FOR_PED reads) then 1417898e0(rec,0); shared.cs branches on it for PLAYER_PED_ID; exact item noun a guess"
+ "evidence": "LOW: player-type ped, item-interaction task 0x162 (144f3e9a0), 141789990 gate over its phone child 0x163, then phone state +0x290 in {9,10,30,31} or interaction flags 8/0x10 or +0x2b9 bit 3. shared.cs step conditions 6/7 test it on PLAYER_PED_ID."
 }
 ```

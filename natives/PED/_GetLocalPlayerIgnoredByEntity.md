@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x70F28D9770A7C5A7
-Hash _GET_LOCAL_PLAYER_IGNORED_BY_ENTITY(Entity p0);
+int _GET_LOCAL_PLAYER_IGNORED_BY_ENTITY(Entity p0);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ Hash _GET_LOCAL_PLAYER_IGNORED_BY_ENTITY(Entity p0);
  "calls": 7,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "PED::_GET_LOCAL_PLAYER_IGNORED_BY_ENTITY",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_144517ca0: entity record FUN_144ef6280(+0x9C), returns bit 31 of +0x2C (else of +0xB8); scripts set it with 0x4B82B05DFBDE3A99(entity, 1) when it reads != 1 (ganginitiation)"
+ "evidence": "LOW: perception component 0x40 (144ef6280) bit 31 of +0x2c (else +0xb8), the bit 0x4B82B05DFBDE3A99(entity,flags) writes; scripts call that setter when this reads != 1. Twin noun unsettled; among _GET_LOCAL_PLAYER_* labels, window ..GET_NUM_*."
 }
 ```

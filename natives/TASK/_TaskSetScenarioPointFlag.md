@@ -22,6 +22,6 @@ void _TASK_SET_SCENARIO_POINT_FLAG(Entity p0, int p1, BOOL p2);
  "calls": 333,
  "arg_cells": 4,
  "return_cells": 0,
- "evidence": "Scenario point by handle (pool lookup shared with TASK_START_SCENARIO_IN_PLACE), sets/clears bit flag of bitset +0x50 unless +0x70 bit 2; scripts pass _TAG_GET_SCENARIO_POINT/FIND_SCENARIO_OF_TYPE_HASH, flag, 1. SET_SCENARIO_POINT_FLAG sorts before STOP_PLAYER_SWITCH; window is Tag..Terminate"
+ "evidence": "Scenario point by handle (pool lookup shared with TASK_START_SCENARIO_IN_PLACE), sets/clears bit flag of bitset +0x50 unless +0x70 bit 2; scripts pass _TAG_GET_SCENARIO_POINT/FIND_SCENARIO_OF_TYPE_HASH, flag, 1. SET_SCENARIO_POINT_FLAG sorts before STOP_PLAYER_SWITCH; window is Tag..Terminate [RDR2 same native: _SET_SC"
 }
 ```

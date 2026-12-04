@@ -21,6 +21,7 @@ BOOL DECOR_IS_REGISTERED_AS_TYPE(int p0, int p1);
  "rva": "0x03CDA590",
  "calls": 1361,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x72355278C069F272 (DECOR_IS_REGISTERED_AS_TYPE)"
 }
 ```

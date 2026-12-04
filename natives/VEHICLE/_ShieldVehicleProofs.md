@@ -21,8 +21,6 @@ void _SHIELD_VEHICLE_PROOFS(Vehicle p0, BOOL p1);
  "calls": 7,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "VEHICLE::_SHIELD_VEHICLE_PROOFS",
- "estimate_confidence": "low",
- "estimate_evidence": "Component (SharedBy6, also SET_ENTITY_INVINCIBLE) dword +0x10 bit 13 = !bool, or queues component 0x17 when disabling and absent; heist script calls it with 0 right after SET_ENTITY_PROOFS clears."
+ "evidence": "LOW: health comp (getter of SET_ENTITY_INVINCIBLE) dword +0x10 bit 13 = !toggle, or queues comp 0x17 when false. Burning-car script passes 0 at setup and 1 at cleanup before START_ENTITY_FIRE. Bit meaning unread; must sort Setup.. < x < Should.."
 }
 ```

@@ -20,6 +20,7 @@ void SET_AMBIENT_ZONE_STATE(int p0, BOOL p1, BOOL p2);
  "rva": "0x04BF83D0",
  "calls": 10,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xBDA07E5950085E46 (SET_AMBIENT_ZONE_STATE)"
 }
 ```

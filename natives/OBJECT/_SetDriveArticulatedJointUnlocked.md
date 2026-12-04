@@ -1,7 +1,7 @@
 ---
 ns: OBJECT
 aliases: ["_SET_JOINT_BROKEN"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _SET_DRIVE_ARTICULATED_JOINT_UNLOCKED
 
@@ -21,8 +21,6 @@ void _SET_DRIVE_ARTICULATED_JOINT_UNLOCKED(Entity p0, int p1);
  "calls": 4,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "OBJECT::_SET_DRIVE_ARTICULATED_JOINT_UNLOCKED",
- "estimate_confidence": "low",
- "estimate_evidence": "(entity,joint) -> FUN_1445126d0: fragment inst vfunc +0x450 with zeros, joint checks, FUN_140b38f50(joint,0) releases the drive; ecogroupfracking calls it right before _UNLATCH_OBJECT_JOINT; sorts between SPEED_STRENGTH and SET_DRIVE_ARTICULATED_JOINT"
+ "evidence": "0x04506700->FUN_1445126d0: calls fragInst vfunc +0x450(0..0), validates joint (FUN_144e25680), wakes object, calls FUN_140b38f50(joint, 0) releasing drive; ecogroupfracking calls before _UNLATCH_OBJECT_JOINT. Sorts before SET_DRIVE_ARTICULATED_JOINT."
 }
 ```

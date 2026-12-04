@@ -19,8 +19,6 @@ BOOL _GET_IS_PROGRESS_FEED_EXTENDED_DURATION();
  "calls": 1,
  "arg_cells": 0,
  "return_cells": 1,
- "estimate": "HUD::_GET_IS_PROGRESS_FEED_EXTENDED_DURATION",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_1444f6020: user settings byte +0x37b, not gated by the +0x37c master; gamemodes registers a 15000 ms script timer when true and 3000 ms otherwise (longer on-screen time, guessed)."
+ "evidence": "LOW: profile settings byte +0x37b, not gated by master +0x37c; gamemodes registers a 15000 ms script timer when true, 3000 ms otherwise (longer on-screen time). Noun guessed."
 }
 ```

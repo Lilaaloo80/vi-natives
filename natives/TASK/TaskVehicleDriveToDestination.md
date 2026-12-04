@@ -27,6 +27,7 @@ void TASK_VEHICLE_DRIVE_TO_DESTINATION(Ped p0, Vehicle p1, Vector3 p2, float p3,
  "rva": "0x044C9250",
  "calls": 199,
  "arg_cells": 13,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x7F241A0D14354583 (TASK_VEHICLE_DRIVE_TO_DESTINATION)"
 }
 ```

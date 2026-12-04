@@ -20,8 +20,6 @@ void _SET_IS_POLICE_REPORTING_ENABLED(BOOL p0);
  "calls": 8,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "AUDIO::_SET_IS_POLICE_REPORTING_ENABLED",
- "estimate_confidence": "low",
- "estimate_evidence": "(bool) -> DAT_14a9fbdd1, the enable flag the law report queue tests before posting (1 at init); scripts pass 1, and 0 once in a gamemodes method"
+ "evidence": "LOW: leaf: stores the bool in byte 0x14a9fbdd1, read by the law report code _NOTIFY_PLAYER_ARRESTED runs (1410a9b80); scripts pass 1 at robbery setup, 0 once. Matches CANCEL_ALL_POLICE_REPORTS noun; DisablePedPainAudio<x<SetIsScriptedSpeech."
 }
 ```

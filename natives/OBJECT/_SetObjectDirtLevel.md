@@ -1,7 +1,7 @@
 ---
 ns: OBJECT
 aliases: ["_SET_PROP_DIRT_LEVEL"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _SET_OBJECT_DIRT_LEVEL
 
@@ -21,8 +21,6 @@ void _SET_OBJECT_DIRT_LEVEL(Object p0, float p1);
  "calls": 1,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "OBJECT::_SET_OBJECT_DIRT_LEVEL",
- "estimate_confidence": "low",
- "estimate_evidence": "Object draw handler extension 0x15 (144f56f90, same as SET_VEHICLE_DIRT_LEVEL/_RESET_ALL_VEHICLE_DIRT) stores the float at +0x13c and refreshes via the PERSCHAR dirt-intensity function; one call passes 0.15"
+ "evidence": "Object draw extension (same helper as _RESET_ALL_VEHICLE_DIRT/_SET_MUD_LEVEL_FOR_VEHICLE): sets dirt colour +0x134 from a lookup, defaults +0x154, then stores the float at +0x140 and refreshes via the dirt-intensity helper; one script passes 0.15."
 }
 ```

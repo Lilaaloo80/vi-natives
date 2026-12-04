@@ -1,0 +1,27 @@
+---
+ns: WEAPON
+aliases: ["_SET_DRIVEBY_WEAPONS_FOR_PED"]
+confidence: rage.tools estimate low
+---
+## _SET_DRAW_WEAPONS_FOR_PED
+
+```c
+// 0x6B7AB5B6B0A7B729
+void _SET_DRAW_WEAPONS_FOR_PED(Ped p0, Hash p1, Hash p2);
+```
+
+## Parameters
+* **p0**:
+* **p1**:
+* **p2**:
+
+## Research
+```json
+{
+ "rva": "0x04A8F1C0",
+ "calls": 5,
+ "arg_cells": 4,
+ "return_cells": 0,
+ "evidence": "LOW: ped comp 0x40 +0x13c and +0x140 = the two hashes; scripts call it right after _GIVE_WEAPON_COLLECTION_TO_PED (fists_or_knife, a pistol loadout) with two weapon-like hashes. Sorts _SET_DOOR_LATCHED < x < _SET_DRIVING_WAYPOINT_FORWARD_OFFSET."
+}
+```

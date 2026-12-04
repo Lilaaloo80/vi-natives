@@ -36,6 +36,7 @@ ClearPedBloodDamage(ped)
  "rva": "0x04BC7C20",
  "calls": 2,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x56E3B78C5408D9F4 (CLEAR_PED_BLOOD_DAMAGE_BY_ZONE)"
 }
 ```

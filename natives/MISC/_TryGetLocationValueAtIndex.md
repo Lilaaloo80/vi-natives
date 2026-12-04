@@ -24,8 +24,6 @@ BOOL _TRY_GET_LOCATION_VALUE_AT_INDEX(int p0, int p1, Any* p2);
  "calls": 1,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "MISC::_TRY_GET_LOCATION_VALUE_AT_INDEX",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_14450dbc0: second store, copies an int array for id into a temporary, out = tmp[index] in range; shared loops i < 0xEA6D(p1) and appends each value (Method_12 of the typed-value wrapper)."
+ "evidence": "LOW: flow_routes node record by location id: copies its int array, out = tmp[index] when in range; shared loops i < 0xEA6D(id). Order forces TryGetLocation (after TRAIT_AT_INDEX, before ZONE_CATEGORY)."
 }
 ```

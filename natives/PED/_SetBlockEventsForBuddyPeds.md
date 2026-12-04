@@ -23,8 +23,6 @@ void _SET_BLOCK_EVENTS_FOR_BUDDY_PEDS(Ped p0, Ped p1, BOOL p2, BOOL p3);
  "calls": 160,
  "arg_cells": 6,
  "return_cells": 0,
- "estimate": "PED::_SET_BLOCK_EVENTS_FOR_BUDDY_PEDS",
- "estimate_confidence": "low",
- "estimate_evidence": "(ped, ped, bool, bool) -> 144be3a00: needs one player ped, creates components 0x26/0x2000e/0x20010/0x2003a/0x20023 on both and joins the other ped to the player's 0x2000e group; 160 calls pairing perschar peds"
+ "evidence": "LOW: blocks non-temporary events on both peds, then joins the non-player ped to the player's Buddy component and companion group (+0x680) with two flags; 160 calls (player, perschar,1/0,1/0); window locked to SET_BLEEDING..SET_BLOCK_PED_*"
 }
 ```

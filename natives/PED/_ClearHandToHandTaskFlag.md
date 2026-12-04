@@ -20,8 +20,6 @@ void _CLEAR_HAND_TO_HAND_TASK_FLAG(Ped p0);
  "calls": 4,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "PED::_CLEAR_HAND_TO_HAND_TASK_FLAG",
- "estimate_confidence": "low",
- "estimate_evidence": "(ped): if the intelligence component's active task list holds type 0x89 (melee), finds that task and clears bit 1 of byte +0x133; shares the melee-task finder with _SET_PED_MELEE_ACTION"
+ "evidence": "LOW: if the ped's task list holds melee task 0x89, finds it (finder shared with _SET/_CLEAR_PED_MELEE_ACTION) and clears bit 1 of byte +0x133; missingtouristsconclusion calls it on the player before _CLEAR_SPECIFIC_PED_TASK. Flag unread."
 }
 ```

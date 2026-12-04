@@ -23,6 +23,7 @@ void TASK_VEHICLE_GOTO_NAVMESH(Ped p0, Vehicle p1, Vector3 p2, float p3, Hash p4
  "rva": "0x044C9870",
  "calls": 38,
  "arg_cells": 9,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x195AEEB13CEFE2EE (TASK_VEHICLE_GOTO_NAVMESH)"
 }
 ```

@@ -21,8 +21,6 @@ Hash _GET_INSTANCE_ITEM_HASH(int p0);
  "calls": 2,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "ITEMDATABASE::_GET_INSTANCE_ITEM_HASH",
- "estimate_confidence": "low",
- "estimate_evidence": "Lock-free: instance pool 14a922ec8, returns record +4 u32, 0 when the handle is stale. gamemodes calls it just before headerdata.func_1E8316 with the same instance."
+ "evidence": "LOW: validates handle in instance pool 14a922ec8 (pool of _SET_INSTANCE_*), returns u32 at record +4, 0 when stale; gamemodes calls it before headerdata.func_1E8316 on the same instance. Noun follows siblings."
 }
 ```

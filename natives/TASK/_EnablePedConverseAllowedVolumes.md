@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xAE525813EE9C9927
-void _ENABLE_PED_CONVERSE_ALLOWED_VOLUMES(Ped p0, Any p1);
+void _ENABLE_PED_CONVERSE_ALLOWED_VOLUMES(Ped p0, Any* p1);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ void _ENABLE_PED_CONVERSE_ALLOWED_VOLUMES(Ped p0, Any p1);
  "calls": 5,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "TASK::_ENABLE_PED_CONVERSE_ALLOWED_VOLUMES",
- "estimate_confidence": "low",
- "estimate_evidence": "same ped task 0xDD as 0x7615D0A185F4B2AC, appends the array's values to its second list +0x488 (count +0x490, capacity +0x492); scripts pass one volume from _TAG_GET_VOLUME"
+ "evidence": "LOW: converse task 0xDD list +0x488 (volumes); pairs with 0x7615 ALLOWED_AREAS (+0x4b8), while EDAA (+0x478) pairs with 6BE8 BLOCKED_AREAS (+0x4a8). Scripts pass _TAG_GET_VOLUME arrays. Allowed/blocked split is a guess."
 }
 ```

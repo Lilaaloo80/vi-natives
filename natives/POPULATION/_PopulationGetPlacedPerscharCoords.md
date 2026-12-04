@@ -1,12 +1,12 @@
 ---
 ns: POPULATION
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _POPULATION_GET_PLACED_PERSCHAR_COORDS
 
 ```c
 // 0xD067A1AF27B1112F
-Entity _POPULATION_GET_PLACED_PERSCHAR_COORDS(Any p0);
+Vector3 _POPULATION_GET_PLACED_PERSCHAR_COORDS(Any* p0);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ Entity _POPULATION_GET_PLACED_PERSCHAR_COORDS(Any p0);
  "calls": 1,
  "arg_cells": 1,
  "return_cells": 2,
- "estimate": "POPULATION::_POPULATION_GET_PLACED_PERSCHAR_COORDS",
- "estimate_confidence": "low",
- "estimate_evidence": "slot0 (+0x298) point array (+0x80->+0x50, stride 0xF0) at index +0x194: computes a position from point +0x50 and the entity matrix; zeroes the out int; story000 fallback after 0x09A6"
+ "evidence": "Slot 0 (+0x298) of DAT_14a4b9c50: takes point +0x194 of its point array (stride 0xF0) and the entity matrix to compute a position (navmesh query as 0x46B2); zeroes out int; story000 fallback after 0x09A6."
 }
 ```

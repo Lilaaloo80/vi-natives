@@ -20,8 +20,6 @@ void _SET_AUTHORIZED_VEHICLE_ACCESS_FLAGS(Vehicle p0, int p1);
  "calls": 201,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "VEHICLE::_SET_AUTHORIZED_VEHICLE_ACCESS_FLAGS",
- "estimate_confidence": "low",
- "estimate_evidence": "(vehicle, int) component 0x3000A byte +0x3C00 = flags (scripts pass 1, 4, 16 in a row); the per-entity list beside it is filled by 0xCCCFF473(vehicle, ped, 8); flag-override helpers shared with _ACTIVATE_VEHICLE_FLAG_OVERRIDE"
+ "evidence": "LOW: get-or-add scripted vehicle component 0x3000a (holds the _SET_ENTITY_ACCESS_TO_VEHICLE list) byte +0x3C00 = flags (1,2,4,16,20); access check 144dc8b00 tests bit 4; 0xBF4D48DAFE1A0EC1 zeroes the byte. Noun guessed."
 }
 ```

@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x5CDA93460596EBD1
-void _SET_ITEM_INTERACTION_CARRY_HASH(Object p0, int p1);
+void _SET_ITEM_INTERACTION_CARRY_HASH(Object p0, Hash p1);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ void _SET_ITEM_INTERACTION_CARRY_HASH(Object p0, int p1);
  "calls": 4,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "OBJECT::_SET_ITEM_INTERACTION_CARRY_HASH",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_1444ee0f0: object component 0x21 int +0xa80 = value, deferred via FUN_140651480 when missing; keysbosscleanup calls it with a hash after TASK_CARRIABLE on the object"
+ "evidence": "LOW: object-only, interaction comp 0x21 int +0xa80 (next to the +0xa78 loot hash) = value, deferred when comp missing; keysbosscleanup passes 0x58B8D27E right after TASK_CARRIABLE. Sorts before _SET_ITEM_INTERACTION_HASH."
 }
 ```

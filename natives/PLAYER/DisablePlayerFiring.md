@@ -19,6 +19,7 @@ void DISABLE_PLAYER_FIRING(Any p0, BOOL p1);
  "rva": "0x044FE3D0",
  "calls": 5,
  "arg_cells": 2,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x2970929FD5F9FC89 (DISABLE_PLAYER_FIRING)"
 }
 ```

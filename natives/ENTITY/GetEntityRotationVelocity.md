@@ -20,8 +20,6 @@ Vector3 GET_ENTITY_ROTATION_VELOCITY(Vector3 p0);
  "rva": "0x03C0A740",
  "calls": 13,
  "arg_cells": 2,
- "return_cells": 2,
- "scripthook_vi_guess": "GET_ENTITY_ROTATION_VELOCITY",
- "scripthook_vi_confidence": "inferred-medium"
+ "return_cells": 2
 }
 ```

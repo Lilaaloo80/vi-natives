@@ -1,7 +1,7 @@
 ---
 ns: SCRIPT
 aliases: ["_0xBE7D321792EBCE8B"]
-confidence: rage.tools exe-ghidra-official
+confidence: rage.tools hash-proven
 ---
 ## BG_END_CONTEXT_HASH
 
@@ -20,6 +20,6 @@ void BG_END_CONTEXT_HASH(Hash contextHash);
  "calls": 0,
  "arg_cells": 1,
  "return_cells": 0,
- "evidence": "Removes the hash from the BG manager's context hash set (+0x160 buckets, +0x170 count, freelist +0x178); twin of BG_START_CONTEXT_HASH 0xB233F62AD14982A9"
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x6D1431744182CDE8 (BG_END_CONTEXT_HASH)"
 }
 ```

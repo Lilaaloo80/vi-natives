@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x1A7C08EC2F2AD549
-BOOL _GET_VEHICLE_PED_WOULD_STEAL(Entity p0, Entity p1);
+BOOL _GET_VEHICLE_PED_WOULD_STEAL(Vehicle p0, Ped p1);
 ```
 
 ## Parameters
@@ -23,8 +23,6 @@ BOOL _GET_VEHICLE_PED_WOULD_STEAL(Entity p0, Entity p1);
  "calls": 18,
  "arg_cells": 4,
  "return_cells": 1,
- "estimate": "VEHICLE::_GET_VEHICLE_PED_WOULD_STEAL",
- "estimate_confidence": "low",
- "estimate_evidence": "Vehicle component 0x12 with tag 0xe8d5b353 and flag masks 0x1004/0x2000; returns false when ownership checks (1406033b0/140603420) accept the ped, else true; scripts skip use of the vehicle when true."
+ "evidence": "LOW: vehicle comp 0x12 with tag 0xE8D5B353: true when forced (0x1000) or the ped is not its owner (stealing helpers 1406033b0/140603420) and flag 0x2000 set; scripts then check alarm. Same check as _IS_PED_OPERATING_STOLEN_VEHICLE"
 }
 ```

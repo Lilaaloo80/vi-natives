@@ -50,8 +50,6 @@ end
  "calls": 29,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "PED::_IS_BLOODY",
- "estimate_confidence": "low",
- "estimate_evidence": "ped -> weighted count of ped decals kinds 0x12/0x22/0x42 (excluding 8) >= DAT_14aaf40b4; sibling of 0x20FE5344A5BD5052 (0x14/0x24/0x44) and 0x97604F3347D5F23A; used next to wetness and drunkness for dialogue; window forbids _IS_ANIMAL_SKINNED"
+ "evidence": "Weighted count of ped damage decals kinds 0x12/0x22/0x42 >= threshold 14aaf40b4; exact triplet sibling of _IS_DIRTY (0x10..0x40) and _IS_MUDDY_PED (0x14..0x44); scripts pick dialogue on the player. Window IS_ANY_HOSTILE_PED_NEAR_POINT<X<IS_CONTROL_JUST_PRESSED [RDR2 same native: _IS_ANIMAL_SKINNED] [RDR2 same native: _"
 }
 ```

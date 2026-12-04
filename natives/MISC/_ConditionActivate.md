@@ -1,12 +1,12 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _CONDITION_ACTIVATE
 
 ```c
 // 0xDB9375109C264048
-Hash _CONDITION_ACTIVATE(Any p0);
+int _CONDITION_ACTIVATE(Any* p0);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ Hash _CONDITION_ACTIVATE(Any p0);
  "calls": 860,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "MISC::_CONDITION_ACTIVATE",
- "estimate_confidence": "low",
- "estimate_evidence": "Takes a 3-cell struct {hash,...}, registers the hash in sorted table 0x149df7a18 and active hash set 0x149df7a28 with owner value; 860 calls as if(!D0D3(h)) DB93({h}). Noun unresolved."
+ "evidence": "Struct {hash,data,..,owner}: registers hash in sorted table 149df7a18 and active set 149df7a28, stores owner, returns slot handle. 860 calls as if(!IS_ACTIVE(h)) this({h}). Order Activate<ClearAll(D5FD)<Deactivate.. needs one noun; CONDITION inferred."
 }
 ```

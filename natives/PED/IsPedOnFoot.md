@@ -20,6 +20,7 @@ BOOL IS_PED_ON_FOOT(Ped p0);
  "rva": "0x04BD1280",
  "calls": 235,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x01FEE67DB37F59B2 (IS_PED_ON_FOOT)"
 }
 ```

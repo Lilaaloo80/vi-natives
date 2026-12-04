@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x895D8AE7D61C50ED
-BOOL _GET_SUBSCRIPTION_STATUS();
+int _GET_SUBSCRIPTION_STATUS();
 ```
 
 ## Return value
@@ -18,8 +18,6 @@ BOOL _GET_SUBSCRIPTION_STATUS();
  "calls": 9,
  "arg_cells": 0,
  "return_cells": 1,
- "estimate": "NETWORK::_GET_SUBSCRIPTION_STATUS",
- "estimate_confidence": "low",
- "estimate_evidence": "No args -> 1, 2 or 3 (0 none) from three online-manager DAT_14aad5e08 entitlement checks in order; gamemodes combines ==1 with IS_COMMERCE_DATA_VALID and polls it beside 0x2721."
+ "evidence": "LOW: no args, returns 1/2/3 (0 none) from three checks on online manager 0x14AAD5E08 (same object 0x9C14 refreshes); gamemodes treats IS_COMMERCE_DATA_VALID or ==1 as ready; window GET_STORED_ENTITIES..GET_TIME_DIFFERENCE"
 }
 ```

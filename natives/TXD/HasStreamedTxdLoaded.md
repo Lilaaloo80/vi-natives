@@ -20,6 +20,7 @@ BOOL HAS_STREAMED_TXD_LOADED(Hash p0);
  "rva": "0x044BFB00",
  "calls": 2,
  "arg_cells": 1,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xBE72591D1509FFE4 (HAS_STREAMED_TXD_LOADED)"
 }
 ```

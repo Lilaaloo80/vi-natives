@@ -20,6 +20,7 @@ BOOL IS_ENTITY_UPSIDEDOWN(Entity p0);
  "rva": "0x03C0E6F0",
  "calls": 28,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x109DE3DA41AAD94A (IS_ENTITY_UPSIDEDOWN)"
 }
 ```

@@ -1,6 +1,6 @@
 ---
 ns: GRAPHICS
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _MODIFY_GLOBAL_EFFECT_STRENGTH
 
@@ -20,8 +20,6 @@ void _MODIFY_GLOBAL_EFFECT_STRENGTH(float p0, int p1);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "GRAPHICS::_MODIFY_GLOBAL_EFFECT_STRENGTH",
- "estimate_confidence": "low",
- "estimate_evidence": "stores target strength DAT_147658390 and per-ms rate (target - current DAT_147658394)/duration, stepped each frame; script passes (1.0, 10000) after creating a script area"
+ "evidence": "0x03C0F700->0x03C2AEF0: stores target fRam147658390=target and rate fRam147658398=(target-cur)/durationMs; base twin of 0x03C0F6B0 (_MODIFY_GLOBAL_EFFECT_STRENGTH_TO_ZERO). shared.cs passes (1.0f, 10000) after _CREATE_SCRIPT_AREA. Not MOVE_VEHICLE_DECALS."
 }
 ```

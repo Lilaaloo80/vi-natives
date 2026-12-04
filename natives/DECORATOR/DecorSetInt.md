@@ -44,6 +44,7 @@ print(stored, DecorGetInt(ped, key))
  "rva": "0x03CDA220",
  "calls": 19034,
  "arg_cells": 4,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xE88F4D7F52A6090F (DECOR_SET_INT)"
 }
 ```

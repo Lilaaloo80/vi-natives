@@ -26,6 +26,7 @@ void TASK_GO_TO_COORD_WHILE_AIMING_AT_COORD(Ped p0, Vector3 p1, Vector3 p2, floa
  "rva": "0x044C5F80",
  "calls": 74,
  "arg_cells": 13,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x11315AB3385B8AC0 (TASK_GO_TO_COORD_WHILE_AIMING_AT_COORD)"
 }
 ```

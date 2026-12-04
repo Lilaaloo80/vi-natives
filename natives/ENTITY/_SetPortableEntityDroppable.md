@@ -1,7 +1,7 @@
 ---
 ns: ENTITY
 aliases: ["_SET_PROP_IS_HEAVY"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _SET_PORTABLE_ENTITY_DROPPABLE
 
@@ -21,8 +21,6 @@ void _SET_PORTABLE_ENTITY_DROPPABLE(Entity p0, BOOL p1);
  "calls": 3,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "ENTITY::_SET_PORTABLE_ENTITY_DROPPABLE",
- "estimate_confidence": "low",
- "estimate_evidence": "component 0x2f flags +0x10 bit 2 (adds the component when missing), notifies its listener with 2; set on carried props with 2A60/0AFE, cleared with _SET_ENTITY_CARRYING_FLAG; bit meaning guessed"
+ "evidence": "0x03C15C70->143c241b0 gets/creates comp 0x2f (140adfbd0/14052a0c0), sets bit 2 of +0x10 and notifies listener(comp+0x18,2); overpassidiots/cubanintro/saharadelivery clear beside 0x0AFE & _SET_ENTITY_CARRYING_FLAG; not SET_PICK_UP_BY_CARGOBOB_DISABLED."
 }
 ```

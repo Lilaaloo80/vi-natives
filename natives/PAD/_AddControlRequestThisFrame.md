@@ -54,8 +54,6 @@ end
  "calls": 2317,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "PAD::_ADD_CONTROL_REQUEST_THIS_FRAME",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_1419cfa60(out,1,hash,type 0,layer) under the input registry lock 0x14ab77b98 adds an input preset request; same path as 0xFCF5 with type 0; 2317 calls, result never kept, so read as the per-frame variant"
+ "evidence": "Same input-registry path (lock 0x14ab77b98, FUN_1441ca020) as _ADD_CONTROL_REQUEST but fixed mode 1/type 0; 2317 calls with presets like DisableVehicleExit, result never kept. Sorts just before _ADD_CONTROL_REQUEST."
 }
 ```

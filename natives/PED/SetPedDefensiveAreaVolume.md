@@ -22,6 +22,7 @@ void SET_PED_DEFENSIVE_AREA_VOLUME(Ped p0, Volume p1, BOOL p2, BOOL p3, BOOL p4)
  "rva": "0x03CD80E0",
  "calls": 1321,
  "arg_cells": 6,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xFC3DB99C8144CD81 (SET_PED_DEFENSIVE_AREA_VOLUME)"
 }
 ```

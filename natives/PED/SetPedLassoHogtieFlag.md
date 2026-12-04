@@ -20,6 +20,7 @@ void SET_PED_LASSO_HOGTIE_FLAG(Ped p0, int p1, BOOL p2);
  "rva": "0x04BD96E0",
  "calls": 5,
  "arg_cells": 4,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xAE6004120C18DF97 (SET_PED_LASSO_HOGTIE_FLAG)"
 }
 ```

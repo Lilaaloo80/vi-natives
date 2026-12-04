@@ -1,6 +1,6 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _GET_ALL_ESTATES
 
@@ -22,8 +22,6 @@ Any _GET_ALL_ESTATES(int p0, BOOL p1);
  "calls": 2,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "MISC::_GET_ALL_ESTATES",
- "estimate_confidence": "low",
- "estimate_evidence": "(kind & 0x1f, bool) -> script u32 array built via thread service 0xfb9ed3d410edb0d9 and estate enumerator 142b23ac0; scripts call (0,0) and iterate the hashes; noun guessed"
+ "evidence": "Walks the whole estate definition table 147bd5be8 (the _GET_REAL_ESTATE_HASHES table), keeps entries passing the kind&0x1F filter 1414d9d80, returns a hash array; scripts call (0,0) and iterate. Sorts before DD2D in the GetA.. run"
 }
 ```

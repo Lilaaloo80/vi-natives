@@ -39,6 +39,7 @@ end
  "rva": "0x044C2080",
  "calls": 2197,
  "arg_cells": 1,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xF2C3C9DA47AAA54A (REMOVE_BLIP)"
 }
 ```

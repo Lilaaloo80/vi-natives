@@ -19,6 +19,7 @@ void SET_BOAT_SINKS_WHEN_WRECKED(Vehicle p0, BOOL p1);
  "rva": "0x04A8E810",
  "calls": 9,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x62A6D317A011EA1D (SET_BOAT_SINKS_WHEN_WRECKED)"
 }
 ```

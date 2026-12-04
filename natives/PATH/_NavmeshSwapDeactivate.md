@@ -22,6 +22,6 @@ int _NAVMESH_SWAP_DEACTIVATE(const char* p0);
  "calls": 44,
  "arg_cells": 1,
  "return_cells": 1,
- "evidence": "queues (swap hash, 0) on the same navmesh swap list, returns 1; scripts pair it with DEACTIVATE_INTERIOR_ENTITY_SET; renamed so it sorts after NAVMESH_REQUEST_PATH"
+ "evidence": "queues (swap hash, 0) on the same navmesh swap list, returns 1; scripts pair it with DEACTIVATE_INTERIOR_ENTITY_SET; renamed so it sorts after NAVMESH_REQUEST_PATH [RDR2 same native: _NAVMESH_DEACTIVATE_SWAP] [RDR2 same native: _NAVMESH_DEACTIVATE_SWAP] [RDR2 same native: _NAVMESH_DEACTIVATE_SWAP] [RDR2 same native: _N"
 }
 ```

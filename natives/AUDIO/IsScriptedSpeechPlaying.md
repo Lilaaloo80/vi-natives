@@ -20,6 +20,7 @@ BOOL IS_SCRIPTED_SPEECH_PLAYING(Ped p0);
  "rva": "0x04BF6A30",
  "calls": 394,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xCC9AA18DCC7084F4 (IS_SCRIPTED_SPEECH_PLAYING)"
 }
 ```

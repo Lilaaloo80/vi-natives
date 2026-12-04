@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x8D23E81F25D0258C
-void _TASK_VEHICLE_POSITION_AT_OFFSET(Entity p0, Entity p1, Entity p2, int p3, Hash p4, int p5, float p6, float p7);
+void _TASK_VEHICLE_POSITION_AT_OFFSET(Ped p0, Vehicle p1, Entity p2, int p3, int p4, int p5, float p6, float p7);
 ```
 
 ## Parameters
@@ -27,8 +27,6 @@ void _TASK_VEHICLE_POSITION_AT_OFFSET(Entity p0, Entity p1, Entity p2, int p3, H
  "calls": 30,
  "arg_cells": 11,
  "return_cells": 0,
- "estimate": "TASK::_TASK_VEHICLE_POSITION_AT_OFFSET",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_1444d80e0: TASK_VEHICLE_MISSION builder with mission 0x1b fixed, task 0x1fb fields; scripts target the player's vehicle with pairs (2,1.0,-3.0),(1,0.75,-3.2),(2,0.3,-7.0): hold a lateral/rear offset; 0x6031 is used when the player is on foot"
+ "evidence": "LOW: TASK_VEHICLE_MISSION builder with mission 0x1B fixed, then task 0x1FB fields +0x26A/+0x26C/+0x258/+0x260; scripts target the player's vehicle, style 0x104083, (2.0,1.5)/(2.0,-8.0). Between _PICK_UP_PED and _REMAIN_NEAR."
 }
 ```

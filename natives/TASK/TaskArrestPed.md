@@ -19,6 +19,7 @@ void TASK_ARREST_PED(Ped p0, Ped p1);
  "rva": "0x044C43D0",
  "calls": 26,
  "arg_cells": 4,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xF3B9A78A178572B1 (TASK_ARREST_PED)"
 }
 ```

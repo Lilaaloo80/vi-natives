@@ -19,6 +19,7 @@ void REMOVE_ALL_SHOCKING_EVENTS_OF_TYPE(Hash p0, BOOL p1);
  "rva": "0x03C109F0",
  "calls": 85,
  "arg_cells": 2,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x118873DD538490B4 (REMOVE_ALL_SHOCKING_EVENTS_OF_TYPE)"
 }
 ```

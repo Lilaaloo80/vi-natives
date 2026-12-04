@@ -21,8 +21,6 @@ void _STOP_VEHICLE_ALARM(Vehicle p0, BOOL stopHorn);
  "calls": 12,
  "arg_cells": 3,
  "return_cells": 0,
- "evidence": "If bool, posts the vehicle signal HORN stop (shared with _STOP_VEHICLE_HORN), then zeroes the horn component +0x48; scripts call it beside SET_VEHICLE_ALARM(v,0) and after EXPLODE_VEHICLE. | third blind reading agrees: _STOP_VEHICLE_ALARM",
- "scripthook_vi_guess": "SUPPRESS_NEONS_ON_VEHICLE",
- "scripthook_vi_confidence": "inferred-medium"
+ "evidence": "If bool, posts the vehicle signal HORN stop (shared with _STOP_VEHICLE_HORN), then zeroes the horn component +0x48; scripts call it beside SET_VEHICLE_ALARM(v,0) and after EXPLODE_VEHICLE. | third blind reading agrees: _STOP_VEHICLE_ALARM"
 }
 ```

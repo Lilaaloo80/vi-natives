@@ -1,6 +1,6 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-high
 ---
 ## _CONDITION_IS_ACTIVE
 
@@ -21,8 +21,6 @@ BOOL _CONDITION_IS_ACTIVE(Hash p0);
  "calls": 3702,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "MISC::_CONDITION_IS_ACTIVE",
- "estimate_confidence": "low",
- "estimate_evidence": "Presence test of the hash in active set 0x149df7a28 (via the data-gate helper 0x1400fce80); 3702 calls, typically if(!D0D3(h)) DB93({h})."
+ "evidence": "Probes the open-addressed hash set 0x149df7a28/0x149df7a30 (cleared by _CONTEXT_CLEAR_ALL) for the hash; 3702 calls, typically if(!x) _CONDITION_ACTIVATE(x), args like flowchapter2complete. Between _CONDITION_GET_DATA and _CONTINUE_STORY_MODE"
 }
 ```

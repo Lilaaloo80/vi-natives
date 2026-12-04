@@ -18,8 +18,6 @@ Any _CREATE_ENTITY_OBSERVER();
  "calls": 7,
  "arg_cells": 0,
  "return_cells": 1,
- "estimate": "SCRIPT::_CREATE_ENTITY_OBSERVER",
- "estimate_confidence": "low",
- "estimate_evidence": "Zero-arg factory: 14321c0e0 instantiates native script class 0xBE5C568BB395E251 (pool 0x148012ae0) and returns it. Scripts store it and call Start(entity) on it when the entity exists; purpose of the class is a guess."
+ "evidence": "LOW: 0-arg factory of script class 0xBE5C568BB395E251; registered methods decode (joaat) to Start/Stop/IsRunning; scripts call .Start(ped) (player, partner) with first-person view in shops and .Stop() on exit. Noun guessed."
 }
 ```

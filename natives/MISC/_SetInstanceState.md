@@ -1,6 +1,6 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _SET_INSTANCE_STATE
 
@@ -20,8 +20,6 @@ void _SET_INSTANCE_STATE(int p0, int p1);
  "calls": 8,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "MISC::_SET_INSTANCE_STATE",
- "estimate_confidence": "low",
- "estimate_evidence": "(handle, state) -> 14173cd90 validates the pool DAT_14a922ec8 handle and changes record +0 state: 0->1 starts loading (1418a2d80), 2 queues removal; gamemodes passes 1 and 2 around item loops and callbacks"
+ "evidence": "0x04A8FFC0 (2/0): 0x14173cd90 validates handle in pool 0x14a922ec8 and updates record+0x00 state: 0->1 triggers GUID content load in map 0x14a922c08, 2 queues removal. gamemodes.cs passes 1/2 around item callbacks; ends _SET_INSTANCE_* cluster."
 }
 ```

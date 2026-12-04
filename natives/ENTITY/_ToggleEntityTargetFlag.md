@@ -20,8 +20,6 @@ void _TOGGLE_ENTITY_TARGET_FLAG(Entity p0, BOOL p1);
  "calls": 2,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "ENTITY::_TOGGLE_ENTITY_TARGET_FLAG",
- "estimate_confidence": "low",
- "estimate_evidence": "143c22370: targeting component 0x3b (shared with _SET_ENTITY_TARGETTABLE, SET_ENTITY_CAN_BE_TARGETED_WITHOUT_LOS; created when BOOL and missing) bit 1 of +0x14 set/cleared with change callback 0x21; a script sets it on a door object, clears on cleanup"
+ "evidence": "LOW: targeting component 0x3b (created when true) bit 1 of second flag word +0x14, reason 0x21; bit 0 of that word is _SET_ENTITY_TARGET_ASSIST_ENABLED. Script sets it on a door object, clears on cleanup. Sits after SUPPRESS_SHOCKING_EVENTS_NEXT_FRAME."
 }
 ```

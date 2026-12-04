@@ -24,8 +24,6 @@ void _SET_PLAYER_ACTION_PROMPT_KEY_MASH_PARAMS(int p0, int p1, float p2, float p
  "calls": 3,
  "arg_cells": 6,
  "return_cells": 0,
- "estimate": "PLAYER::_SET_PLAYER_ACTION_PROMPT_KEY_MASH_PARAMS",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_1445113b0 cancels option type 0x787059cb and queues a five-value command; callers pass (35,3.0,6.0,1000,0.5)/(20,3.0,5.0,700,0): a press-count mode like a mash prompt"
+ "evidence": "LOW: requests input mode 0x787059CB and queues command 0x146625c30 with five values; callers pass (20,3.0,5.0,700,0), (13,1.0,1.3,800,0), (35,3.0,6.0,1000,0.5): a press-count mash. Field roles guessed"
 }
 ```

@@ -1,6 +1,6 @@
 ---
 ns: NETWORK
-confidence: rage.tools listing
+confidence: rage.tools hash-proven
 ---
 ## NETWORK_TRY_ACCESS_TUNABLE_BOOL_HASH
 
@@ -22,6 +22,7 @@ BOOL NETWORK_TRY_ACCESS_TUNABLE_BOOL_HASH(Hash p0, Hash p1, BOOL p2);
  "rva": "0x04C17F00",
  "calls": 9,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xB2AD5D29A99D4B26 (NETWORK_TRY_ACCESS_TUNABLE_BOOL_HASH)"
 }
 ```

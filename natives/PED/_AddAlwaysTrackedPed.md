@@ -21,8 +21,6 @@ BOOL _ADD_ALWAYS_TRACKED_PED(Ped p0);
  "calls": 8,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "PED::_ADD_ALWAYS_TRACKED_PED",
- "estimate_confidence": "low",
- "estimate_evidence": "Appends the ped pool handle to the global growable list DAT_147b942c0 if absent; returns false if already listed. Called on spawned cops and race drivers after setup. Not ADD_BLIP_FOR_ENTITY: no blip, returns bool."
+ "evidence": "LOW: appends ped pool handle to global growable list 0x147b942c0 (count +bc), false if already listed; a ped-gathering pass (0x1451ac390) always walks that list. Twin of EA9F REMOVE. Cops in dirtracerfinale. Window ACTIVATE_GOAL_CONTEXT..ADD_DECAL."
 }
 ```

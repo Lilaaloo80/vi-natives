@@ -1,7 +1,7 @@
 ---
 ns: VEHICLE
 aliases: ["_SET_DRIVER_AI_STATE"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _SET_DRIVER_PRESET_FOR_VEHICLE
 
@@ -21,8 +21,6 @@ void _SET_DRIVER_PRESET_FOR_VEHICLE(Vehicle p0, int p1);
  "calls": 9,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "VEHICLE::_SET_DRIVER_PRESET_FOR_VEHICLE",
- "estimate_confidence": "low",
- "estimate_evidence": "Vehicle driver-AI component (shared with TASK_HELI_CHASE) +0xcc8 state machine switched to table entry for int<33 if differs from +0xe78; scripts pass 16 before waypoint playback, 4 for racing, 0 to reset."
+ "evidence": "0x04A8C120->0x04aa5e90: checks presetIndex<33, resolves CVehicle AI comp (0x141155000), copies 0x1b0-byte tuning entry from 0x147c363c0 to comp+0xcc8 if +0xe78 differs; scripts pass 3/4/16/0. Window REQUEST_WEAPON_HIGH_DETAIL_MODEL..SET_PED_DROPS_INVENTORY_WEAPON."
 }
 ```

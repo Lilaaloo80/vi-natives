@@ -1,7 +1,7 @@
 ---
 ns: STATS
 aliases: ["_STAT_ITEM_CONSUMED_BY_PED"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _STAT_ITEM_CONSUMED
 
@@ -22,8 +22,6 @@ void _STAT_ITEM_CONSUMED(Object p0, Hash p1, BOOL p2);
  "calls": 7,
  "arg_cells": 4,
  "return_cells": 0,
- "estimate": "STATS::_STAT_ITEM_CONSUMED",
- "estimate_confidence": "low",
- "estimate_evidence": "Resolves an object, its carriable item; unless the flag is set derives food 0xA34B1939 / drink 0x543652CE from item tags, then logs via 143332580; scripts pass props with Hash(food)/Hash(drink)."
+ "evidence": "Resolves object + carriable item; unless flag set derives food 0xA34B1939/drink 0x543652CE from item tags, logs via 143332580; clubscuffle passes prop, Hash(food), 0. Sorts IdSetInt..LogElapsedTime."
 }
 ```

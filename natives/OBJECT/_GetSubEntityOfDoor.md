@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xCE5A199ACE0F5739
-Entity _GET_SUB_ENTITY_OF_DOOR(Any p0);
+Entity _GET_SUB_ENTITY_OF_DOOR(Hash p0);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ Entity _GET_SUB_ENTITY_OF_DOOR(Any p0);
  "calls": 10,
  "arg_cells": 1,
  "return_cells": 2,
- "estimate": "OBJECT::_GET_SUB_ENTITY_OF_DOOR",
- "estimate_confidence": "low",
- "estimate_evidence": "Door id -> FUN_140686700 door record -> entity of +0x2C -> a linked child entity (child list or handle +0x3d0), returned as a 2-cell entity; scripts pass _GET_DOOR_FROM_HASH and check DOES_ENTITY_EXIST."
+ "evidence": "LOW: door record (140686700) -> door object (+0x2C) -> child entity via fragment child vcall 0x238 or linked handle +0x3D0 with an interaction component; returns 2-cell entity. Scripts pass _GET_DOOR_FROM_HASH and set interaction flags on it."
 }
 ```

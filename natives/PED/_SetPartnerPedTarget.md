@@ -23,8 +23,6 @@ BOOL _SET_PARTNER_PED_TARGET(Ped p0, Ped p1, BOOL p2);
  "calls": 1,
  "arg_cells": 5,
  "return_cells": 1,
- "estimate": "PED::_SET_PARTNER_PED_TARGET",
- "estimate_confidence": "low",
- "estimate_evidence": "(ped,ped,bool)->bool: FUN_144be2610 takes the task object at +0x1dc0 of the first ped's motion component (class 0x62C05182), checks both peds, stores the second ped's pool index at +0x74 and the bool in +0x12d, returns true; one club party script pairs two perschar peds."
+ "evidence": "LOW: both peds must be protagonists (jason/lucia); on ped1's partner-motion object (+0x1dc0, class 0x62C05182, see _SET_PED_KEEP_PARTNER_MOTION) stores ped2 index +0x74, bool +0x12d, time +0x78; returns true. Window _SET_PAD.. < name < SET_PED_ACCURACY"
 }
 ```

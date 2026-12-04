@@ -20,8 +20,6 @@ void _SET_IS_SCRIPT_CONTROLLED_VEHICLE(Vehicle p0, BOOL p1);
  "calls": 101,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "VEHICLE::_SET_IS_SCRIPT_CONTROLLED_VEHICLE",
- "estimate_confidence": "low",
- "estimate_evidence": "(vehicle, bool) -> vehicle AI component 0x30011 (144e24670) flags +0x14 bit9, change notification 0x29; set 1 after TASK_VEHICLE_FOLLOW_WAYPOINT_RECORDING and paired with 0xA802; 102 call sites; noun guessed"
+ "evidence": "LOW: vehicle behaviour flag 41 (AI comp 144e24670 +0x14 bit9, notify 0x29), next to _SET_LAW_IGNORE_VEHICLE's flag 42 and co-used 17x with it after waypoint tasks. Noun guessed; window SetInteriorDirtLevel..SetLaneIndex."
 }
 ```

@@ -26,6 +26,6 @@ BOOL _INVENTORY_GET_CHILDREN_IN_SLOT_ITEM(int p0, Any* p1, Hash p2, int p3, Any*
  "calls": 6,
  "arg_cells": 5,
  "return_cells": 1,
- "evidence": "(inventoryId, &parentGuid, slotHash, index, &itemData 64 bytes) -> bool: shared.cs bounds index by INVENTORY_GET_CHILDREN_IN_SLOT_COUNT(inventory, &guid, slot) then calls this to fill the item data (slot literals 0x9FD13851, 0x7A78C04D); core 143ea8280; X_ITEM sorts after X_COUNT, before INVENTORY_GET_GUID_FROM_ITEMID; RDR2 INVENTORY_GET_INVENTORY_ITEM_EQUIPPED_IN_SLOT does not sort here"
+ "evidence": "(inventoryId, &parentGuid, slotHash, index, &itemData 64 bytes) -> bool: shared.cs bounds index by INVENTORY_GET_CHILDREN_IN_SLOT_COUNT(inventory, &guid, slot) then calls this to fill the item data (slot literals 0x9FD13851, 0x7A78C04D); core 143ea8280; X_ITEM sorts after X_COUNT, before INVENTORY_GET_GUID_FROM_ITEMID;"
 }
 ```

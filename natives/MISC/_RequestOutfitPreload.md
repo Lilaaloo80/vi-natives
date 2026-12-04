@@ -54,8 +54,6 @@ ReleaseRequestHandle(lo, hi)
  "calls": 14,
  "arg_cells": 1,
  "return_cells": 2,
- "estimate": "MISC::_REQUEST_OUTFIT_PRELOAD",
- "estimate_confidence": "low",
- "estimate_evidence": "hash 0 gives the null handle; else looks the outfit up (shared with _REQUEST_OUTFIT_NAMED) and creates a type-6 request, returning a 12-byte handle that 0x73D9 releases; scripts request several global outfit hashes"
+ "evidence": "LOW: 0 -> null handle; else outfit preset lookup shared with _REQUEST_OUTFIT_NAMED and a type-6 request, returning a 2-cell (12-byte) handle that _RELEASE_REQUEST_HANDLE frees; yardsale requests five global presets."
 }
 ```

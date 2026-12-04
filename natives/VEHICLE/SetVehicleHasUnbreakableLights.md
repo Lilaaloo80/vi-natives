@@ -19,6 +19,7 @@ void SET_VEHICLE_HAS_UNBREAKABLE_LIGHTS(Vehicle p0, BOOL p1);
  "rva": "0x04A93720",
  "calls": 52,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xC903855E028A05F2 (SET_VEHICLE_HAS_UNBREAKABLE_LIGHTS)"
 }
 ```

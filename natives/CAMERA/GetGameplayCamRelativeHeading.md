@@ -17,6 +17,7 @@ float GET_GAMEPLAY_CAM_RELATIVE_HEADING();
  "rva": "0x03CD1F00",
  "calls": 13,
  "arg_cells": 0,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xC4ABF536048998AA (GET_GAMEPLAY_CAM_RELATIVE_HEADING)"
 }
 ```

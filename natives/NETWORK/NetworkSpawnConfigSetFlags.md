@@ -18,6 +18,7 @@ void NETWORK_SPAWN_CONFIG_SET_FLAGS(int p0);
  "rva": "0x04C15800",
  "calls": 1,
  "arg_cells": 1,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xF94A0D5B254375DF (NETWORK_SPAWN_CONFIG_SET_FLAGS)"
 }
 ```

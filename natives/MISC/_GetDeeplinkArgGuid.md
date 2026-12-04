@@ -1,12 +1,12 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _GET_DEEPLINK_ARG_GUID
 
 ```c
 // 0xE56563B97106A934
-BOOL _GET_DEEPLINK_ARG_GUID(int p0, Any p1);
+BOOL _GET_DEEPLINK_ARG_GUID(Hash p0, Any* p1);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ BOOL _GET_DEEPLINK_ARG_GUID(int p0, Any p1);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "MISC::_GET_DEEPLINK_ARG_GUID",
- "estimate_confidence": "low",
- "estimate_evidence": "Same argument store as 0x9887; 1429304d0 converts the text through 143dfd980 into a 16-byte value the script turns into a 20-byte struct; returns found. Second of the four typed getters (BOOL < GUID < HASH < INT)."
+ "evidence": "2/1: same deeplink argument map as _GET_DEEPLINK_ARG_BOOL; 143dfd980 validates hex/-{} text of 32-38 chars and parses it into a 16-byte GUID at *out; returns found. shared.cs tries it in the typed getter chain."
 }
 ```

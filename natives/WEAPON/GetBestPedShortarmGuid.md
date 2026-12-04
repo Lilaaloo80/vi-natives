@@ -21,6 +21,7 @@ void GET_BEST_PED_SHORTARM_GUID(Ped p0, Any* p1, BOOL p2, BOOL p3);
  "rva": "0x04A81F40",
  "calls": 8,
  "arg_cells": 5,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xF52BD94B47CCF736 (GET_BEST_PED_SHORTARM_GUID)"
 }
 ```

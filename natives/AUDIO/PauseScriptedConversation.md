@@ -22,6 +22,7 @@ void PAUSE_SCRIPTED_CONVERSATION(int p0, BOOL p1, BOOL p2, BOOL p3, BOOL p4);
  "rva": "0x04BF70D0",
  "calls": 441,
  "arg_cells": 5,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x8530AD776CD72B12 (PAUSE_SCRIPTED_CONVERSATION)"
 }
 ```

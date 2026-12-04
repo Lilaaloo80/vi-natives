@@ -1,12 +1,12 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _REQUEST_ENVIRONMENT_PRESET
 
 ```c
 // 0x5F1FCCF0AE7A57DB
-BOOL _REQUEST_ENVIRONMENT_PRESET(int p0);
+BOOL _REQUEST_ENVIRONMENT_PRESET(Hash p0);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ BOOL _REQUEST_ENVIRONMENT_PRESET(int p0);
  "calls": 5,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "MISC::_REQUEST_ENVIRONMENT_PRESET",
- "estimate_confidence": "low",
- "estimate_evidence": "inserts the hash for the current script thread into the map of singleton 0x14856e340 (SET_SNOW subsystem); scripts call it during setup beside TEXT_BLOCK_REQUEST; 0x3CFD releases and 0x53E6 tests the same hash"
+ "evidence": "Inserts the hash for the current script thread into singleton 0x14856e340's map; twin of _RELEASE_ENVIRONMENT_PRESET (0x3CFD, same map) and polled by 0x53E6; called at setup beside TEXT_BLOCK_REQUEST. Window REPORT_POLICE..RESET_PLAYER_ARREST"
 }
 ```

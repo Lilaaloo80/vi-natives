@@ -21,8 +21,6 @@ void _SET_OBJECT_ENABLE_FRAGMENT_BREAKING(Object p0, BOOL p1);
  "calls": 1,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "OBJECT::_SET_OBJECT_ENABLE_FRAGMENT_BREAKING",
- "estimate_confidence": "low",
- "estimate_evidence": "Object component (144dd11e0, same flag word as _SET_OBJECT_KICKABLE) +0x304 bit31 = toggle; one call clears it after DETACH_ENTITY beside _SET_OBJECT_BREAK_SCALE(0) and _UNLATCH_OBJECT_JOINT; breakage meaning a guess"
+ "evidence": "LOW: object component +0x304 bit 31 = toggle (bit 29 is 0x8321, bit 23 _SET_OBJECT_KICKABLE); one call clears it after DETACH_ENTITY beside _SET_OBJECT_FRAG_BREAK_SCALE(0) and _UNLATCH_OBJECT_JOINT; sorts after 0x2634."
 }
 ```

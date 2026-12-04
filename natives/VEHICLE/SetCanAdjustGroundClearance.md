@@ -19,6 +19,7 @@ void SET_CAN_ADJUST_GROUND_CLEARANCE(Vehicle p0, BOOL p1);
  "rva": "0x04A8E8C0",
  "calls": 3,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xA7DCDF4DED40A8F4 (SET_CAN_ADJUST_GROUND_CLEARANCE)"
 }
 ```

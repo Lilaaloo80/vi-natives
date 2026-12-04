@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x34C4F8991623E404
-void _EVICT_IPL_HASH(Any p0);
+void _EVICT_IPL_HASH(Hash p0);
 ```
 
 ## Parameters
@@ -20,8 +20,6 @@ void _EVICT_IPL_HASH(Any p0);
  "calls": 1,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "STREAMING::_EVICT_IPL_HASH",
- "estimate_confidence": "low",
- "estimate_evidence": "14446bbf0 looks the key up in the hash set 149df7930 shared with REQUEST_IPL_HASH internals, clears the entry's pending flag and queues (key, 0) on list 149df7990; native.cs wraps it right after REMOVE_IPL_HASH; verb is a guess"
+ "evidence": "LOW: 14446bbf0 finds the 64-bit IPL hash in set 149df7930 (shared with _RELEASE/_UNLOAD_IPL_HASH), clears its pending flag and queues (key,0) on list 149df7990; native.cs wraps it after REMOVE_IPL_HASH. Sorts DOES_SCRIPT.. < x < FACTION_.."
 }
 ```

@@ -24,8 +24,6 @@ Returns 3 cells.
  "calls": 3,
  "arg_cells": 2,
  "return_cells": 3,
- "estimate": "ITEMDATABASE::_GET_MODEL_PART_OFFSET",
- "estimate_confidence": "low",
- "estimate_evidence": "(key, index) -> 3-cell struct through 1424e88a0 (1414890f0 init, 1424e8790 sorted 0x70-stride table at 14763b978); callers pair it with ITEMDATABASE fill-out calls; noun guessed."
+ "evidence": "LOW: (model key, index 0/1) -> sorted 0x70-stride table 14763b978; returns the vector at entry +0x38 (index 0) or +0x4c (else), 3 cells; shared reads [0] of both for _GET_VEHICLE_MODEL_FROM_ITEM. Noun guessed."
 }
 ```

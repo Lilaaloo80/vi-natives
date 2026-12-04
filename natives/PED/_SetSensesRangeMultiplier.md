@@ -22,8 +22,6 @@ BOOL _SET_SENSES_RANGE_MULTIPLIER(Ped p0, float p1);
  "calls": 9,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "PED::_SET_SENSES_RANGE_MULTIPLIER",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_144bdf510: when value <= a global maximum, writes it to both +0x1574 and +0x1578 of ped component 0x25 and returns true. Scripts pass 3.0, 1, 0.5 or 0.1 while setting up combat/flee config flags."
+ "evidence": "LOW: if value <= global max writes it to +0x1574 and +0x1578 of ped comp 0x25 (beside +0x1570 accuracy-vs-player) and returns true. Scripts pass 3.0/1.0/0.5/0.1 with flee/combat setup. Noun unproven."
 }
 ```

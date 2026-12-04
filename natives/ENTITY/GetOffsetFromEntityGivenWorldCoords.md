@@ -21,6 +21,7 @@ Vector3 GET_OFFSET_FROM_ENTITY_GIVEN_WORLD_COORDS(Entity p0, Vector3 p1);
  "rva": "0x03C0BC90",
  "calls": 130,
  "arg_cells": 4,
- "return_cells": 2
+ "return_cells": 2,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x497C6B1A2C9AE69C (GET_OFFSET_FROM_ENTITY_GIVEN_WORLD_COORDS)"
 }
 ```

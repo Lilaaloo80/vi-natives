@@ -29,6 +29,7 @@ Pickup CREATE_PICKUP(Hash p0, Vector3 p1, Hash p2, int p3, BOOL p4, Hash p5, int
  "rva": "0x04C12CA0",
  "calls": 4,
  "arg_cells": 12,
- "return_cells": 2
+ "return_cells": 2,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xFBA08C503DD5FA58 (CREATE_PICKUP)"
 }
 ```

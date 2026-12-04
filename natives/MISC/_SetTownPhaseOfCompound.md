@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x77949F0967B23000
-void _SET_TOWN_PHASE_OF_COMPOUND(int p0, int p1);
+void _SET_TOWN_PHASE_OF_COMPOUND(Hash p0, Hash p1);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ void _SET_TOWN_PHASE_OF_COMPOUND(int p0, int p1);
  "calls": 123,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "MISC::_SET_TOWN_PHASE_OF_COMPOUND",
- "estimate_confidence": "low",
- "estimate_evidence": "143c23650: looks up state hash in compound's state list, refuses if current state (+0x58) has higher priority byte, else stores it and posts a compound event; 123 sites pair it with _SET_STATE_FLAG_OF_COMPOUND(c,2,1,0); noun TOWN chosen to sort after _SET_TOTAL_OF_TERRITORY_STAT"
+ "evidence": "LOW: finds the hash in the compound's state list, refuses if current state +0x58 (read by _IS_TOP_STATE_OF_COMPOUND) has higher priority, else stores it and posts an event. Must sort after _SET_TOTAL_OF_TERRITORY_STAT, so not TOP_STATE."
 }
 ```

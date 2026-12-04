@@ -19,6 +19,7 @@ void SET_DRIVER_ABILITY(Ped p0, float p1);
  "rva": "0x04BD6770",
  "calls": 28,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xB195FFA8042FC5C3 (SET_DRIVER_ABILITY)"
 }
 ```

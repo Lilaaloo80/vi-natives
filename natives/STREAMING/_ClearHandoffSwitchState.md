@@ -17,8 +17,6 @@ void _CLEAR_HANDOFF_SWITCH_STATE();
  "calls": 2,
  "arg_cells": 0,
  "return_cells": 0,
- "estimate": "STREAMING::_CLEAR_HANDOFF_SWITCH_STATE",
- "estimate_confidence": "low",
- "estimate_evidence": "if 1476d4d68 is set and no switch is in progress, clears it and the switch state, calls the SET_NO_LOADING_SCREEN core and resets the IPL flag list 147c26164; story000 cleanup"
+ "evidence": "LOW: if 1476d4d68 (set by the _START_PLAYER_*_SWITCH natives) is 1 and no switch runs, clears it and +0x40/+0x50/+0x58, calls the SET_NO_LOADING_SCREEN core and resets the IPL flag lists 147c26164/124; story000 cleanup."
 }
 ```

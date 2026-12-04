@@ -28,6 +28,7 @@ void TASK_GO_STRAIGHT_TO_COORD(Ped p0, float p1, float p2, float p3, float p4, A
  "rva": "0x044C5BE0",
  "calls": 183,
  "arg_cells": 12,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xD76B57B44F1E6F8B (TASK_GO_STRAIGHT_TO_COORD)"
 }
 ```

@@ -1,13 +1,13 @@
 ---
 ns: ITEMDATABASE
 aliases: ["_ITEMDATABASE_GET_ITEM_RESTRICTIONS"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _ITEMDATABASE_GET_ITEM_SET_ENTRIES
 
 ```c
 // 0x5A40EA054C33F259
-Entity _ITEMDATABASE_GET_ITEM_SET_ENTRIES(int p0, int p1, int p2);
+Any _ITEMDATABASE_GET_ITEM_SET_ENTRIES(Hash p0, Hash p1, int p2);
 ```
 
 ## Parameters
@@ -24,8 +24,6 @@ Entity _ITEMDATABASE_GET_ITEM_SET_ENTRIES(int p0, int p1, int p2);
  "calls": 11,
  "arg_cells": 3,
  "return_cells": 2,
- "estimate": "ITEMDATABASE::_ITEMDATABASE_GET_ITEM_SET_ENTRIES",
- "estimate_confidence": "low",
- "estimate_evidence": "DB 14abb8e50 tree: finds the root record by hash, then (subset != 0) the node by recursive child search, returns its entry list (+0x18/+0x20, 0x18-byte elements) as a 2-cell array; scripts copy it into a typed array."
+ "evidence": "DB 14abb8e50: bsearch root by key; subset 0 -> root entries (+0x18/+0x20), else recursive child search for the id -> its entries; returns a 2-cell script array of 0x18-byte elements. Third arg unused (scripts pass 0)."
 }
 ```

@@ -19,6 +19,7 @@ void SET_PED_AS_GROUP_MEMBER(Ped p0, Entity p1);
  "rva": "0x04BD7B80",
  "calls": 232,
  "arg_cells": 4,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x9F3480FE65DB31B5 (SET_PED_AS_GROUP_MEMBER)"
 }
 ```

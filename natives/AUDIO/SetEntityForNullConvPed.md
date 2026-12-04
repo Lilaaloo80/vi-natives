@@ -20,6 +20,7 @@ void SET_ENTITY_FOR_NULL_CONV_PED(int p0, Hash p1, Entity p2);
  "rva": "0x04BF8990",
  "calls": 114,
  "arg_cells": 4,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x892B6AB8F33606F5 (SET_ENTITY_FOR_NULL_CONV_PED)"
 }
 ```

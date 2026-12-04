@@ -23,6 +23,7 @@ void TASK_TURN_PED_TO_FACE_ENTITY(Ped p0, Entity p1, int p2, float p3, float p4,
  "rva": "0x044C87F0",
  "calls": 2056,
  "arg_cells": 8,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x5AD23D40115353AC (TASK_TURN_PED_TO_FACE_ENTITY)"
 }
 ```

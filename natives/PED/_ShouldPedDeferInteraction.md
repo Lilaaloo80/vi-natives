@@ -22,8 +22,6 @@ BOOL _SHOULD_PED_DEFER_INTERACTION(Ped p0, BOOL p1);
  "calls": 14,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "PED::_SHOULD_PED_DEFER_INTERACTION",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_1421444b0: ped component 0x10 (FUN_144fc0590); true when byte +0x247 is set, or when the argument is set and +0x248 is. Scripts test it (arg 1) on the player and partner to refuse starting an interaction."
+ "evidence": "LOW: law comp slot 0x10: true when byte +0x247 set, or arg set and +0x248 set (siblings +0x244/+0x245). story000 tests (ped,1) on player and partner to refuse starting an interaction. Window ShootTrigger..<x<ShouldPerschar."
 }
 ```

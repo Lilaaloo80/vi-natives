@@ -1,7 +1,7 @@
 ---
 ns: PED
 aliases: ["_GET_BUDDIES_OF_PED"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _GET_CHARACTER_BUDDIES
 
@@ -23,8 +23,6 @@ int _GET_CHARACTER_BUDDIES(Ped p0, Any* p1);
  "calls": 78,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "PED::_GET_CHARACTER_BUDDIES",
- "estimate_confidence": "low",
- "estimate_evidence": "ped component FUN_145226dc0 list at +0x680: appends each other entity of type 3 except the ped itself to the array, returns count; scripts call with PLAYER_PED_ID and foreach the handles"
+ "evidence": "buddy component (beside +0x688 buddy-mode bit) +0x680 group tag: lists every other type-3 ped with it into the array, returns count; scripts gate it on 0xB35B and re-group each. Window CARRIER_AS_MOUNT..CHARACTER_CARRYING"
 }
 ```

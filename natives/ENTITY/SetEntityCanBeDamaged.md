@@ -19,6 +19,7 @@ void SET_ENTITY_CAN_BE_DAMAGED(Entity p0, BOOL p1);
  "rva": "0x03C13310",
  "calls": 256,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x0D06D522B90E861F (SET_ENTITY_CAN_BE_DAMAGED)"
 }
 ```

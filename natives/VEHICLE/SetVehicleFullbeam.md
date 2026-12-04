@@ -19,8 +19,6 @@ void SET_VEHICLE_FULLBEAM(Vehicle p0, BOOL p1);
  "rva": "0x04A93480",
  "calls": 54,
  "arg_cells": 3,
- "return_cells": 0,
- "scripthook_vi_guess": "SET_VEHICLE_FULLBEAM",
- "scripthook_vi_confidence": "inferred-medium"
+ "return_cells": 0
 }
 ```

@@ -1,7 +1,7 @@
 ---
 ns: PLAYER
 aliases: ["_GET_MAPPED_INPUT_FOR_PLAYER_ACTION"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _GET_LOCAL_PLAYER_INPUT_FOR_INTERACTION
 
@@ -22,8 +22,6 @@ int _GET_LOCAL_PLAYER_INPUT_FOR_INTERACTION(int p0);
  "calls": 10,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "PLAYER::_GET_LOCAL_PLAYER_INPUT_FOR_INTERACTION",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_144517c10: current player action (FUN_1409e4c30, type 0xD5CBB7E8) input id +0x2E8/+0x2EA mapped through the control set (FUN_140bb77e0 -> +0x128); scripts pass the result straight to 0xA1607A446D5B2865"
+ "evidence": "FUN_144517c10: interaction (class 0xD5CBB7E8) input id +0x2E8/+0x2EA mapped through the local control set (FUN_140bb77e0 -> +0x128); result fed to PAD._GET_INPUT_ACTION_FOR_SCRIPT. Window forces GetLocalPlayer*: InfoMapValue<X<InteractionActive"
 }
 ```

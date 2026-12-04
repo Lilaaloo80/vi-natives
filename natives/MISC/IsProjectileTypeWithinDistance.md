@@ -23,6 +23,7 @@ BOOL IS_PROJECTILE_TYPE_WITHIN_DISTANCE(Vector3 p0, Hash p1, float p2, BOOL p3);
  "rva": "0x03E8C510",
  "calls": 16,
  "arg_cells": 5,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xF51C9BAAD9ED64C4 (IS_PROJECTILE_TYPE_WITHIN_DISTANCE)"
 }
 ```

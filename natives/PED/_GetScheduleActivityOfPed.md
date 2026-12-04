@@ -21,8 +21,6 @@ int _GET_SCHEDULE_ACTIVITY_OF_PED(Ped p0);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "PED::_GET_SCHEDULE_ACTIVITY_OF_PED",
- "estimate_confidence": "low",
- "estimate_evidence": "ped -> FUN_1424dac70: task slot 0x78 in +0x650 or perschar record (+0x48 via the perschar lookup) -> returns **(+0x10) id; one script ORs it with PED_HAS_USE_SCENARIO_TASK and _GET_SCRIPTED_DYNAMIC_BEHAVIOUR_OF_PED as a busy test; noun guessed"
+ "evidence": "LOW: ped's schedule (task 0x78 record in pool 0x149e24cc0 of _TASK_USE_SCHEDULE_SET, else perschar record) -> returns **(+0x10) id; script ORs it with PED_HAS_USE_SCENARIO_TASK as a busy test; sorts ScheduleActive..ScheduleCurrent"
 }
 ```

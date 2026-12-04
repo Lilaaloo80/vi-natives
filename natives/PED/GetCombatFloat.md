@@ -21,6 +21,7 @@ float GET_COMBAT_FLOAT(Ped p0, int p1);
  "rva": "0x03CD0FA0",
  "calls": 1,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x52DFF8A10508090A (GET_COMBAT_FLOAT)"
 }
 ```

@@ -1,13 +1,13 @@
 ---
 ns: PED
 aliases: ["_REQUEST_PED_DETACH_PROPS_AT_SLOTS"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _REQUEST_PED_ATTACH_SLOT_PROPS_VISIBILITY
 
 ```c
 // 0xD3DC4A2C27EBE4E7
-void _REQUEST_PED_ATTACH_SLOT_PROPS_VISIBILITY(Ped p0, Any p1, BOOL p2);
+void _REQUEST_PED_ATTACH_SLOT_PROPS_VISIBILITY(Ped p0, Any* p1, BOOL p2);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ void _REQUEST_PED_ATTACH_SLOT_PROPS_VISIBILITY(Ped p0, Any p1, BOOL p2);
  "calls": 10,
  "arg_cells": 4,
  "return_cells": 0,
- "estimate": "PED::_REQUEST_PED_ATTACH_SLOT_PROPS_VISIBILITY",
- "estimate_confidence": "low",
- "estimate_evidence": "Same body as 0x4C1B but on the objects in the attach slots named by the hash array (140545750 slot lookup); scripts pass {human_left_hand, human_right_hand} or {human_rucksack_back, human_duffle_back} with 0; undone by 0xFF89."
+ "evidence": "Same body as 0x4C1B limited to objects in the attach slots of the hash array (human_left_hand/right_hand, rucksack/duffle back); undone by 0xFF89 _RESET_ATTACH_SLOT_PROPS_VISIBILITY. Sits after 0x4C1B, before 0x7564"
 }
 ```

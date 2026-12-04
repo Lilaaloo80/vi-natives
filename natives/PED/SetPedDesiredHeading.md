@@ -19,6 +19,7 @@ void SET_PED_DESIRED_HEADING(Ped p0, float p1);
  "rva": "0x04BD89B0",
  "calls": 6,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xAA5A7ECE2AA8FE70 (SET_PED_DESIRED_HEADING)"
 }
 ```

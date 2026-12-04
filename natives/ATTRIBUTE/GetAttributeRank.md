@@ -21,6 +21,7 @@ int GET_ATTRIBUTE_RANK(Ped p0, int p1);
  "rva": "0x04BF3BE0",
  "calls": 30,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xA4C8E23E29040DE0 (GET_ATTRIBUTE_RANK)"
 }
 ```

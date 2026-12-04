@@ -19,6 +19,7 @@ void SET_TRAIN_CRUISE_SPEED(Vehicle p0, float p1);
  "rva": "0x04A91610",
  "calls": 32,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x01021EB2E96B793C (SET_TRAIN_CRUISE_SPEED)"
 }
 ```

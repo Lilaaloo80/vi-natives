@@ -1,12 +1,12 @@
 ---
 ns: AITRANSPORT
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _GET_TRANSPORT_ACCESS_FOR_SEAT
 
 ```c
 // 0xCA9809B20288AFF2
-void _GET_TRANSPORT_ACCESS_FOR_SEAT(Vehicle p0, int p1, Any p2, Any p3);
+void _GET_TRANSPORT_ACCESS_FOR_SEAT(Vehicle p0, int p1, Any* p2, Any* p3);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ void _GET_TRANSPORT_ACCESS_FOR_SEAT(Vehicle p0, int p1, Any p2, Any p3);
  "calls": 2,
  "arg_cells": 5,
  "return_cells": 0,
- "estimate": "AITRANSPORT::_GET_TRANSPORT_ACCESS_FOR_SEAT",
- "estimate_confidence": "low",
- "estimate_evidence": "Seats component (144eb3780) validates seat+1 and 141fdaef0 writes two seat booleans; script proceeds when the first is set; sorts GetSeatPedIsUsing..GetTransportConfigFlag"
+ "evidence": "Validates seat+1 on the layout, writes seat-info +0x34 bits15/16 to the two outputs, then occupied seats with bits18/19 clear them. shared.cs proceeds when the first is set. Window GetSeatPedIsUsing..GetTransportConfigFlag."
 }
 ```

@@ -1,6 +1,6 @@
 ---
 ns: PED
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _RESET_TUNING_PRESET
 
@@ -16,8 +16,6 @@ void _RESET_TUNING_PRESET();
  "calls": 3,
  "arg_cells": 0,
  "return_cells": 0,
- "estimate": "PED::_RESET_TUNING_PRESET",
- "estimate_confidence": "low",
- "estimate_evidence": "() -> 141d6c090 points 0x146dd5860 back at the default record 0x14a9e8a40; 0xB51AA43C1C6F19CA selects a record by hash from the sorted 0x88-byte table into the same pointer; called in club script cleanup"
+ "evidence": "0x04BD5480->FUN_141d6c090 resets global 0x146dd5860 to default 0x88-byte record 0x14a9e8a40, undoing 0xB51AA43C1C6F19CA (sorted table 0x14a9e8a30 lookup); cleanup calls in clublaunchparty/moteldrivetotown/0x1B8BD131. Not RESET_AI_WEAPON_DAMAGE_MODIFIER."
 }
 ```

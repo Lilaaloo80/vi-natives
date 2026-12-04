@@ -20,8 +20,6 @@ void _UNREGISTER_LAW_RECORD_UPDATE_CALLBACK(Any p0);
  "calls": 1,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "LAW::_UNREGISTER_LAW_RECORD_UPDATE_CALLBACK",
- "estimate_confidence": "low",
- "estimate_evidence": "143c1b5e0: the list-1 twin of 0xC97E over the same callback map 0x147bdbbb0; shared.cs removes func_511F7A, the delegate 0x2979 registered."
+ "evidence": "LOW: list-1 twin of 0xC97E over callback map 0x147bdbbb0; shared.cs removes func_511F7A, the delegate 0x2979 registered. Twin of _REGISTER_LAW_RECORD_UPDATE_CALLBACK."
 }
 ```

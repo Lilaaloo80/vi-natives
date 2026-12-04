@@ -20,6 +20,7 @@ BOOL IS_PED_BEING_STEALTH_KILLED(Ped p0);
  "rva": "0x04BCFD40",
  "calls": 40,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x863B23EFDE9C5DF2 (IS_PED_BEING_STEALTH_KILLED)"
 }
 ```

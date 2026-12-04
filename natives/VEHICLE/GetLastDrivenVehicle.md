@@ -1,7 +1,7 @@
 ---
 ns: VEHICLE
 aliases: ["VI_GET_PLAYERS_LAST_VEHICLE_B"]
-confidence: rage.tools listing
+confidence: rage.tools hash-proven
 ---
 ## GET_LAST_DRIVEN_VEHICLE
 
@@ -18,6 +18,7 @@ Entity GET_LAST_DRIVEN_VEHICLE();
  "rva": "0x04A83E40",
  "calls": 11,
  "arg_cells": 0,
- "return_cells": 2
+ "return_cells": 2,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xA94F3E0AB9695E19 (GET_LAST_DRIVEN_VEHICLE)"
 }
 ```

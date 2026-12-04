@@ -19,8 +19,6 @@ void _SWITCH_STORY_PARTNER_STATE(int p0);
  "calls": 1,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "PLAYER::_SWITCH_STORY_PARTNER_STATE",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_14450f5b0: accepts 1..4 only and pushes an event carrying the value into the lock-free event queue 0x148568a78. Only call: story000 picks 1..4 in a switch next to _GET_PARTNER_PLAYER_CHARACTER_HASH."
+ "evidence": "LOW: accepts 1..4 only and pushes an event object carrying the value into the queue 0x148568a78; sole story000 call picks 1..4 in a switch beside _GET_PARTNER_PLAYER_CHARACTER_HASH. Noun guessed."
 }
 ```

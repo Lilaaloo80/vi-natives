@@ -23,6 +23,7 @@ Hash START_NEW_SCRIPT_WITH_NAME_HASH(Hash p0, Any* p1, int p2, Any p3);
  "rva": "0x03DDF420",
  "calls": 2,
  "arg_cells": 4,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xEB1C67C3A5333A92 (START_NEW_SCRIPT_WITH_NAME_HASH)"
 }
 ```

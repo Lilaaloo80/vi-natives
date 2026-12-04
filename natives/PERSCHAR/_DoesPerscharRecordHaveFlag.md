@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xB92BEDE7C6CCDCA1
-BOOL _DOES_PERSCHAR_RECORD_HAVE_FLAG(int p0);
+BOOL _DOES_PERSCHAR_RECORD_HAVE_FLAG(Hash p0);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ BOOL _DOES_PERSCHAR_RECORD_HAVE_FLAG(int p0);
  "calls": 1,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "PERSCHAR::_DOES_PERSCHAR_RECORD_HAVE_FLAG",
- "estimate_confidence": "low",
- "estimate_evidence": "binary-searches perschar table 0x1478aba10 by hash and returns byte +0x40 of the 0x948-byte record (false when absent); one gamemodes call guards further work on it"
+ "evidence": "LOW: binary-searches the 0x948-byte perschar record table 0x1478ABA10 by hash and returns byte +0x40 (false if absent). One gamemodes call gates a variant pick (0x1465A09B) on it. Flag meaning unknown; sorts after 0x99AD, before _DOES_RAY_INTERSECT_SPHERE."
 }
 ```

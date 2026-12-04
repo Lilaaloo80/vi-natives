@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x81289C2011ED8A5D
-Entity _GET_VEHICLE_DOORWAY_POSITION(Vehicle p0, BOOL p1);
+Vector3 _GET_VEHICLE_DOORWAY_POSITION(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters
@@ -23,8 +23,6 @@ Entity _GET_VEHICLE_DOORWAY_POSITION(Vehicle p0, BOOL p1);
  "calls": 11,
  "arg_cells": 3,
  "return_cells": 2,
- "estimate": "VEHICLE::_GET_VEHICLE_DOORWAY_POSITION",
- "estimate_confidence": "low",
- "estimate_evidence": "CVehicle vfunc +0x450 writes a Vector3 for a bool side; scripts add a small offset and send peds there with TASK_FOLLOW_NAV_MESH_TO_COORD after exiting the vehicle."
+ "evidence": "LOW: CVehicle vfunc +0x450 writes a Vector3 for a bool side, zero without vehicle; scripts offset it and TASK_FOLLOW_NAV_MESH_TO_COORD peds there after exit. Window _GET_VEHICLE_DOORS_LOCKED_FOR_PED<x<GET_VEHICLE_ENGINE_HEALTH."
 }
 ```

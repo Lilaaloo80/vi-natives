@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x11B15EEA1371A386
-Entity _GET_NUM_LOCATION_TAG_VALUES(int p0);
+Any _GET_NUM_LOCATION_TAG_VALUES(int p0);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ Entity _GET_NUM_LOCATION_TAG_VALUES(int p0);
  "calls": 1,
  "arg_cells": 1,
  "return_cells": 2,
- "estimate": "MISC::_GET_NUM_LOCATION_TAG_VALUES",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_144517540: binary search of a registry (FUN_142b321a0) by key, returns an array view {+8 pointer, +4 count, 4}; shared.cs reads its count and element 0"
+ "evidence": "LOW: flow_routes store table +0x10 (40-byte records, bsearch by id) -> int array view {ptr,count,4}; shared reads count and element 0. Same records as 0x6AB1/0xA04D; between _GET_NUM_LOCATION_LINKS_TO and 0x62AE."
 }
 ```

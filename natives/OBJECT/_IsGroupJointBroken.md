@@ -23,8 +23,6 @@ BOOL _IS_GROUP_JOINT_BROKEN(Entity p0, int p1);
  "calls": 4,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "OBJECT::_IS_GROUP_JOINT_BROKEN",
- "estimate_confidence": "low",
- "estimate_evidence": "resolves entity, validates bone via the _LATCH_OBJECT_JOINT helper, reads the fragment group record (FUN_144e25680) flag byte; scripts skip driving the joint (0xE0D1) when it is true; exact flag guessed"
+ "evidence": "LOW: 3/1; resolves entity, validates the bone via the _LATCH_OBJECT_JOINT helper and reads the fragment group joint record (144e25680); shared.cs skips _SNAP_OBJECT_JOINT_TO_RATIO when true. Sorts x < _IS_GROUP_JOINT_LATCHED."
 }
 ```

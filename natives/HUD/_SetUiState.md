@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xBCE56FD471D1867C
-void _SET_UI_STATE(int p0);
+void _SET_UI_STATE(Hash p0);
 ```
 
 ## Parameters
@@ -20,8 +20,6 @@ void _SET_UI_STATE(int p0);
  "calls": 3,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "HUD::_SET_UI_STATE",
- "estimate_confidence": "low",
- "estimate_evidence": "(hash) stored at DAT_14ab73228+0x3128 (145f360a0); shared.cs calls it with the new state right before A620; noun guessed"
+ "evidence": "LOW: stores the hash at 14ab73228+0x3128, beside _SET_UI_STATE_COLOUR (+0x312c, sorts before it) and _SET_SCRIPT_UI_STATE_HASH (+0x311c, called right after it with the incident state). Noun guessed."
 }
 ```

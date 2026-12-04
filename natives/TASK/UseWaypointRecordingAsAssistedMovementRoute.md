@@ -24,6 +24,7 @@ void USE_WAYPOINT_RECORDING_AS_ASSISTED_MOVEMENT_ROUTE(int p0, BOOL p1, float p2
  "rva": "0x04A96CE0",
  "calls": 172,
  "arg_cells": 7,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x5A353B8E6B1095B5 (USE_WAYPOINT_RECORDING_AS_ASSISTED_MOVEMENT_ROUTE)"
 }
 ```

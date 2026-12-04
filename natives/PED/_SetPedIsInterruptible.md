@@ -21,8 +21,6 @@ void _SET_PED_IS_INTERRUPTIBLE(Ped p0, BOOL p1);
  "calls": 86,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "PED::_SET_PED_IS_INTERRUPTIBLE",
- "estimate_confidence": "low",
- "estimate_evidence": "(ped,bool): FUN_144be0e10 goes targeting component FUN_144ef6280 -> component slot 0xb and writes the bool to +0x2b8 and +0x2f2; 86 calls on combat peds after accuracy/damage-modifier setup, cleared when the ped is no longer active. Noun guessed."
+ "evidence": "LOW: via comp 0x40's owner, writes the bool to +0x2b8 and +0x2f2 of comp 0xb (event/awareness comp of _ARE_PED_AWARE_OF_ENTITY); set 1 on guards/combat peds, 0 when no longer active. Noun guessed; window IS_IGNORED..JOB_STATE."
 }
 ```

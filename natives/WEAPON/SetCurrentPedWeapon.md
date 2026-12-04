@@ -47,6 +47,7 @@ print(ok, current == weapon)
  "rva": "0x04A8ECA0",
  "calls": 1819,
  "arg_cells": 8,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xADF692B254977C0C (SET_CURRENT_PED_WEAPON)"
 }
 ```

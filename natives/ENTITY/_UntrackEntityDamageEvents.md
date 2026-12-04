@@ -22,8 +22,6 @@ BOOL _UNTRACK_ENTITY_DAMAGE_EVENTS(Entity p0);
  "calls": 144,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "ENTITY::_UNTRACK_ENTITY_DAMAGE_EVENTS",
- "estimate_confidence": "low",
- "estimate_evidence": "143c21c10: when the script handler exists, entity's damage-tracker component (shared with CLEAR_ENTITY_LAST_DAMAGE_ENTITY, RESURRECT_PED) releases its registration list +0x94/+0x98; returns whether a handler exists; scripts call it on vehicles at cleanup"
+ "evidence": "LOW: with a script handler, entity damage component (getter shared with CLEAR_ENTITY_LAST_DAMAGE_ENTITY) releases the delegate at +0x94 that 0xF6EC stores; returns handler present. Unregister can't sort here (> _UNSET_LIGHTING_OVERRIDES)"
 }
 ```

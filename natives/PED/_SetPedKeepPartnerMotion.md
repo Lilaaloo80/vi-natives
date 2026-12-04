@@ -21,8 +21,6 @@ void _SET_PED_KEEP_PARTNER_MOTION(Ped p0, BOOL p1);
  "calls": 53,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "PED::_SET_PED_KEEP_PARTNER_MOTION",
- "estimate_confidence": "low",
- "estimate_evidence": "(ped,bool): FUN_144be0d50 on the motion component allocates the pooled object at +0x1dc0 (the one 0x4526 binds a partner ped to) when true for a non-player, then calls its vfunc +0x38 with the bool; scripts set 1 before pairing two peds and 0 before TASK_FOLLOW_NAV_MESH_TO_COORD."
+ "evidence": "LOW: motion comp: allocates the partner/interaction object at +0x1dc0 (bound by _SET_PARTNER_PED_TARGET, read by _GET_ENTITY_PED_IS_INTERACTING_WITH) for non-players, then vfunc +0x38(bool); club dancefloor and pairing scripts toggle it."
 }
 ```

@@ -21,6 +21,7 @@ void WAYPOINT_PLAYBACK_START_AIMING_AT_PED(Ped p0, Ped p1, BOOL p2, float p3);
  "rva": "0x04A97510",
  "calls": 3,
  "arg_cells": 6,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x20E330937C399D29 (WAYPOINT_PLAYBACK_START_AIMING_AT_PED)"
 }
 ```

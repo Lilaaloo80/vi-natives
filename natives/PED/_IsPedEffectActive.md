@@ -1,7 +1,7 @@
 ---
 ns: PED
 aliases: ["_IS_PED_EJECTING"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _IS_PED_EFFECT_ACTIVE
 
@@ -22,10 +22,6 @@ BOOL _IS_PED_EFFECT_ACTIVE(Ped p0);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "PED::_IS_PED_EFFECT_ACTIVE",
- "estimate_confidence": "low",
- "estimate_evidence": "ped -> component slot 0x49 (shared with CLEAR_PED_WETNESS, RESURRECT_PED, SET_CONTROL_SHAKE) float array +0x240 sized by the model's table entry; true when any value > 0; one call after setting wetness in stuntpromoterplane",
- "scripthook_vi_guess": "IS_PED_DUCKING",
- "scripthook_vi_confidence": "inferred-medium"
+ "evidence": "Ped comp 0x49 float array +0x240, sized by the model's entry in the table _START_PED_WETNESS_EFFECT uses; true when any value > 0. stuntpromoterplane calls _START_PED_WETNESS_EFFECT only when it is false. Sorts _IS_PED_DYING < x < _IS_PED_EFFECTIVELY_DRUNK."
 }
 ```

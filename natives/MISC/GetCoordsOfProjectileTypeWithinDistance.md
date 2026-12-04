@@ -25,6 +25,7 @@ BOOL GET_COORDS_OF_PROJECTILE_TYPE_WITHIN_DISTANCE(Ped p0, Hash p1, float p2, Ve
  "rva": "0x03E84E80",
  "calls": 2,
  "arg_cells": 7,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xD73C960A681052DF (GET_COORDS_OF_PROJECTILE_TYPE_WITHIN_DISTANCE)"
 }
 ```

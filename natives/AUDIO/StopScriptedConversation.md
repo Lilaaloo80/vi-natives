@@ -47,6 +47,7 @@ end
  "rva": "0x04BF06D0",
  "calls": 4945,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xD79DEEFB53455EBA (STOP_SCRIPTED_CONVERSATION)"
 }
 ```

@@ -19,6 +19,7 @@ void SET_SIREN_WITH_NO_DRIVER(Vehicle p0, BOOL p1);
  "rva": "0x04BF9430",
  "calls": 73,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x1FEF0683B96EBCF2 (SET_SIREN_WITH_NO_DRIVER)"
 }
 ```

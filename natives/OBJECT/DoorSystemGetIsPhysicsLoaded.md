@@ -20,6 +20,7 @@ BOOL DOOR_SYSTEM_GET_IS_PHYSICS_LOADED(Any p0);
  "rva": "0x03CD02B0",
  "calls": 22,
  "arg_cells": 1,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xDF97CDD4FC08FD34 (DOOR_SYSTEM_GET_IS_PHYSICS_LOADED)"
 }
 ```

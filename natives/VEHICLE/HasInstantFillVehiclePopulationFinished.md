@@ -17,6 +17,7 @@ BOOL HAS_INSTANT_FILL_VEHICLE_POPULATION_FINISHED();
  "rva": "0x04A88060",
  "calls": 7,
  "arg_cells": 0,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x2701D01D5E18FC31 (HAS_INSTANT_FILL_VEHICLE_POPULATION_FINISHED)"
 }
 ```

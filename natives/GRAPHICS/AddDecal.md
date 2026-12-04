@@ -1,6 +1,6 @@
 ---
 ns: GRAPHICS
-confidence: rage.tools exe-behaviour+list-signature-differs
+confidence: rage.tools hash-proven
 ---
 ## ADD_DECAL
 
@@ -37,6 +37,6 @@ int ADD_DECAL(int p0, Vector3 p1, Entity p2, Vector3 p3, float p4, float p5, flo
  "calls": 1,
  "arg_cells": 20,
  "return_cells": 1,
- "evidence": "(type, pos, dir, side, width, height, r, g, b, a, timeout, 4 bools) -> int: 143c38e20 -> 140b6e2c0, the GTA V ADD_DECAL signature with Vector3 cells; bracket _ADD_CHILD_GOAL_CONTEXT.._ADD_ENTITY_TAG holds no other list name that fits"
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x57CB267624EF85C0 (ADD_DECAL)"
 }
 ```

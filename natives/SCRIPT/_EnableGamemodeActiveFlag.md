@@ -20,8 +20,6 @@ void _ENABLE_GAMEMODE_ACTIVE_FLAG(BOOL p0);
  "calls": 2,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "SCRIPT::_ENABLE_GAMEMODE_ACTIVE_FLAG",
- "estimate_confidence": "low",
- "estimate_evidence": "(bool): stores the bool in global 149df7850 (145f18000); gamemodes passes 1 on init and 0 on teardown; feature unknown"
+ "evidence": "LOW: stores the bool in global 0x149df7850, read by 140671d10 (gates a position/timer update) and cleared on state 7; gamemodes.cs passes 1 on init and 0 on teardown. Sorts between _ENABLE_EXCLUSIVE_JUNCTION_... and _ENABLE_JUNCTION_ENTRANCE_PRIORITY."
 }
 ```

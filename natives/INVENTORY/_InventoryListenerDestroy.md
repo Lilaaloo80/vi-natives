@@ -1,7 +1,7 @@
 ---
 ns: INVENTORY
 aliases: ["INVENTORY_INVALIDATE_ITEM_CACHE"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _INVENTORY_LISTENER_DESTROY
 
@@ -20,8 +20,6 @@ void _INVENTORY_LISTENER_DESTROY(int p0);
  "calls": 1,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "INVENTORY::_INVENTORY_LISTENER_DESTROY",
- "estimate_confidence": "low",
- "estimate_evidence": "(index < 2) -> vfunc +8 on the 0x1498f7f60 slot that 0xE34E hands out; shared.cs calls it when the delegate list of that listener becomes empty"
+ "evidence": "(index<2) -> vfunc +8 on the 0x1498f7f60 slot handed out by 0xE34E (_INVENTORY_LISTENER_CREATE); shared calls it when that listener's subscriber list becomes empty. Twin of the create; sorts before LOOKUP_ITEMS_ASYNC"
 }
 ```

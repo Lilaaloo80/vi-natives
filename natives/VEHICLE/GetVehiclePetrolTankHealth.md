@@ -20,6 +20,7 @@ float GET_VEHICLE_PETROL_TANK_HEALTH(Vehicle p0);
  "rva": "0x04A87020",
  "calls": 12,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x1E5A9B356D5098BE (GET_VEHICLE_PETROL_TANK_HEALTH)"
 }
 ```

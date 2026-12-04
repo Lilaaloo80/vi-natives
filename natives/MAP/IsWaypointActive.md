@@ -17,6 +17,7 @@ BOOL IS_WAYPOINT_ACTIVE();
  "rva": "0x044C0DE0",
  "calls": 43,
  "arg_cells": 0,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x202B1BBFC6AB5EE4 (IS_WAYPOINT_ACTIVE)"
 }
 ```

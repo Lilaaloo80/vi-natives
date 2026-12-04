@@ -1,12 +1,12 @@
 ---
 ns: NETWORK
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-stub
 ---
 ## _IS_REPLICATED_OBJECT_REGISTERED
 
 ```c
 // 0x217B4D9EE3A7E6BB
-int _IS_REPLICATED_OBJECT_REGISTERED(Any p0);
+BOOL _IS_REPLICATED_OBJECT_REGISTERED(Any p0);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ int _IS_REPLICATED_OBJECT_REGISTERED(Any p0);
  "calls": 32,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "NETWORK::_IS_REPLICATED_OBJECT_REGISTERED",
- "estimate_confidence": "low",
- "estimate_evidence": "Stub: always returns 0, argument unused; when non-zero scripts run 0xE62A (stub) or 0xB844 on the same object."
+ "evidence": "Stub: always returns 0. Scripts test it after _REGISTER_REPLICATED_SCRIPT_OBJECT_ASYNC succeeds (then set flags 0xB844) and before 0xE62A on cleanup. Sorts IsReplicatedObjectLocal..LogCameraAction."
 }
 ```

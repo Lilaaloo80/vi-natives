@@ -17,6 +17,7 @@ int GET_CURRENT_LANGUAGE();
  "rva": "0x03E93220",
  "calls": 6,
  "arg_cells": 0,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xDB917DA5C6835FCC (GET_CURRENT_LANGUAGE)"
 }
 ```

@@ -18,6 +18,7 @@ void SET_GAMEPLAY_CAM_SHAKE_AMPLITUDE(float p0);
  "rva": "0x03CD74B0",
  "calls": 5,
  "arg_cells": 1,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x570E35F5C4A44838 (SET_GAMEPLAY_CAM_SHAKE_AMPLITUDE)"
 }
 ```

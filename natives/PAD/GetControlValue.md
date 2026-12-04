@@ -21,6 +21,7 @@ Hash GET_CONTROL_VALUE(int p0, Hash p1);
  "rva": "0x04BCAA40",
  "calls": 52,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xD95E79E8686D2C27 (GET_CONTROL_VALUE)"
 }
 ```

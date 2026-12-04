@@ -19,6 +19,7 @@ void SET_PICKUP_NOT_LOOTABLE(Entity p0, BOOL p1);
  "rva": "0x04C17930",
  "calls": 5,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x92E87F60F21A0C3A (SET_PICKUP_NOT_LOOTABLE)"
 }
 ```

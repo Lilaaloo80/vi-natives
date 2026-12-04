@@ -19,6 +19,7 @@ void SET_VEHICLE_DOORS_LOCKED_FOR_ALL_PLAYERS(Vehicle p0, BOOL p1);
  "rva": "0x04A92EF0",
  "calls": 6,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x2381977DA948F8DC (SET_VEHICLE_DOORS_LOCKED_FOR_ALL_PLAYERS)"
 }
 ```

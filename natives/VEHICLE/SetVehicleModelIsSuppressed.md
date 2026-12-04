@@ -19,8 +19,6 @@ void SET_VEHICLE_MODEL_IS_SUPPRESSED(Hash p0, BOOL p1);
  "rva": "0x04A93E50",
  "calls": 108,
  "arg_cells": 2,
- "return_cells": 0,
- "scripthook_vi_guess": "SET_VEHICLE_MODEL_IS_SUPPRESSED",
- "scripthook_vi_confidence": "inferred-medium"
+ "return_cells": 0
 }
 ```

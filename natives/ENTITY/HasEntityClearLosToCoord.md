@@ -23,6 +23,7 @@ BOOL HAS_ENTITY_CLEAR_LOS_TO_COORD(Entity p0, Vector3 p1, BOOL p2, BOOL p3);
  "rva": "0x03C0D220",
  "calls": 31,
  "arg_cells": 6,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x0C9DBF48C6BA6E4C (HAS_ENTITY_CLEAR_LOS_TO_COORD)"
 }
 ```

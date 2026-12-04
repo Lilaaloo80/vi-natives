@@ -20,8 +20,6 @@ int GET_OBJECT_TINT_INDEX(Object p0);
  "rva": "0x04C13950",
  "calls": 2,
  "arg_cells": 2,
- "return_cells": 1,
- "scripthook_vi_guess": "GET_OBJECT_TINT_INDEX",
- "scripthook_vi_confidence": "inferred-medium"
+ "return_cells": 1
 }
 ```

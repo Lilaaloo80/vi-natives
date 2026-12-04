@@ -28,6 +28,7 @@ void TASK_FOLLOW_TO_OFFSET_OF_ENTITY(Ped p0, Entity p1, Vector3 p2, float p3, in
  "rva": "0x044C58A0",
  "calls": 9,
  "arg_cells": 14,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x304AE42E357B8C7E (TASK_FOLLOW_TO_OFFSET_OF_ENTITY)"
 }
 ```

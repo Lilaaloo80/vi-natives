@@ -1,6 +1,6 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _TRY_GET_LOCATION_CATEGORY
 
@@ -22,8 +22,6 @@ BOOL _TRY_GET_LOCATION_CATEGORY(int p0, Any* p1);
  "calls": 5,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "MISC::_TRY_GET_LOCATION_CATEGORY",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_14450e260: static swiss map 0x149e24e78 (groups 0x390, 16 entries of 0x38) keyed by location hash, writes entry byte +0x18; scripts fall back to 0xCD925ECB (_TRY_GET_LOCATION_TYPE) when it fails."
+ "evidence": "Map 0 of location table 149e24e78 (0x38 entries): out = byte +0x18; scripts switch on 1..30 (12, 15, 17, 18/19) and fall back to the map-1 twin 0xCD92, then store category. Sorts ATTRIBUTE_VECTOR<x<DISPLAY_INFO."
 }
 ```

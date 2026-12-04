@@ -1,13 +1,13 @@
 ---
 ns: DATAFILE
 aliases: ["PARSEDDATA_TRY_GET_STRING"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _PARSEDDATA_TRY_GET_HASH
 
 ```c
 // 0x3D4A679EFA8D90BC
-BOOL _PARSEDDATA_TRY_GET_HASH(int p0, int p1, Any* p2, int p3);
+BOOL _PARSEDDATA_TRY_GET_HASH(int p0, Hash p1, Any* p2, int p3);
 ```
 
 ## Parameters
@@ -25,8 +25,6 @@ BOOL _PARSEDDATA_TRY_GET_HASH(int p0, int p1, Any* p2, int p3);
  "calls": 2,
  "arg_cells": 4,
  "return_cells": 1,
- "estimate": "DATAFILE::_PARSEDDATA_TRY_GET_HASH",
- "estimate_confidence": "low",
- "estimate_evidence": "Same lookup, then 140f6c420 copies the 32-bit dword at entry +4 into *out; script wrappers return it as uint (Method_6, Hash(\"val\") reader); hash vs uint not settled"
+ "evidence": "Same lookup, copies raw 32-bit dword at entry+4 into *out; wrapper Method_6 returns it as uint, read with Hash(\"val\"). Sorts TRY_GET_GUID < HASH < INT64 < INT like its siblings."
 }
 ```

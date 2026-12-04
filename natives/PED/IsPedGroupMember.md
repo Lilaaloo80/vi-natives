@@ -22,6 +22,7 @@ BOOL IS_PED_GROUP_MEMBER(Ped p0, Entity p1, BOOL p2);
  "rva": "0x04BD0840",
  "calls": 111,
  "arg_cells": 5,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x9BB01E3834671191 (IS_PED_GROUP_MEMBER)"
 }
 ```

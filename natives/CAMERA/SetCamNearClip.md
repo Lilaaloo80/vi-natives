@@ -19,6 +19,7 @@ void SET_CAM_NEAR_CLIP(Cam p0, float p1);
  "rva": "0x03CD66E0",
  "calls": 12,
  "arg_cells": 2,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xA924028272A61364 (SET_CAM_NEAR_CLIP)"
 }
 ```

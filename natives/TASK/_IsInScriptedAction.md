@@ -21,8 +21,6 @@ BOOL _IS_IN_SCRIPTED_ACTION(Ped p0);
  "calls": 31,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "TASK::_IS_IN_SCRIPTED_ACTION",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_1444f4670: ped intelligence +0x350 task list holds type 0x1CB or 0x1CC; called on the player in discoverables/clubscuffle to skip or abort while busy; tasks unidentified"
+ "evidence": "LOW: ped intelligence +0x350 active-task list holds type 0x1CB or 0x1CC; scripts gate conversations/discoverables on the player, introprison needs both player and guard in it. Tasks unidentified; sorts after _IS_IDLE_IN_FOLLOW_TASK."
 }
 ```

@@ -20,6 +20,7 @@ void TASK_FORCE_MOTION_STATE(Ped p0, Hash p1, BOOL p2);
  "rva": "0x044C5950",
  "calls": 32,
  "arg_cells": 4,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x4F056E1AFFEF17AB (TASK_FORCE_MOTION_STATE)"
 }
 ```

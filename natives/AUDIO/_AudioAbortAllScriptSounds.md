@@ -16,8 +16,6 @@ void _AUDIO_ABORT_ALL_SCRIPT_SOUNDS();
  "calls": 1,
  "arg_cells": 0,
  "return_cells": 0,
- "estimate": "AUDIO::_AUDIO_ABORT_ALL_SCRIPT_SOUNDS",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_144c0fec0: stops every scripted speech slot in state 4 (FUN_145857fa0, shared with _STOP_SCRIPTED_PED_AMBIENT_SPEECH), FUN_142437860(1,1,250) and sets a flag +0x9e0; body folded with 0x783F/0xE7DB/0x5DCA, which scripts call in sibling switch cases; name is a guess"
+ "evidence": "LOW: folded body 144c0fec0 shared by 4 natives: stops each of 23 scripted speech slots in state 4, police-report stop with 250 ms, sets flag +0x9e0. Called in case 3 of a 4-case outcome switch; distinct words of the 4 unknown"
 }
 ```

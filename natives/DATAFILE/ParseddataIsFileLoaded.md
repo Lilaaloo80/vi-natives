@@ -20,6 +20,7 @@ BOOL PARSEDDATA_IS_FILE_LOADED(int p0);
  "rva": "0x03CD4F50",
  "calls": 24,
  "arg_cells": 1,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x603AC35FD4602C76 (PARSEDDATA_IS_FILE_LOADED)"
 }
 ```

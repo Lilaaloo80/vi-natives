@@ -22,6 +22,7 @@ BOOL IS_PED_PERFORMING_MELEE_ACTION(Ped p0, int p1, Hash p2);
  "rva": "0x04BD1300",
  "calls": 284,
  "arg_cells": 4,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xDCCA191DF9980FD7 (IS_PED_PERFORMING_MELEE_ACTION)"
 }
 ```

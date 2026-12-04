@@ -21,8 +21,6 @@ BOOL _GET_IS_CROCODILIAN(Entity p0);
  "calls": 5,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "ENTITY::_GET_IS_CROCODILIAN",
- "estimate_confidence": "low",
- "estimate_evidence": "Ped (type byte 3) -> animal component (144fab120) +0x1a0 species hash == 0xDBB420EB (one species). Scripts OR it with GET_IS_PREDATOR, 0x78CF and 0xCE42 as one threatening-animal test; species name guessed (gator/croc)."
+ "evidence": "LOW: ped (type 3) -> animal component +0x1a0 species hash == 0xDBB420EB (one species, undecoded). story000 ORs it with GET_IS_PREDATOR/_GET_IS_DANGEROUS_ANIMAL/_GET_IS_LARGE_ANIMAL as a threat test; species is a guess."
 }
 ```

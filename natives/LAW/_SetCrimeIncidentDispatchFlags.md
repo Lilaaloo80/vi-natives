@@ -1,7 +1,7 @@
 ---
 ns: LAW
 aliases: ["_SET_DISPATCH_BLOCKED_FOR_INCIDENT"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _SET_CRIME_INCIDENT_DISPATCH_FLAGS
 
@@ -23,8 +23,6 @@ void _SET_CRIME_INCIDENT_DISPATCH_FLAGS(int p0, int p1, BOOL p2, BOOL p3);
  "calls": 39,
  "arg_cells": 4,
  "return_cells": 0,
- "estimate": "LAW::_SET_CRIME_INCIDENT_DISPATCH_FLAGS",
- "estimate_confidence": "low",
- "estimate_evidence": "143e96790 resolves the incident; unless force, returns when vfunc +0x88 is true; then ORs or clears the mask in byte +0x114 of sub-object +0x2ab8; scripts pass (incident, 8, 1, 0) when wanted level is 0"
+ "evidence": "Resolves incident; unless force returns when vfunc +0x88 is true; ORs or clears the byte mask at +0x114 of incident sub-object +0x2ab8. billionaireconfront passes (incident,8,1,0) and (incident,16,1,0). Sorts after ..._DISPATCH_DELAY."
 }
 ```

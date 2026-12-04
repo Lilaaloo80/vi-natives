@@ -20,8 +20,6 @@ void _SET_ASSET_GROUP_GAMEPLAY_ENABLED(BOOL p0);
  "calls": 2,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "STREAMING::_SET_ASSET_GROUP_GAMEPLAY_ENABLED",
- "estimate_confidence": "low",
- "estimate_evidence": "Adds or removes the refcounted switchable streaming group at 1478b27e0 (hash 0xDB437AC6) through 145e51cd0, checking its current state 1458e78c0; gamemodes drives it from mask bit 2; group noun guessed"
+ "evidence": "LOW: requester [1478b27e0] adds tag 0xDB437AC6 to refcount registry 0x14a02d008 (resolving its id on first use) or drops its entry and refcount; no-op when already in that state. gamemodes drives it from mask bit 2. Noun guessed."
 }
 ```

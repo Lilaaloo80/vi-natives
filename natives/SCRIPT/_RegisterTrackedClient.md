@@ -19,8 +19,6 @@ Any _REGISTER_TRACKED_CLIENT();
  "calls": 1,
  "arg_cells": 0,
  "return_cells": 1,
- "estimate": "SCRIPT::_REGISTER_TRACKED_CLIENT",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_141aa66f0 looks up the current script thread (+0x348) in table 0x147bc4e28 and returns its object, else bumps counter 0x147bc4e50 and creates one; shared.cs stores it in a global wrapper."
+ "evidence": "LOW: FUN_141aa66f0 returns the current thread's object from list 147bc4e28 or bumps counter 147bc4e50 and creates one; shared.cs keeps it in a global wrapper and later frees it with 0x49FA; between _CALLBACK and _CONTEXT_KEY"
 }
 ```

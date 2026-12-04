@@ -20,8 +20,6 @@ void _SET_MISSION_HUD_PAGE_INDEX(int p0);
  "calls": 1,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "HUD::_SET_MISSION_HUD_PAGE_INDEX",
- "estimate_confidence": "low",
- "estimate_evidence": "gated mission-HUD model setter on DAT_149e24de0 (only when +0x1bc==1 and +0x1b8==0), writes int +0x17c; one site sets it from a value compared against a stored int, mirrored to f_9C; meaning guessed"
+ "evidence": "LOW: gated setter on mission HUD model 0x149e24de0 (+0x1bc==1,+0x1b8==0) writes int +0x17c, then databinding dirty. 1 call, mirrored f_9C. Run order OFFSET_FOR_BLIP<x<PHASE."
 }
 ```

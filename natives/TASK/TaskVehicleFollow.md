@@ -24,6 +24,7 @@ void TASK_VEHICLE_FOLLOW(Ped p0, Vehicle p1, Entity p2, float p3, Hash p4, int p
  "rva": "0x044C95C0",
  "calls": 12,
  "arg_cells": 10,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xFC545A9F0626E3B6 (TASK_VEHICLE_FOLLOW)"
 }
 ```

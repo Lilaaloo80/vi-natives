@@ -1,6 +1,6 @@
 ---
 ns: HUD
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _SET_MISSION_HUD_TRACKER_PROMPT_VISIBLE
 
@@ -19,8 +19,6 @@ void _SET_MISSION_HUD_TRACKER_PROMPT_VISIBLE(BOOL p0);
  "calls": 26,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "HUD::_SET_MISSION_HUD_TRACKER_PROMPT_VISIBLE",
- "estimate_confidence": "low",
- "estimate_evidence": "gated mission-HUD model setter on DAT_149e24de0 (only when +0x1bc==1 and +0x1b8==0), writes byte +0x192; cleared after the tracker block and on reset, 26 sites; a getter reads the same byte; element guessed"
+ "evidence": "Gated mission HUD model setter, bool +0x192, read back by peer _UI_IS_MISSION_HUD_TRACKER_PROMPT_VISIBLE; cleared after tracker block and on reset (26 calls). Order PICTURE_HASH<x<RANGE."
 }
 ```

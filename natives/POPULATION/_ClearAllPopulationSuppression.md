@@ -17,8 +17,6 @@ void _CLEAR_ALL_POPULATION_SUPPRESSION();
  "calls": 2,
  "arg_cells": 0,
  "return_cells": 0,
- "estimate": "POPULATION::_CLEAR_ALL_POPULATION_SUPPRESSION",
- "estimate_confidence": "low",
- "estimate_evidence": "(): drains the lock-free queue at DAT_149e256f0/0x14926a708 and destroys the entries of two pools (0x14926a618, 0x149269df0); called on a character-switch path and when script flag 0x100000 is set; content of the queue not identified"
+ "evidence": "LOW: () resets population-script manager 0x149e256f0 under its lock: drains its queue, destroys two pools, empties both cooldown maps 0xC38B/0x23B6 fill. Called on character switch (worldevents) and a story reset flag. Noun guessed."
 }
 ```

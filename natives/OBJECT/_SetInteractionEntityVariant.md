@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xE7F6642277E42D09
-void _SET_INTERACTION_ENTITY_VARIANT(Entity p0, int p1);
+void _SET_INTERACTION_ENTITY_VARIANT(Entity p0, Hash p1);
 ```
 
 ## Parameters
@@ -20,8 +20,6 @@ void _SET_INTERACTION_ENTITY_VARIANT(Entity p0, int p1);
  "calls": 5,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "OBJECT::_SET_INTERACTION_ENTITY_VARIANT",
- "estimate_confidence": "low",
- "estimate_evidence": "Dynamic entity component 0x22 (added deferred when missing), sub-object int +0xb58 = value; scripts pass 0 right after _REGISTER_LOOTABLE_ENTITY on itemset/pickup entities"
+ "evidence": "LOW: interaction record (comp 0x22 +0x1e0) int +0xb58 = hash, deferred add when missing, 0 clears; scripts pass 0 after _REGISTER_LOOTABLE_ENTITY, shared passes 0x80FA320F (an item-database list key). Order _SET_HELI_* < x < _SET_INTERACTION_PROMPT_TYPE."
 }
 ```

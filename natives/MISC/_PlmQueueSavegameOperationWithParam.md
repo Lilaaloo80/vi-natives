@@ -23,8 +23,6 @@ BOOL _PLM_QUEUE_SAVEGAME_OPERATION_WITH_PARAM(int p0, int p1);
  "calls": 6,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "MISC::_PLM_QUEUE_SAVEGAME_OPERATION_WITH_PARAM",
- "estimate_confidence": "low",
- "estimate_evidence": "slot>1 refused; fills record 0x1478b2730/48 (+0x10 slot, +0x14 value) and pushes it on the 24-entry op queue 0x1478ccca0 shared with 0x25B9 (script-dump QUEUE_SAVEGAME_OPERATION, which sorts outside the window); scripts pass 0/1 and a value"
+ "evidence": "LOW: slot>1 refused; fills op record 1478b2730/48 (+0x10 slot, +0x14 value) and pushes it on the 24-entry savegame op queue 1478ccca0 shared with 0x25B9 and _PLM_CANCEL_SAVEGAME_OPERATION; WITH_PARAM < shorter form; scripts pass (0|1, 0)"
 }
 ```

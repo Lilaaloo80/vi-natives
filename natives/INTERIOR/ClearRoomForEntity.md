@@ -18,6 +18,7 @@ void CLEAR_ROOM_FOR_ENTITY(Entity p0);
  "rva": "0x03E83270",
  "calls": 4,
  "arg_cells": 2,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xA1762D5BBFCA13A8 (CLEAR_ROOM_FOR_ENTITY)"
 }
 ```

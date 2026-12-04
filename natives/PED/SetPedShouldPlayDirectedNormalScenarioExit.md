@@ -21,6 +21,7 @@ BOOL SET_PED_SHOULD_PLAY_DIRECTED_NORMAL_SCENARIO_EXIT(Ped p0, Vector3 p1);
  "rva": "0x04462360",
  "calls": 37,
  "arg_cells": 4,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xEC6935EBE0847B90 (SET_PED_SHOULD_PLAY_DIRECTED_NORMAL_SCENARIO_EXIT)"
 }
 ```

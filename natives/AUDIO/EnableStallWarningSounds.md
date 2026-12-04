@@ -19,6 +19,7 @@ void ENABLE_STALL_WARNING_SOUNDS(Vehicle p0, BOOL p1);
  "rva": "0x04BF38D0",
  "calls": 3,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xC15907D667F7CFB2 (ENABLE_STALL_WARNING_SOUNDS)"
 }
 ```

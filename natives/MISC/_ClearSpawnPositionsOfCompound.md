@@ -1,12 +1,12 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-high
 ---
 ## _CLEAR_SPAWN_POSITIONS_OF_COMPOUND
 
 ```c
 // 0x107BB423DDF436EA
-void _CLEAR_SPAWN_POSITIONS_OF_COMPOUND(int p0);
+void _CLEAR_SPAWN_POSITIONS_OF_COMPOUND(Hash p0);
 ```
 
 ## Parameters
@@ -19,8 +19,6 @@ void _CLEAR_SPAWN_POSITIONS_OF_COMPOUND(int p0);
  "calls": 2,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "MISC::_CLEAR_SPAWN_POSITIONS_OF_COMPOUND",
- "estimate_confidence": "low",
- "estimate_evidence": "compound record by hash (142ace480, map 147bd1c80): zeroes +0x68/+0x6c and frees the position list +0x70; called in compound cleanup right after REMOVE_IPL_HASH"
+ "evidence": "0x03C06650->0x03c35f80 looks up compound record (0x142ace480, 0x147bd1c80), zeroes +0x68/+0x6c and frees position list +0x70 (paired w/ _CACHE_SPAWN_POSITION_OF_COMPOUND); 0x36E7F7BD.cs calls in cleanup after REMOVE_IPL_HASH. Fits ClearSc..ClearSt micro-window."
 }
 ```

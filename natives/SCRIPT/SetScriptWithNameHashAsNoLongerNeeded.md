@@ -18,6 +18,7 @@ void SET_SCRIPT_WITH_NAME_HASH_AS_NO_LONGER_NEEDED(Hash p0);
  "rva": "0x04469BB0",
  "calls": 5,
  "arg_cells": 1,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x50723A1567C8361E (SET_SCRIPT_WITH_NAME_HASH_AS_NO_LONGER_NEEDED)"
 }
 ```

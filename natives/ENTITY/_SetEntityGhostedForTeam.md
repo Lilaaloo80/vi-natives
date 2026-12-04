@@ -1,13 +1,13 @@
 ---
 ns: ENTITY
 aliases: ["_SET_ENTITY_INVISIBLE_TO_TEAM"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-stub
 ---
 ## _SET_ENTITY_GHOSTED_FOR_TEAM
 
 ```c
 // 0x26EA3D1B72750F90
-void _SET_ENTITY_GHOSTED_FOR_TEAM(Entity p0, Any p1, Any p2, BOOL p3);
+void _SET_ENTITY_GHOSTED_FOR_TEAM(Entity p0, int p1, int p2, BOOL p3);
 ```
 
 ## Parameters
@@ -23,8 +23,6 @@ void _SET_ENTITY_GHOSTED_FOR_TEAM(Entity p0, Any p1, Any p2, BOOL p3);
  "calls": 3,
  "arg_cells": 5,
  "return_cells": 0,
- "estimate": "ENTITY::_SET_ENTITY_GHOSTED_FOR_TEAM",
- "estimate_confidence": "low",
- "estimate_evidence": "Stub: empty handler. Callers pass non-player peds in a vehicle's seats or the networked vehicle after NETWORK_REQUEST_CONTROL_OF_NETWORK_ID, with a mode int and two bools."
+ "evidence": "Stub: empty handler body. shops passes seated non-player peds or a networked vehicle after NETWORK_REQUEST_CONTROL with an int and two flags; name kept from prior reading, unprovable."
 }
 ```

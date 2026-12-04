@@ -19,6 +19,7 @@ void POINT_CAM_AT_COORD(Cam p0, Vector3 p1);
  "rva": "0x03CD5500",
  "calls": 11,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x948B39341C3A40C2 (POINT_CAM_AT_COORD)"
 }
 ```

@@ -21,8 +21,6 @@ BOOL _CHECK_MISSION_INVENTORY_ACTIVE(BOOL p0);
  "calls": 2,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "INVENTORY::_CHECK_MISSION_INVENTORY_ACTIVE",
- "estimate_confidence": "low",
- "estimate_evidence": "reads state bytes +0x77a3/+0x7794 of manager 0x14a922bd8 under its lock; callees shared with _INVENTORY_USE_MISSION_INVENTORY; scripts return 0 when false right before _INVENTORY_USE_MISSION_INVENTORY"
+ "evidence": "LOW: reads manager 0x14a922bd8 +0x77a3 (= _SHOULD_INVENTORY_USE_MISSION_INVENTORY) and +0x7794 under its lock; with TRUE also checks the held item against the mission inventory. Scripts return 0 when false before _INVENTORY_USE_MISSION_INVENTORY."
 }
 ```

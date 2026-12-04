@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x1C176B256983924E
-BOOL _SYNC_GET_DATA_AT_ENTITY_INDEX(Entity p0, int p1, Any* p2);
+BOOL _SYNC_GET_DATA_AT_ENTITY_INDEX(Entity p0, int p1, Vector3* p2);
 ```
 
 ## Parameters
@@ -23,8 +23,6 @@ BOOL _SYNC_GET_DATA_AT_ENTITY_INDEX(Entity p0, int p1, Any* p2);
  "calls": 1,
  "arg_cells": 4,
  "return_cells": 1,
- "estimate": "ENTITY::_SYNC_GET_DATA_AT_ENTITY_INDEX",
- "estimate_confidence": "low",
- "estimate_evidence": "(entity, index, &vector) -> bool: ResolveEntityRef, component 145162130(+0x9c), list +0x30 count +0x2c, element +0xe0 -> 16 bytes at +0x20 copied out; gamemodes loops index 0..4 until false"
+ "evidence": "LOW: entity comp (+0x9c via 145162130) list +0x30[idx<+0x2c] -> +0xe0, copies 16 bytes +0x20; gamemodes loops idx 0..4 (light direction guess unproven). SyncGetEntity broke AsPlacement < x < BestMatch; placeholder kept in that SYNC run."
 }
 ```

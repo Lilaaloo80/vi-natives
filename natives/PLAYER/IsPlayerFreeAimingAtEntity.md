@@ -21,6 +21,7 @@ BOOL IS_PLAYER_FREE_AIMING_AT_ENTITY(int p0, Entity p1);
  "rva": "0x045030C0",
  "calls": 110,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x8C67C11C68713D25 (IS_PLAYER_FREE_AIMING_AT_ENTITY)"
 }
 ```

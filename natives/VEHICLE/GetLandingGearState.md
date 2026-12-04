@@ -20,8 +20,6 @@ int GET_LANDING_GEAR_STATE(Vehicle p0);
  "rva": "0x04A83D70",
  "calls": 13,
  "arg_cells": 2,
- "return_cells": 1,
- "scripthook_vi_guess": "GET_LANDING_GEAR_STATE",
- "scripthook_vi_confidence": "inferred-medium"
+ "return_cells": 1
 }
 ```

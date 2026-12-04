@@ -19,6 +19,7 @@ void SET_VEHICLE_CAN_BE_TARGETTED(Vehicle p0, BOOL p1);
  "rva": "0x04A921B0",
  "calls": 16,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x05254BA0B44ADC16 (SET_VEHICLE_CAN_BE_TARGETTED)"
 }
 ```

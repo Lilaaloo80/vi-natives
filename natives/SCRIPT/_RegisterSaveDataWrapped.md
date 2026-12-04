@@ -23,8 +23,6 @@ void _REGISTER_SAVE_DATA_WRAPPED(Any p0, Any p1, int p2, Any* p3);
  "calls": 22,
  "arg_cells": 4,
  "return_cells": 0,
- "estimate": "SCRIPT::_REGISTER_SAVE_DATA_WRAPPED",
- "estimate_confidence": "low",
- "estimate_evidence": "same registry call as 0x1044 through 1420f4840 (flag differs); scripts always pass delegates bound to a helper object wrapping two script functions, with types like PartnerTextingSaveData"
+ "evidence": "LOW: same registry as 0x1044 via thunk 1420f4840 with flag byte 0 instead of 1; scripts always pass delegates of a helper object wrapping two script functions (ShopSystemStateSaveData, WorldEventTransitionSaveData)."
 }
 ```

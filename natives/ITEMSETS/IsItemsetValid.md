@@ -20,6 +20,7 @@ BOOL IS_ITEMSET_VALID(ScrHandle p0);
  "rva": "0x03E8BEB0",
  "calls": 443,
  "arg_cells": 1,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xD30765D153EF5C76 (IS_ITEMSET_VALID)"
 }
 ```

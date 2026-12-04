@@ -1,13 +1,13 @@
 ---
 ns: SCRIPT
 aliases: ["_TRY_REGISTER_SCRIPT_DATA_ENTITY"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _TRY_GET_SCRIPT_COMPONENT_OF_TYPE
 
 ```c
 // 0xECBFED88A18A9D7F
-BOOL _TRY_GET_SCRIPT_COMPONENT_OF_TYPE(Any p0, Any p1, int p2, Entity p3, Any p4, Any* p5);
+BOOL _TRY_GET_SCRIPT_COMPONENT_OF_TYPE(Any p0, Any p1, int p2, Any p3, Any p4, int p5, Any* p6);
 ```
 
 ## Parameters
@@ -17,6 +17,7 @@ BOOL _TRY_GET_SCRIPT_COMPONENT_OF_TYPE(Any p0, Any p1, int p2, Entity p3, Any p4
 * **p3**:
 * **p4**:
 * **p5**:
+* **p6**:
 
 ## Return value
 
@@ -27,8 +28,6 @@ BOOL _TRY_GET_SCRIPT_COMPONENT_OF_TYPE(Any p0, Any p1, int p2, Entity p3, Any p4
  "calls": 62,
  "arg_cells": 7,
  "return_cells": 1,
- "estimate": "SCRIPT::_TRY_GET_SCRIPT_COMPONENT_OF_TYPE",
- "estimate_confidence": "low",
- "estimate_evidence": "7 cells -> bool: validates a pool handle (0x143cdb9f0), resolves a typeof() type handle (0x143cdba00), checks its bit in the handle's type mask, then 0x143cdba50 writes the result; scripts pass typeof(T) and a key hash and bail on false."
+ "evidence": "143cdb8a0 validates the pooled handle (143cdb9f0), checks typeof(T)'s component bit in the handle's mask (1444b5900), then copies element [index] like 0x9ED8; false when absent. headerdata bails on false. Sorts after _TRY_GET_MAPPED_GUID."
 }
 ```

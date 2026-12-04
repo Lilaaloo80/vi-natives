@@ -17,6 +17,7 @@ int GET_MILLISECONDS_PER_GAME_MINUTE();
  "rva": "0x03CD24F0",
  "calls": 9,
  "arg_cells": 0,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xE4CB8D126501EC52 (GET_MILLISECONDS_PER_GAME_MINUTE)"
 }
 ```

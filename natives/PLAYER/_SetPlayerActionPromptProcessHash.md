@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x0F8559501E73048A
-void _SET_PLAYER_ACTION_PROMPT_PROCESS_HASH(int p0, int p1);
+void _SET_PLAYER_ACTION_PROMPT_PROCESS_HASH(int p0, Hash p1);
 ```
 
 ## Parameters
@@ -20,8 +20,6 @@ void _SET_PLAYER_ACTION_PROMPT_PROCESS_HASH(int p0, int p1);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "PLAYER::_SET_PLAYER_ACTION_PROMPT_PROCESS_HASH",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_1445111e0: a nonzero hash queues command 0x146625b10 {hash} on the action; one story call on a standalone interaction with a hash chosen by _GET_PARTNER_PLAYER_CHARACTER_HASH; meaning unknown"
+ "evidence": "LOW: a nonzero hash queues command 0x146625b10 {hash} on the action; one story call picks the hash by _GET_PARTNER_PLAYER_CHARACTER_HASH. Meaning unknown; window forces PromptPri<X<PromptProf."
 }
 ```

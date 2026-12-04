@@ -25,6 +25,7 @@ int START_SHAPE_TEST_SWEPT_SPHERE(Vector3 p0, Vector3 p1, float p2, int p3, Enti
  "rva": "0x04463270",
  "calls": 24,
  "arg_cells": 9,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xAA5B7C8309F73230 (START_SHAPE_TEST_SWEPT_SPHERE)"
 }
 ```

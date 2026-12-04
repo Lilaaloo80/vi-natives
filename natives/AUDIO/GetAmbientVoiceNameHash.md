@@ -20,8 +20,6 @@ Hash GET_AMBIENT_VOICE_NAME_HASH(Ped p0);
  "rva": "0x04BF3B80",
  "calls": 37,
  "arg_cells": 2,
- "return_cells": 1,
- "scripthook_vi_guess": "GET_AMBIENT_VOICE_NAME_HASH",
- "scripthook_vi_confidence": "inferred-medium"
+ "return_cells": 1
 }
 ```

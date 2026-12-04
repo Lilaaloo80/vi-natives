@@ -18,8 +18,6 @@ BOOL _IS_VEHICLE_CAM_RENDERING();
  "calls": 10,
  "arg_cells": 0,
  "return_cells": 1,
- "estimate": "CAMERA::_IS_VEHICLE_CAM_RENDERING",
- "estimate_confidence": "low",
- "estimate_evidence": "Looks up two camera directors (14510c780/14510c810); true when the first is rendering and +0x132 bit 2 is clear; scripts use it in place of IS_CAM_RENDERING(cam) when no scripted cam is set; which director is a guess"
+ "evidence": "LOW: 14510c6b0 on system 0x2b95ea5e: far-draw override +0xdc/+0xdb, else +0xd9 (written by _SET_VEHICLE_CAM_OVERRIDE), and system 0x22d241f4 +0x132 bit 2 clear. Scripts call it in place of IS_CAM_RENDERING; when false they call SET_FAR_DRAW_VEHICLES."
 }
 ```

@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xFC28595CA0088AF6
-BOOL _SET_ENTITY_WEAPON_STORAGE(Entity p0, Entity p1, Any p2);
+BOOL _SET_ENTITY_WEAPON_STORAGE(Ped p0, Entity p1, Any* p2);
 ```
 
 ## Parameters
@@ -23,8 +23,6 @@ BOOL _SET_ENTITY_WEAPON_STORAGE(Entity p0, Entity p1, Any p2);
  "calls": 1,
  "arg_cells": 5,
  "return_cells": 1,
- "estimate": "WEAPON::_SET_ENTITY_WEAPON_STORAGE",
- "estimate_confidence": "low",
- "estimate_evidence": "Requires a ped with an inventory and a non-vehicle target entity; reads an array of weapon records (hash, guid, two fields) and returns success; reaches REQUEST_WEAPON_HIGH_DETAIL_MODEL helpers; one gamemodes call with playerPed, a stored entity and an array"
+ "evidence": "LOW: ped (type 3) with inventory plus optional target entity and a record array; per matching record removes the weapon item (reason 0x7F13EB4A) and re-adds it with reason 'moved' (0xDFADCFB3); one gamemodes call. Noun guessed"
 }
 ```

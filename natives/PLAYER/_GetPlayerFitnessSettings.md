@@ -22,8 +22,6 @@ Any _GET_PLAYER_FITNESS_SETTINGS(Any* p0);
  "calls": 19,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "PLAYER::_GET_PLAYER_FITNESS_SETTINGS",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_140930000 returns the 0x149E24FD8 data object itself (else default 0x149E24E48) with a found flag; gamemodes copies 36 bytes from it next to GET_CLOCK_* reads in the same code that uses 0x55413AD8"
+ "evidence": "LOW: returns the 0x149E24FD8 data object itself (else default 0x149E24E48) with a found flag; gamemodes copies 36 bytes beside GET_CLOCK_* reads, in code that uses 0x5541. Noun guessed."
 }
 ```

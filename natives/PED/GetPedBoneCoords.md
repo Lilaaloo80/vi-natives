@@ -22,6 +22,7 @@ Vector3 GET_PED_BONE_COORDS(Ped p0, int p1, Vector3 p2);
  "rva": "0x04BCBF70",
  "calls": 215,
  "arg_cells": 5,
- "return_cells": 2
+ "return_cells": 2,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x17C07FC640E86B4E (GET_PED_BONE_COORDS)"
 }
 ```

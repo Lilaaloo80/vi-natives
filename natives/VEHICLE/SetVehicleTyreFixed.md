@@ -19,8 +19,6 @@ void SET_VEHICLE_TYRE_FIXED(Vehicle p0, int p1);
  "rva": "0x04A94CE0",
  "calls": 44,
  "arg_cells": 3,
- "return_cells": 0,
- "scripthook_vi_guess": "SET_VEHICLE_TYRE_FIXED",
- "scripthook_vi_confidence": "inferred-medium"
+ "return_cells": 0
 }
 ```

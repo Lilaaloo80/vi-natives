@@ -22,8 +22,6 @@ BOOL _GET_IS_VEHICLE_PARKED_AND_UNCLAIMED(Vehicle p0);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "VEHICLE::_GET_IS_VEHICLE_PARKED_AND_UNCLAIMED",
- "estimate_confidence": "low",
- "estimate_evidence": "Vehicle component 144eb34d0 flags +0x10: true when bit1 or bit3 (the 0x37092468 test) is set and bit4 is clear; a gamemodes availability check ORs it with _IS_CAR_ENTRY_ENABLED. Must sort before the plain PARKED name."
+ "evidence": "LOW: component 0x30023 flags +0x10: (bit1|bit3) set and bit4 clear, i.e. the 0x3709 test minus bit4; story000 ORs it with 0x4818. Sorts before the plain PARKED twin; 'unclaimed' guessed"
 }
 ```

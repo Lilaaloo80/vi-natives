@@ -23,6 +23,6 @@ BOOL _HAS_EMOTIONAL_PRESET_LOADED(Ped p0, int p1);
  "calls": 21,
  "arg_cells": 3,
  "return_cells": 1,
- "evidence": "(ped, preset hash): FUN_144be5450 resolves the preset (FUN_1419e6220) against the ped's move component +0x2128, FUN_144be89a0 checks the streamed asset (type 0x25) is loaded; called after _REQUEST_PED_EMOTIONAL_PRESET; PED_ cannot sort before HAS_MOTION_TYPE_ASSET_LOADED"
+ "evidence": "(ped, preset hash): FUN_144be5450 resolves the preset (FUN_1419e6220) against the ped's move component +0x2128, FUN_144be89a0 checks the streamed asset (type 0x25) is loaded; called after _REQUEST_PED_EMOTIONAL_PRESET; PED_ cannot sort before HAS_MOTION_TYPE_ASSET_LOADED [RDR2 same native: _HAS_PED_EMOTIONAL_PRESET_LOA"
 }
 ```

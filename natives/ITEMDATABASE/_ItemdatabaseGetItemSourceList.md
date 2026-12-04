@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x8BFBFDE2CEE11699
-BOOL _ITEMDATABASE_GET_ITEM_SOURCE_LIST(int p0, Any p1, int p2);
+BOOL _ITEMDATABASE_GET_ITEM_SOURCE_LIST(Hash p0, Any* p1, int p2);
 ```
 
 ## Parameters
@@ -24,8 +24,6 @@ BOOL _ITEMDATABASE_GET_ITEM_SOURCE_LIST(int p0, Any p1, int p2);
  "calls": 1,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "ITEMDATABASE::_ITEMDATABASE_GET_ITEM_SOURCE_LIST",
- "estimate_confidence": "low",
- "estimate_evidence": "DB 14abb8e50 table +0x20 (0x18-byte records) lookup; fills {hash, list of 8-byte (item, variant) pairs}; the same table 0xD790 checks membership in. Noun invented."
+ "evidence": "LOW: DB 14abb8e50 table +0x20 (0x18-byte records) bsearch by key; fills {key, array of 8-byte (item, variant)}. shared builds base list minus 0xA5E7 remove list plus its add list; 0xD790 tests the same. Keys 0x15812A9B/0x782D43DB; noun guessed"
 }
 ```

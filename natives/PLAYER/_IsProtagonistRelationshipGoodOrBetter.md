@@ -1,7 +1,7 @@
 ---
 ns: PLAYER
 aliases: ["_IS_PROTAGONIST_MODE_ELEVATED"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _IS_PROTAGONIST_RELATIONSHIP_GOOD_OR_BETTER
 
@@ -19,8 +19,6 @@ BOOL _IS_PROTAGONIST_RELATIONSHIP_GOOD_OR_BETTER();
  "calls": 33,
  "arg_cells": 0,
  "return_cells": 1,
- "estimate": "PLAYER::_IS_PROTAGONIST_RELATIONSHIP_GOOD_OR_BETTER",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_144515710 = manager +0x194 > 1 (helper shared with 0x618C); scripts set dialogue variable 0x2483FA5D to High when true"
+ "evidence": "Player manager 0x14a94b7a8 level +0x194 > 1 (levels 0..3), complement of sibling _IS_PROTAGONIST_RELATIONSHIP_BELOW_GOOD (<2); scripts set dialogue var to High when true. Same test as 0x618C; sits between _BELOW_GOOD and _HIGH"
 }
 ```

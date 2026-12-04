@@ -20,6 +20,7 @@ void ADD_PED_TO_CONVERSATION(int p0, Ped p1, int p2);
  "rva": "0x04BF0B50",
  "calls": 44,
  "arg_cells": 4,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x95D9F4BC443956E7 (ADD_PED_TO_CONVERSATION)"
 }
 ```

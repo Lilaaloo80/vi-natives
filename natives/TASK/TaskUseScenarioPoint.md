@@ -28,6 +28,7 @@ void TASK_USE_SCENARIO_POINT(Ped p0, Entity p1, int p2, int p3, BOOL p4, BOOL p5
  "rva": "0x044C8B70",
  "calls": 1804,
  "arg_cells": 13,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xCCDAE6324B6A821C (TASK_USE_SCENARIO_POINT)"
 }
 ```

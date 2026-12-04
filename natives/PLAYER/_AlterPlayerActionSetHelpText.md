@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xA752236B2DB6B400
-void _ALTER_PLAYER_ACTION_SET_HELP_TEXT(Vector3* p0, Any p1, Any* p2, Any p3, Any p4, Any p5, Any p6);
+void _ALTER_PLAYER_ACTION_SET_HELP_TEXT(Hash p0, Entity p1, Any p2, Vector3 p3, Any p4);
 ```
 
 ## Parameters
@@ -15,8 +15,6 @@ void _ALTER_PLAYER_ACTION_SET_HELP_TEXT(Vector3* p0, Any p1, Any* p2, Any p3, An
 * **p2**:
 * **p3**:
 * **p4**:
-* **p5**:
-* **p6**:
 
 ## Research
 ```json
@@ -25,8 +23,6 @@ void _ALTER_PLAYER_ACTION_SET_HELP_TEXT(Vector3* p0, Any p1, Any* p2, Any p3, An
  "calls": 3,
  "arg_cells": 7,
  "return_cells": 0,
- "estimate": "PLAYER::_ALTER_PLAYER_ACTION_SET_HELP_TEXT",
- "estimate_confidence": "low",
- "estimate_evidence": "(target, localized text): text resolved via the shared text reader and copied into the override record's +0x70 string (FUN_1436d7fc0 / hash-only FUN_1436d86d0); scripts pass _CREATE_LOCALIZED_TEXT for an entity action; which UI text +0x70 is, is guessed"
+ "evidence": "LOW: (target, localized text) text copied into override record +0x70 string (FUN_1436d7fc0 / hash-only FUN_1436d86d0); 0x4A38 is the +0x60 twin. Scripts pass _CREATE_LOCALIZED_TEXT; which UI string +0x70 is, is guessed. Sorts SetFlag<X<SetLabel"
 }
 ```

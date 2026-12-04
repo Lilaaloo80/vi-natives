@@ -20,6 +20,7 @@ Entity CREATE_GROUP(int p0);
  "rva": "0x04BC8C20",
  "calls": 77,
  "arg_cells": 1,
- "return_cells": 2
+ "return_cells": 2,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x90370EBE0FEE1A3D (CREATE_GROUP)"
 }
 ```

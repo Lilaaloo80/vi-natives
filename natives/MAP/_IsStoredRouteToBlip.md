@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x8F65275C99A73674
-BOOL _IS_STORED_ROUTE_TO_BLIP(int p0, int p1, BOOL p2, BOOL p3);
+BOOL _IS_STORED_ROUTE_TO_BLIP(int p0, Blip p1, BOOL p2, BOOL p3);
 ```
 
 ## Parameters
@@ -24,8 +24,6 @@ BOOL _IS_STORED_ROUTE_TO_BLIP(int p0, int p1, BOOL p2, BOOL p3);
  "calls": 2,
  "arg_cells": 4,
  "return_cells": 1,
- "estimate": "MAP::_IS_STORED_ROUTE_TO_BLIP",
- "estimate_confidence": "low",
- "estimate_evidence": "validates the blip in the blip pool (FUN_140c1a850, shared with DOES_BLIP_EXIST), then mode 0/1 tests it against two route lists of a player object (+0x20/+0x330 or +0x350/+0x660); scripts call it after DOES_BLIP_EXIST"
+ "evidence": "LOW: blip must exist; mode 0 tests it against route lists +0x20/+0x330, mode 1 against +0x350/+0x660 of the route registry (first list gated by arg 3). Same mode split as 0x0CC0 (add route). Coord twin 0x78E4. Window IsSpecialAbilityEnabled..IsStory."
 }
 ```

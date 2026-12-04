@@ -1,7 +1,7 @@
 ---
 ns: ITEMDATABASE
 aliases: ["GET_IMPOUND_SLOTS_COUNT"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _GET_INSTANCE_ITEMS
 
@@ -19,8 +19,6 @@ Any _GET_INSTANCE_ITEMS();
  "calls": 1,
  "arg_cells": 0,
  "return_cells": 1,
- "estimate": "ITEMDATABASE::_GET_INSTANCE_ITEMS",
- "estimate_confidence": "low",
- "estimate_evidence": "No args; allocates a script array and pushes a handle for every live record of pool DAT_14a922ec8 (same pool as 0x898283EB); gamemodes returns it as type_ED3BC748[] (null -> empty). Sorts before _GET_INTERIOR_DIRT_LEVEL."
+ "evidence": "No args: builds a script array (type 0xED3BC7484B4A230A) with a handle for every live record of instance pool 14a922ec8; gamemodes returns it (null -> empty). Sorts after ..._WAITING_FOR_CONTENT, before _GET_INTERIOR_DIRT_LEVEL."
 }
 ```

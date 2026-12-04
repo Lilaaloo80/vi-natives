@@ -22,6 +22,6 @@ BOOL _UI_PROMPT_IS_PROMPT_ENABLED(Prompt p0);
  "calls": 5,
  "arg_cells": 1,
  "return_cells": 1,
- "evidence": "(prompt) -> bool: returns bit 0 of prompt +0xc0, the bit _UI_PROMPT_SET_ENABLED writes (14450c770 -> 140508870, bit index 0 of the +0xc0 bitset); UI_PROMPT_IS_ENABLED would not sort between IS_PRESSED and IS_VALID, hence the extra word"
+ "evidence": "(prompt) -> bool: returns bit 0 of prompt +0xc0, the bit _UI_PROMPT_SET_ENABLED writes (14450c770 -> 140508870, bit index 0 of the +0xc0 bitset); UI_PROMPT_IS_ENABLED would not sort between IS_PRESSED and IS_VALID, hence the extra word [RDR2 same native: _UI_PROMPT_IS_ENABLED] [RDR2 same native: _UI_PROMPT_IS_ENABLED] "
 }
 ```

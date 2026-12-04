@@ -21,8 +21,6 @@ void _SET_VEHICLE_CAN_OPERATE_LIGHTS(Vehicle p0, BOOL p1);
  "calls": 15,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "VEHICLE::_SET_VEHICLE_CAN_OPERATE_LIGHTS",
- "estimate_confidence": "low",
- "estimate_evidence": "Lights/siren component (shared with IS_VEHICLE_SIREN_ON, INDICATOR_LIGHTS) byte +0x63 bit 6 = bool; heist scripts set 1 on mission vehicles beside SET_VEHICLE_STRONG and engine-fire disabling; noun is a guess"
+ "evidence": "LOW: lights/siren comp (SharedBy31) byte +0x63 bit6 = bool, no refresh (lights-forced-off writes +0x63 bit1 and refreshes). billionairewheelchairescape sets 1 then 0 on one vehicle. Sorts CanLeakPetrol..CanPullOver."
 }
 ```

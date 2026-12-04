@@ -1,6 +1,6 @@
 ---
 ns: PED
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _CHECK_PED_COMBAT_STATE
 
@@ -22,8 +22,6 @@ BOOL _CHECK_PED_COMBAT_STATE(Ped p0, int p1);
  "calls": 114,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "PED::_CHECK_PED_COMBAT_STATE",
- "estimate_confidence": "low",
- "estimate_evidence": "state 0..3 -> bit state+7 of the bitset +0x10 of ped component 1450bd950; scripts read states 0 and 1 before TASK_PUT_PED_DIRECTLY_INTO_COVER and beside IS_PED_GOING_INTO_COVER"
+ "evidence": "(ped,int 0..3) -> bit state+7 of bitset +0x10 of the ped combat component (also used by _CLEAR_PED_COMBAT_STYLE); 114 calls, states 0/1 beside IS_PED_GOING_INTO_COVER and IS_PED_IN_COMBAT. Window ChangePedStamina..Clean"
 }
 ```

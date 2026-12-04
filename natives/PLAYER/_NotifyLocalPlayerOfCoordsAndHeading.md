@@ -23,8 +23,6 @@ void _NOTIFY_LOCAL_PLAYER_OF_COORDS_AND_HEADING(Vector3 p0, BOOL p1, float p2, i
  "calls": 11,
  "arg_cells": 5,
  "return_cells": 0,
- "estimate": "PLAYER::_NOTIFY_LOCAL_PLAYER_OF_COORDS_AND_HEADING",
- "estimate_confidence": "low",
- "estimate_evidence": "On the local player ped component 0x20013, FUN_1439aaf40 stores a position and a direction (heading wrapped to [-pi,pi], or camera forward); scripts pass fixed coords, 1, 0, -1/1 in mission setup."
+ "evidence": "LOW: local player ped component 0x13 (+0x2148) stores coords, a direction (heading wrapped to +-pi, or camera forward when the bool is set), side clamped to -1..1 and game time. Scripts pass player/fixed coords,1,0,-1 after transitions."
 }
 ```

@@ -20,6 +20,7 @@ float GET_PED_DESIRED_MOVE_BLEND_RATIO(Ped p0);
  "rva": "0x044BF300",
  "calls": 30,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x8517D4A6CA8513ED (GET_PED_DESIRED_MOVE_BLEND_RATIO)"
 }
 ```

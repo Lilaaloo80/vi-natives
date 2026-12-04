@@ -20,8 +20,6 @@ void _SET_PLAYER_ACTION_POINT_CONTEXT_NAME(int p0, Any p1);
  "calls": 5,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "PLAYER::_SET_PLAYER_ACTION_POINT_CONTEXT_NAME",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_1445116d0: on the interaction group copies a localized text (string helper of _BLIP_SET_TEXT) into command 0x146625d20 queued by FUN_1436d9160; scripts pass CREATE_LOCALIZED_TEXT, e.g. with a blip icon argument"
+ "evidence": "LOW: interaction-group command class 0x3749B9DF (queue +0x7430, as APPEARANCE/CHARACTER_VOICE/DIALOGUE_CONTEXT) carrying a localized text; _REGISTER_INTERACTION_GROUP_FROM_STRUCT sets the same class. CharacterVoice < x < DialogueContext."
 }
 ```

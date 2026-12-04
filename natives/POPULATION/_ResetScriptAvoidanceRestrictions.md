@@ -17,8 +17,6 @@ void _RESET_SCRIPT_AVOIDANCE_RESTRICTIONS();
  "calls": 4,
  "arg_cells": 0,
  "return_cells": 0,
- "estimate": "POPULATION::_RESET_SCRIPT_AVOIDANCE_RESTRICTIONS",
- "estimate_confidence": "low",
- "estimate_evidence": "clears every 0x10-byte registered entity reference of the list at *(0x14a9ec5b0+0x18), zeroes the count, and frees two ambient avoidance restrictions; scripts call it in the respawn path after death/arrest"
+ "evidence": "LOW: clears every 0x10-byte entity ref of the list at *(0x14a9ec5b0+0x18), zeroes its count, removes two ambient avoidance restrictions (SharedBy3_RemoveAmbientAvoidanceRestriction) and zeroes 0x149276c7c. Called on respawn after death/arrest."
 }
 ```

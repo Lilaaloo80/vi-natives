@@ -17,6 +17,7 @@ Volume CREATE_VOLUME_AGGREGATE();
  "rva": "0x04A802E0",
  "calls": 1,
  "arg_cells": 0,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x59F6F5C1D129F106 (CREATE_VOLUME_AGGREGATE)"
 }
 ```

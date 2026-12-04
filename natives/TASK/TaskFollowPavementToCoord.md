@@ -22,6 +22,7 @@ void TASK_FOLLOW_PAVEMENT_TO_COORD(Ped p0, Any p1, Any p2, Any p3, Any* p4);
  "rva": "0x044C5780",
  "calls": 5,
  "arg_cells": 6,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x1B1475414E70DD8E (TASK_FOLLOW_PAVEMENT_TO_COORD)"
 }
 ```

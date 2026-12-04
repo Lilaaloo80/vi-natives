@@ -44,6 +44,7 @@ print(('Wetness: %.2f'):format(GetPedWetnessAmount(ped)))
  "rva": "0x04BDAC40",
  "calls": 13,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x44CB6447D2571AA0 (SET_PED_WETNESS_HEIGHT)"
 }
 ```

@@ -1,12 +1,12 @@
 ---
 ns: LAW
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _GET_COP_POPULATION_SET_FOR_JURISDICTION
 
 ```c
 // 0x285428D440A82814
-int _GET_COP_POPULATION_SET_FOR_JURISDICTION(int p0, Hash p1);
+Hash _GET_COP_POPULATION_SET_FOR_JURISDICTION(int p0, Hash p1);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ int _GET_COP_POPULATION_SET_FOR_JURISDICTION(int p0, Hash p1);
  "calls": 20,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "LAW::_GET_COP_POPULATION_SET_FOR_JURISDICTION",
- "estimate_confidence": "low",
- "estimate_evidence": "Looks up the area id, its extension of type 0x67, and maps the hash through that extension's sorted table, returning the input hash when absent. Scripts pass _GET_JURISDICTION_OF_PED and population/model-set hashes before RESERVE_AMBIENT_PEDS."
+ "evidence": "Looks up the jurisdiction area, its extension type 0x67, and maps the hash through its sorted remap table, else returns the input. Scripts pass _GET_JURISDICTION_OF_PED/_AT_COORDS then feed RESERVE_AMBIENT_PEDS or _PICK_VEHICLE_MODEL_FROM_POPULATION_SET."
 }
 ```

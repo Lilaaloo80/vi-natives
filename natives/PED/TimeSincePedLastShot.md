@@ -20,6 +20,7 @@ float TIME_SINCE_PED_LAST_SHOT(Ped p0);
  "rva": "0x04BDC590",
  "calls": 73,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x285D36C5C72B0569 (TIME_SINCE_PED_LAST_SHOT)"
 }
 ```

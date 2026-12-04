@@ -1,7 +1,7 @@
 ---
 ns: PERSCHAR
 aliases: ["_PAUSE_PERSISTENT_CHARACTER_SPAWNING"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _PAUSE_ALL_PERSCHAR_SPAWNING
 
@@ -17,8 +17,6 @@ void _PAUSE_ALL_PERSCHAR_SPAWNING();
  "calls": 1,
  "arg_cells": 0,
  "return_cells": 0,
- "estimate": "PERSCHAR::_PAUSE_ALL_PERSCHAR_SPAWNING",
- "estimate_confidence": "low",
- "estimate_evidence": "No arguments: sets byte +0x10 of the perschar manager (DAT_14a9ec8e8, beside the perschar pool) to 1. One call in bankheistfinale before listing the perschars of an itemset and despawning them."
+ "evidence": "Sets byte +0x10 of the perschar manager 0x14a9ec8e8 to 1; _ALLOW_PERSCHAR_GLOBAL_SPAWNING clears it. bankheistfinale calls it before despawning itemset perschars. Sorts OverridePerschar..<x<PausePerscharByHash."
 }
 ```

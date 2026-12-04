@@ -19,8 +19,6 @@ void _SET_GLOBAL_RACE_MODE(BOOL p0);
  "calls": 5,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "MISC::_SET_GLOBAL_RACE_MODE",
- "estimate_confidence": "low",
- "estimate_evidence": "(bool): on change stores the bool, a scale float (1.0 on / 3.0 off) and calls the 0x2C29 limit setter with 32 or default; race scripts set 1 beside SET_ENABLE_VEHICLE_SLIPSTREAMING(true) and 0 on cleanup."
+ "evidence": "LOW: on change stores bool 1492e155c, a scale (1.0 on/3.0 off), the range multiplier 146bce968 (3.0 on/1.0 off) and calls 0x2C29's limit setter with 32 or -1; dirt-race finale sets 1 at start, 0 on cleanup."
 }
 ```

@@ -20,6 +20,7 @@ void SET_CLOCK_DATE(int p0, int p1, int p2);
  "rva": "0x03CD68F0",
  "calls": 7,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x02AD3092562941E2 (SET_CLOCK_DATE)"
 }
 ```

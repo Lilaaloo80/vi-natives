@@ -19,6 +19,7 @@ void SET_HORN_ENABLED(Vehicle p0, BOOL p1);
  "rva": "0x04BF8AE0",
  "calls": 8,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x76D683C108594D0E (SET_HORN_ENABLED)"
 }
 ```

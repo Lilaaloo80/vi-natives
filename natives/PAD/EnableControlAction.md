@@ -20,6 +20,7 @@ void ENABLE_CONTROL_ACTION(int p0, Hash p1, BOOL p2);
  "rva": "0x04BC9A60",
  "calls": 5,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x351220255D64C155 (ENABLE_CONTROL_ACTION)"
 }
 ```

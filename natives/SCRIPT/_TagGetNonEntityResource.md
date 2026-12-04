@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x9490C558468C28BD
-int _TAG_GET_NON_ENTITY_RESOURCE(int p0);
+int _TAG_GET_NON_ENTITY_RESOURCE(Hash p0);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ int _TAG_GET_NON_ENTITY_RESOURCE(int p0);
  "calls": 2,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "SCRIPT::_TAG_GET_NON_ENTITY_RESOURCE",
- "estimate_confidence": "low",
- "estimate_evidence": "(tag) -> u32: resolves the tag id (+0x13058) and reads map +0x130d0/+0x130d8; scripts pass a positive result to 0xAD5D which deletes a script resource. Noun a guess."
+ "evidence": "LOW: tag registry 142a035e0 resolves the tag record and reads a u32 from map +0x130d0/+0x130d8; script removes a positive result with 0xAD5D (listener remove broadcast) before _TAG_DELETE. Between _TAG_GET_NODE_DATA and _TAG_GET_OR_ADD_ANIMAL"
 }
 ```

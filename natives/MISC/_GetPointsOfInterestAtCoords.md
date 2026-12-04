@@ -21,8 +21,6 @@ Any _GET_POINTS_OF_INTEREST_AT_COORDS(Vector3 p0);
  "calls": 9,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "MISC::_GET_POINTS_OF_INTEREST_AT_COORDS",
- "estimate_confidence": "low",
- "estimate_evidence": "(coords)->script array of {hash, kind} records (type 0x3b0650ff3314bd3f, filler 144483ac0) via 1458bde30; scripts pass entity coords and search the entries for kind 'Property'; nouns guessed"
+ "evidence": "LOW: (coords) -> script array of {hash, kind} from service 0x3b0650ff3314bd3f (as _GET_CURRENT_OWNED_PROPERTIES); scripts search kind 'Property' and feed hashes to _GET_PROPERTY_INFO. Window forbids GET_PROPERTIES (sorts after GET_PROP_FOR)."
 }
 ```

@@ -31,6 +31,7 @@ void TASK_HELI_MISSION(Ped p0, Vehicle p1, Vehicle p2, Ped p3, Vector3 p4, int p
  "rva": "0x044C6BB0",
  "calls": 163,
  "arg_cells": 21,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xDAD029E187A2BEB4 (TASK_HELI_MISSION)"
 }
 ```

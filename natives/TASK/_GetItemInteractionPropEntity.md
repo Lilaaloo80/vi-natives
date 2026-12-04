@@ -23,6 +23,6 @@ Entity _GET_ITEM_INTERACTION_PROP_ENTITY(Ped p0, Hash p1);
  "calls": 39,
  "arg_cells": 3,
  "return_cells": 2,
- "evidence": "FUN_1444f5c60(out, ped, slot): ped item interaction FUN_144f3e9a0; slot 0 returns its item entity (FUN_140a09cc0 -> handle), else searches the list +0x138/+0x140 for an entry with +0xc8 == slot; RDR2 GET_ITEM_INTERACTION_ENTITY_FROM_PED does this but sorts before GET_ITEM_INTERACTION_ITEM_ID, so the GTA VI name sorts PROMPT_PROGRESS < it < STATE; noun a guess"
+ "evidence": "FUN_1444f5c60(out, ped, slot): ped item interaction FUN_144f3e9a0; slot 0 returns its item entity (FUN_140a09cc0 -> handle), else searches the list +0x138/+0x140 for an entry with +0xc8 == slot; RDR2 GET_ITEM_INTERACTION_ENTITY_FROM_PED does this but sorts before GET_ITEM_INTERACTION_ITEM_ID, so the GTA VI name sorts P"
 }
 ```

@@ -17,6 +17,7 @@ BOOL IS_GAMEPLAY_CAM_RENDERING();
  "rva": "0x03CD4260",
  "calls": 330,
  "arg_cells": 0,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x8660EA714834E412 (IS_GAMEPLAY_CAM_RENDERING)"
 }
 ```

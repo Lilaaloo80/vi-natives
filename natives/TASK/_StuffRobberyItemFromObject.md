@@ -1,13 +1,13 @@
 ---
 ns: TASK
 aliases: ["_SUB_TASK_PED_WITH_HASH"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _STUFF_ROBBERY_ITEM_FROM_OBJECT
 
 ```c
 // 0xD582B233A47DC5D1
-void _STUFF_ROBBERY_ITEM_FROM_OBJECT(Entity p0, int p1, int p2, int p3, Entity p4, Ped p5);
+void _STUFF_ROBBERY_ITEM_FROM_OBJECT(Ped p0, Hash p1, int p2, int p3, Object p4, Ped p5);
 ```
 
 ## Parameters
@@ -25,8 +25,6 @@ void _STUFF_ROBBERY_ITEM_FROM_OBJECT(Entity p0, int p1, int p2, int p3, Entity p
  "calls": 1,
  "arg_cells": 9,
  "return_cells": 0,
- "estimate": "TASK::_STUFF_ROBBERY_ITEM_FROM_OBJECT",
- "estimate_confidence": "low",
- "estimate_evidence": "(ped, site, type, index, object, ped) -> 14447b760: ResolveObjectRef, robbery item via the shared robbery-item lookup, picks one of two tasks by the item's safe state and gives script task 0xA6; criminalfail passes (ped, site hash, 2, 0, 0, 0)"
+ "evidence": "0x04465140->0x0447b760 resolves object+robbery item via 0x1417ac7d0+0x14055a9a0, builds task 0x143462c70 or 0x14345f270 by item state, dispatches ScriptTaskTypes 166 (0xa6, _0xFE47EF12). criminalfail:4014 passes (ped,siteHash,2,0,0,0) before _TRIGGER_ROBBERY_ALERT_PEDS."
 }
 ```

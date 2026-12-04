@@ -1,7 +1,7 @@
 ---
 ns: PED
 aliases: ["VI_CREATE_PED_ASYNC", "_CREATE_PED_ADVANCED"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _CREATE_PED_OUTFIT_VARIANT
 
@@ -59,10 +59,6 @@ A task that completes with the created ped; its result is the null entity when t
  "calls": 3,
  "arg_cells": 14,
  "return_cells": 1,
- "estimate": "PED::_CREATE_PED_OUTFIT_VARIANT",
- "estimate_confidence": "low",
- "estimate_evidence": "(model, pos, heading, b x4, rot, b, ptr, token, type) -> Task<Handle>: ped create core FUN_14115b2f0 with its 4th arg 0 and one more bool than 0xC3A8; scripts await it for an entity",
- "scripthook_vi_guess": "VI_CREATE_PED_ASYNC",
- "scripthook_vi_confidence": "inferred-medium"
+ "evidence": "Ped-create core 14115b2f0 with 4th arg 0 where _CREATE_PED_OUTFIT passes 1, the same split as _CREATE_PED_VARIANT vs _CREATE_PED_WITH_FLAGS; returns an awaitable ped. Window GROUP_WITH_FORMATION..CREATE_PED_OUTFIT"
 }
 ```

@@ -24,6 +24,6 @@ int _INVENTORY_GET_ITEM_QUANTITY_WITH_GUID(int p0, Any* p1, BOOL p2);
  "calls": 1,
  "arg_cells": 3,
  "return_cells": 1,
- "evidence": "Finds item by guid and returns its quantity (+0x18), 0 when the bool is set and the item is equipped; shared.cs sums it over guids. ..._INVENTORY_ITEM_COUNT_... sorts before anchor INVENTORY_GET_INVENTORY_ITEM"
+ "evidence": "Finds item by guid and returns its quantity (+0x18), 0 when the bool is set and the item is equipped; shared.cs sums it over guids. ..._INVENTORY_ITEM_COUNT_... sorts before anchor INVENTORY_GET_INVENTORY_ITEM [RDR2 same native: _INVENTORY_GET_INVENTORY_ITEM_COUNT_WITH_GUID] [RDR2 same native: _INVENTORY_GET_INVENTORY_"
 }
 ```

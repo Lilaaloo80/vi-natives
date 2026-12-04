@@ -20,9 +20,6 @@ void _NETWORK_SPAWN_CONFIG_SET_SIZE_WIDTH(float width);
  "calls": 1,
  "arg_cells": 1,
  "return_cells": 0,
- "evidence": "Writes the same float to spawn config +0x28120 and +0x28124 (x and y of the size vector 0x086F fills from model bounds; 0xE7D5 sets z); the script sets it only when > 0.",
- "estimate": "NETWORK::_NETWORK_SPAWN_CONFIG_SET_SEARCH_RADIUS",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (float) -> writes the same value to spawn config +0x28120 and +0x28124 (a min/max pair); the script sets it when > 0"
+ "evidence": "Writes the same float to spawn config +0x28120 and +0x28124 (x and y of the size vector 0x086F fills from model bounds; 0xE7D5 sets z); the script sets it only when > 0."
 }
 ```

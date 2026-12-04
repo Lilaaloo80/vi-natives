@@ -20,8 +20,6 @@ void _SET_VEHICLE_RESPONDS_TO_PLAYER(Vehicle p0, BOOL p1);
  "calls": 4,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "PLAYER::_SET_VEHICLE_RESPONDS_TO_PLAYER",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_14450fa00: resolves the vehicle, sets bit 5 of byte +0x4a9 of its component (FUN_14034b9a0) to !toggle and byte +3 of a territory-data block (+0x5f0) to !toggle. Scripts pass 0 before 0x3C83482294263CEA(vehicle,hash)."
+ "evidence": "LOW: vehicle comp (getter shared only with _SET_VEHICLE_DESTRUCTION_MODE) +0x4a9 bit5 = !toggle and global territory block +0x5f3 = !toggle; scripts pass 0 before _FORCE_PROP_STATE and door locks (carthief). Noun a guess."
 }
 ```

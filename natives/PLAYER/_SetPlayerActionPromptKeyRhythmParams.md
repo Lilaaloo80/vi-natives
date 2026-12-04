@@ -22,8 +22,6 @@ void _SET_PLAYER_ACTION_PROMPT_KEY_RHYTHM_PARAMS(int p0, int p1, float p2, float
  "calls": 7,
  "arg_cells": 4,
  "return_cells": 0,
- "estimate": "PLAYER::_SET_PLAYER_ACTION_PROMPT_KEY_RHYTHM_PARAMS",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_144511300 cancels option type 0x24347ecf and queues a three-value command on the action; callers pass (6,0.5,0) and (40,1.4,15.0) next to 0x9716FF6D86EA6F24"
+ "evidence": "LOW: requests input mode 0x24347ECF and queues command 0x146625c30 {int,float,float}; callers pass (6,0.5,0) and (40,1.4,15.0) right after 0x9716. Sibling of KEY_COUNT/KEY_MASH; rhythm reading guessed"
 }
 ```

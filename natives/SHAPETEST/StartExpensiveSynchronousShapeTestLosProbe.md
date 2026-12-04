@@ -24,6 +24,7 @@ int START_EXPENSIVE_SYNCHRONOUS_SHAPE_TEST_LOS_PROBE(Vector3 p0, Vector3 p1, int
  "rva": "0x04462E00",
  "calls": 7,
  "arg_cells": 8,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x377906D8A31E5586 (START_EXPENSIVE_SYNCHRONOUS_SHAPE_TEST_LOS_PROBE)"
 }
 ```

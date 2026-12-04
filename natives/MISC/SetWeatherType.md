@@ -24,6 +24,7 @@ void SET_WEATHER_TYPE(Hash p0, BOOL p1, BOOL p2, BOOL p3, float p4, BOOL p5, BOO
  "rva": "0x03E920D0",
  "calls": 89,
  "arg_cells": 7,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x59174F1AFE095B5A (SET_WEATHER_TYPE)"
 }
 ```

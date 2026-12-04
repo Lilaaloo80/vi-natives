@@ -21,8 +21,6 @@ void _SET_VEHICLE_SLOW_AT_CORNERS(Vehicle p0, BOOL p1);
  "calls": 11,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "VEHICLE::_SET_VEHICLE_SLOW_AT_CORNERS",
- "estimate_confidence": "low",
- "estimate_evidence": "Driver-AI component (index 0x11) flags +0x14 bit 4 with change notify 0x24; scripts set 1 next to TASK_VEHICLE_FOLLOW_WAYPOINT_RECORDING; noun guessed"
+ "evidence": "LOW: driver flags comp 0x30011 (144e24670) +0x14 bit 4, flag id 0x24 notify (same flag set as _SET_LAW_IGNORE_VEHICLE, _SET_VEHICLE_CAN_PULL_OVER); set 1 beside TASK_VEHICLE_FOLLOW_WAYPOINT_RECORDING. Noun guessed."
 }
 ```

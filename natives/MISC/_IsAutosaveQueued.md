@@ -19,8 +19,6 @@ BOOL _IS_AUTOSAVE_QUEUED();
  "calls": 1,
  "arg_cells": 0,
  "return_cells": 1,
- "evidence": "Scans a 24-slot ring queue for an entry of kind 0x10; script returns early from the autosave path when true | third blind reading agrees: _IS_AUTOSAVE_QUEUED",
- "scripthook_vi_guess": "IPL_GROUP_SWAP_IS_ACTIVE",
- "scripthook_vi_confidence": "inferred-medium"
+ "evidence": "Scans a 24-slot ring queue for an entry of kind 0x10; script returns early from the autosave path when true | third blind reading agrees: _IS_AUTOSAVE_QUEUED"
 }
 ```

@@ -17,6 +17,7 @@ BOOL IS_LOOK_INVERTED();
  "rva": "0x04BCF9C0",
  "calls": 2,
  "arg_cells": 0,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x77B612531280010D (IS_LOOK_INVERTED)"
 }
 ```

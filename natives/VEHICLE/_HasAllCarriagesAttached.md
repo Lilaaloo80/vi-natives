@@ -22,8 +22,6 @@ BOOL _HAS_ALL_CARRIAGES_ATTACHED(Vehicle p0);
  "calls": 2,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "VEHICLE::_HAS_ALL_CARRIAGES_ATTACHED",
- "estimate_confidence": "low",
- "estimate_evidence": "CVehicle type +0x30==2 and +0xfa in 12..14 (train), train component 140830a60 byte +0xd8 bit 2; story000 skips vehicle states 2/3 when true; meaning of the bit is a guess"
+ "evidence": "LOW: trains only (+0x30==2, +0xfa 12..14): train component byte +0xd8 bit 2; story000 skips vehicle states 2/3 when true. Bit meaning guessed; window GiveWeaponToPedWithOptions<x<HasAttachedObjectsLatched."
 }
 ```

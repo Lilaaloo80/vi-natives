@@ -23,6 +23,7 @@ BOOL SET_VEHICLE_ON_GROUND_PROPERLY(Vehicle p0, BOOL p1, int p2, BOOL p3);
  "rva": "0x04A94020",
  "calls": 21,
  "arg_cells": 5,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x7263332501E07F52 (SET_VEHICLE_ON_GROUND_PROPERLY)"
 }
 ```

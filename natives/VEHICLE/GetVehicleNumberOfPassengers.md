@@ -20,6 +20,7 @@ int GET_VEHICLE_NUMBER_OF_PASSENGERS(Vehicle p0);
  "rva": "0x04A83090",
  "calls": 10,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x59F3F16577CD79B2 (GET_VEHICLE_NUMBER_OF_PASSENGERS)"
 }
 ```

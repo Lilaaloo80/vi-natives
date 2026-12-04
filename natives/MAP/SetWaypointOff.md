@@ -15,6 +15,7 @@ void SET_WAYPOINT_OFF();
  "rva": "0x044C4050",
  "calls": 8,
  "arg_cells": 0,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xFA8C41E8020D3439 (SET_WAYPOINT_OFF)"
 }
 ```

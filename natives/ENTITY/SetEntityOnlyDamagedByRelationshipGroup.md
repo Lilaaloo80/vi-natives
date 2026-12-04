@@ -20,6 +20,7 @@ void SET_ENTITY_ONLY_DAMAGED_BY_RELATIONSHIP_GROUP(Entity p0, BOOL p1, Hash p2);
  "rva": "0x03C149E0",
  "calls": 11,
  "arg_cells": 4,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x6C1F6AA2F0ADD104 (SET_ENTITY_ONLY_DAMAGED_BY_RELATIONSHIP_GROUP)"
 }
 ```

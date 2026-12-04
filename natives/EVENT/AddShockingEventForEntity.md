@@ -1,6 +1,6 @@
 ---
 ns: EVENT
-confidence: rage.tools exe-behaviour+list-signature-differs
+confidence: rage.tools hash-proven
 ---
 ## ADD_SHOCKING_EVENT_FOR_ENTITY
 
@@ -35,6 +35,6 @@ int ADD_SHOCKING_EVENT_FOR_ENTITY(int p0, Vector3 p1, float p2, float p3, float 
  "calls": 156,
  "arg_cells": 17,
  "return_cells": 1,
- "evidence": "bracket ADD_OWNED_EXPLOSION..ADD_VEG_MODIFIER_SPHERE; (eventType, entity, duration and range floats..., offset vector, ...) -> handle: resolves the entity, creates the event from FUN_145cc3120(type) at entity position + offset (FUN_140872830) and returns its id (+0x10c); call sites (135, ped, 3.0, 400, 400, -1...); results go to REMOVE_SHOCKING_EVENT; AT_POSITION takes coordinates, not an entity; "
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x7FD8F3BE76F89422 (ADD_SHOCKING_EVENT_FOR_ENTITY)"
 }
 ```

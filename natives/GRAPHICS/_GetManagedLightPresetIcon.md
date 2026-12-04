@@ -1,7 +1,7 @@
 ---
 ns: GRAPHICS
 aliases: ["_GET_MOVABLE_LIGHT_SLOT_ENTITY"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _GET_MANAGED_LIGHT_PRESET_ICON
 
@@ -22,8 +22,6 @@ Any _GET_MANAGED_LIGHT_PRESET_ICON(int p0);
  "calls": 1,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "GRAPHICS::_GET_MANAGED_LIGHT_PRESET_ICON",
- "estimate_confidence": "low",
- "estimate_evidence": "preset table +0x10 (stride 0x2C0) entry +0x8 (8 bytes); gamemodes passes it with 0xFBA9 (entry +0) to a texture-reference builder for the preset menu icon"
+ "evidence": "Preset entry +0x8 (8 bytes); gamemodes passes it with 0xFBA9 (+0) to a texture-reference builder for preset menu entry 39. After _GET_MANAGED_LIGHT_PRESET_COUNT, before INTENSITY_CURVE; ICON is the texture half, noun inferred."
 }
 ```

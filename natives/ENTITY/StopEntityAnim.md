@@ -21,6 +21,7 @@ void STOP_ENTITY_ANIM(Entity p0, int p1, int p2, float p3);
  "rva": "0x03C17410",
  "calls": 3,
  "arg_cells": 5,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x786591D986DE9159 (STOP_ENTITY_ANIM)"
 }
 ```

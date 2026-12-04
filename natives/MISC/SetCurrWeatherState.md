@@ -21,6 +21,7 @@ void SET_CURR_WEATHER_STATE(Hash p0, Hash p1, float p2, BOOL p3);
  "rva": "0x03E92010",
  "calls": 1,
  "arg_cells": 4,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xFA3E3CA8A1DE6D5D (SET_CURR_WEATHER_STATE)"
 }
 ```

@@ -20,6 +20,7 @@ int GET_ITEMSET_SIZE(ScrHandle p0);
  "rva": "0x03E85FE0",
  "calls": 304,
  "arg_cells": 1,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x55F2E375AC6018A9 (GET_ITEMSET_SIZE)"
 }
 ```

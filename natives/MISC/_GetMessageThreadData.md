@@ -1,13 +1,13 @@
 ---
 ns: MISC
 aliases: ["_GET_LOCATION_DATA"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-high
 ---
 ## _GET_MESSAGE_THREAD_DATA
 
 ```c
 // 0x83680C18D6BD6BBF
-Any _GET_MESSAGE_THREAD_DATA(int p0, Any* p1);
+Any _GET_MESSAGE_THREAD_DATA(Hash p0, BOOL* p1);
 ```
 
 ## Parameters
@@ -23,8 +23,6 @@ Any _GET_MESSAGE_THREAD_DATA(int p0, Any* p1);
  "calls": 29,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "MISC::_GET_MESSAGE_THREAD_DATA",
- "estimate_confidence": "low",
- "estimate_evidence": "(hash,&found) -> 4-cell record from 0x28-byte sorted entries at DAT_1492dfb80+0x10, default DAT_1492dfe48; scripts feed its field to 0xE673 (character list incl. partner) and derive a 0x85CF message key from it. Thread noun guessed."
+ "evidence": "0x03CD2490->14127a480 binary-searches sorted 0x28B entries at text-message singleton 0x1492dfb80+0x10 (default 0x1492dfe48), sets *found. 29 calls feed record to _GET_TEXT_MESSAGE_DATA and f_8 to _GET_TEXT_THREAD_PARTICIPANTS; fits window before GET_MILLISECONDS_PER_GAME_MINUTE."
 }
 ```

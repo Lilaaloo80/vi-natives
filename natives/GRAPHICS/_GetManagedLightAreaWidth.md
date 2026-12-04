@@ -1,7 +1,7 @@
 ---
 ns: GRAPHICS
 aliases: ["_GET_MOVABLE_LIGHT_BRIGHTNESS_SCALE"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-high
 ---
 ## _GET_MANAGED_LIGHT_AREA_WIDTH
 
@@ -22,8 +22,6 @@ float _GET_MANAGED_LIGHT_AREA_WIDTH(int p0);
  "calls": 9,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "GRAPHICS::_GET_MANAGED_LIGHT_AREA_WIDTH",
- "estimate_confidence": "low",
- "estimate_evidence": "light record +0x5C float, the twin of +0x58 (0x0C1B); shown *100 for light type 2 and multiplied into the intensity with it"
+ "evidence": "Script light array 0x14a02d000+0x28 (stride 0x90) float +0x5C, the field _SET_LIGHT_AREA_WIDTH writes; twin of 0x0C1B (+0x58). Shown x100 for light type 2 and multiplied into intensity. Before _GET_MANAGED_LIGHT_COLOUR."
 }
 ```

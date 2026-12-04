@@ -19,6 +19,7 @@ void SET_DECISION_MAKER(Ped p0, Hash p1);
  "rva": "0x03C12DB0",
  "calls": 12,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x8AE2F981CDDB8FA4 (SET_DECISION_MAKER)"
 }
 ```

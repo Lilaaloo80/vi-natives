@@ -20,6 +20,7 @@ void TASK_WANDER_STANDARD(Ped p0, float p1, int p2);
  "rva": "0x044CA780",
  "calls": 273,
  "arg_cells": 4,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xBB9CE077274F6A1B (TASK_WANDER_STANDARD)"
 }
 ```

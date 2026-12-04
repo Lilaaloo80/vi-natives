@@ -22,8 +22,6 @@ BOOL _INVENTORY_IS_MISSION_INVENTORY_ID_VALID(int p0);
  "calls": 3,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "INVENTORY::_INVENTORY_IS_MISSION_INVENTORY_ID_VALID",
- "estimate_confidence": "low",
- "estimate_evidence": "true for an id outside the managed class, else true only when the manager's table (+0x1c/+0x20 records of 12-byte entries) lists it; scripts test it with 0xDD3C and !0x4C1C before choosing 0xDFD7/0xB565"
+ "evidence": "LOW: true for an id outside the managed class, else only if the mission manager's table (+0x1c/+0x20, 0x18-byte records of 12-byte id entries) lists it; shared.cs tests it with 0xDD3C and !RESERVED before 0xDFD7."
 }
 ```

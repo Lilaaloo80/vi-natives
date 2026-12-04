@@ -21,8 +21,6 @@ void _SET_WANTED_AREA_RADIUS(int p0, float p1, BOOL p2);
  "calls": 27,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "LAW::_SET_WANTED_AREA_RADIUS",
- "estimate_confidence": "low",
- "estimate_evidence": "Unless force, returns when the incident's vfunc +0x88 is true; on a type-1 incident stores the float at +0xacd8; scripts pass 8.0, 2.0, 1e7 and -1.0 to reset, beside SET_DISPATCH_COPS_FOR_PLAYER."
+ "evidence": "LOW: unless force returns when incident vfunc +0x88 is true; on a type-1 incident stores the float at +0xacd8; scripts pass 2.0, 8.0, 1e7 and -1 (reset) beside SET_DISPATCH_COPS_FOR_PLAYER. Sorts _SET_WANTED_ALERTED < x < 0x21BD."
 }
 ```

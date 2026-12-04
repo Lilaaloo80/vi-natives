@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xB01C41F816321FF0
-void _TRIGGER_ROBBERY_CALM_PEDS(int p0);
+void _TRIGGER_ROBBERY_CALM_PEDS(Hash p0);
 ```
 
 ## Parameters
@@ -19,8 +19,6 @@ void _TRIGGER_ROBBERY_CALM_PEDS(int p0);
  "calls": 21,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "SCRIPT::_TRIGGER_ROBBERY_CALM_PEDS",
- "estimate_confidence": "low",
- "estimate_evidence": "site by hash: applies 0x11F803DE to every ped in site +0xf0/+0xf8, sets entry flag 0x2000, site state +0x18c = 1 and notifies; called on cleanup before SET_BLOCKING_OF_NON_TEMPORARY_EVENTS(ped,0)"
+ "evidence": "LOW: site by hash (table 0x14ab76980): sends event 0x11F803DE to every site ped (+0xf0/+0xf8), sets item flag 0x2000, sets site state +0x18c to 1 and notifies; scripts call it on cleanup or when no threat remains. Sorts _TRIGGER_ROBBERY_ALERT_..<x<_ITEM_.."
 }
 ```

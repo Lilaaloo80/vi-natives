@@ -1,6 +1,6 @@
 ---
 ns: FIRE
-confidence: rage.tools listing
+confidence: rage.tools hash-proven
 ---
 ## ADD_OWNED_EXPLOSION
 
@@ -24,6 +24,7 @@ void ADD_OWNED_EXPLOSION(Ped p0, Vector3 p1, int p2, float p3, BOOL p4, BOOL p5,
  "rva": "0x03C04BB0",
  "calls": 31,
  "arg_cells": 9,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xD84A917A64D4D016 (ADD_OWNED_EXPLOSION)"
 }
 ```

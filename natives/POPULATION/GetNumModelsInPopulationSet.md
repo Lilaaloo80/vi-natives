@@ -20,6 +20,7 @@ Hash GET_NUM_MODELS_IN_POPULATION_SET(Hash p0);
  "rva": "0x045008C0",
  "calls": 10,
  "arg_cells": 1,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xA1E3171ED0E47564 (GET_NUM_MODELS_IN_POPULATION_SET)"
 }
 ```

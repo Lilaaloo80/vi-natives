@@ -22,8 +22,6 @@ void _SET_PED_GAMEPLAY_RESPONSE_FLAG(Ped p0, int p1, BOOL p2, BOOL p3);
  "calls": 453,
  "arg_cells": 5,
  "return_cells": 0,
- "estimate": "PED::_SET_PED_GAMEPLAY_RESPONSE_FLAG",
- "estimate_confidence": "low",
- "estimate_evidence": "(ped,flag,bool,bool): FUN_144be11f0, same shape as 0x1EA2 on the bitset +0x2f8 of component 0x20; scripts set flags 0..23 on the player in groups (2,9,11,12,13,7). Meaning of the bits unknown."
+ "evidence": "LOW: sets/clears bit flag in ped comp 0x20 bitset +0x2f8 (4th arg picks word +0x2fc); getter _GET_PED_GAMEPLAY_RESPONSE_FLAG (0xA037) reads both, else a default table; twin of _SET_PED_GAMEPLAY_FLAG (+0x2f0). Window FLAG..GRAVITY."
 }
 ```

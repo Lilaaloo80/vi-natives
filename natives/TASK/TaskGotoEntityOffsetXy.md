@@ -1,6 +1,6 @@
 ---
 ns: TASK
-confidence: rage.tools context+layout
+confidence: rage.tools hash-proven
 ---
 ## TASK_GOTO_ENTITY_OFFSET_XY
 
@@ -25,6 +25,7 @@ void TASK_GOTO_ENTITY_OFFSET_XY(Entity p0, Entity p1, int p2, float p3, float p4
  "rva": "0x044C6610",
  "calls": 23,
  "arg_cells": 10,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x338E7EF52B6095A9 (TASK_GOTO_ENTITY_OFFSET_XY)"
 }
 ```

@@ -21,6 +21,7 @@ BOOL IS_VEHICLE_DOOR_FULLY_OPEN(Vehicle p0, int p1);
  "rva": "0x04A89FE0",
  "calls": 52,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x7AE191143C7A9107 (IS_VEHICLE_DOOR_FULLY_OPEN)"
 }
 ```

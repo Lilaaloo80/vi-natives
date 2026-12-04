@@ -17,6 +17,7 @@ int GET_CLOCK_DAY_OF_MONTH();
  "rva": "0x03CD0D70",
  "calls": 160,
  "arg_cells": 0,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xDF2FD796C54480A5 (GET_CLOCK_DAY_OF_MONTH)"
 }
 ```

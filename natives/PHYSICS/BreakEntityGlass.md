@@ -24,6 +24,7 @@ void BREAK_ENTITY_GLASS(Entity p0, Vector3 p1, float p2, Vector3 p3, float p4, i
  "rva": "0x044FE770",
  "calls": 27,
  "arg_cells": 10,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x2E648D16F6E308F3 (BREAK_ENTITY_GLASS)"
 }
 ```

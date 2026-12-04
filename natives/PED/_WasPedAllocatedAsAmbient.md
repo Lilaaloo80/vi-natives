@@ -22,8 +22,6 @@ BOOL _WAS_PED_ALLOCATED_AS_AMBIENT(Ped p0);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "PED::_WAS_PED_ALLOCATED_AS_AMBIENT",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_144bdd8d0 returns bit 7 of byte +0xe46 of ped component 0x25. The one call skips faction peds that are occluded and for which this is true when picking a perschar; meaning a guess."
+ "evidence": "LOW: returns bit 7 of +0xe46 (bit 55 of flag qword +0xe40) of ped comp 0x25, set by a ped component init routine (0x140cb65c0). One script spares such faction peds from an occluded-ped cleanup. Meaning a guess."
 }
 ```

@@ -40,6 +40,7 @@ print(('Player ped %s at %.1f, %.1f, %.1f, heading %.0f'):format(tostring(player
  "rva": "0x04504480",
  "calls": 99718,
  "arg_cells": 0,
- "return_cells": 2
+ "return_cells": 2,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x096275889B8E0EE0 (PLAYER_PED_ID)"
 }
 ```

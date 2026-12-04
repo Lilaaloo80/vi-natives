@@ -1,7 +1,7 @@
 ---
 ns: VEHICLE
 aliases: ["GET_VEHICLE_WINDOW_TINT"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _GET_VEHICLE_WINDOW_TINT
 
@@ -22,8 +22,6 @@ int _GET_VEHICLE_WINDOW_TINT(Vehicle p0);
  "calls": 2,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "VEHICLE::_GET_VEHICLE_WINDOW_TINT",
- "estimate_confidence": "low",
- "estimate_evidence": "Official name in window, int(Vehicle): returns 1 when the vehicle inventory holds a fitted item of type 0x86 (filter 0xF67067EF), else -1 (GTA V's none value); a script clears a transport flag when it is below 1."
+ "evidence": "0x04A87500->0x04aaa4c0: GTA V official (Vehicle)->int; checks vehicle mod comp (0x144e681d0) fitted-item filter 0x86/0xf67067ef, returning 1 if fitted else -1 (WINDOWTINT_NONE). Scripts test <1 and >0 (nodrunkpassengers). Clean window after WHEELS_CAN_BREAK. [skeptic: Returns only 1 (an undecoded mod-item filter fitted"
 }
 ```

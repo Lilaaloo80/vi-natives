@@ -24,6 +24,6 @@ BOOL _ITEMDATABASE_GET_ITEM_COMPATIBLE_SLOTS(Hash p0, int* p1, int p2);
  "calls": 10,
  "arg_cells": 3,
  "return_cells": 1,
- "evidence": "Item def lookup, copies the first word of each 12-byte entry at def+0x18 (count +0x20) into the array; scripts then query a max count per returned slot (0x1D89). INVENTORY_ guess sorts outside the ITEMDATABASE window; renamed to sort after GET_COMPONENT_ITEM"
+ "evidence": "Item def lookup, copies the first word of each 12-byte entry at def+0x18 (count +0x20) into the array; scripts then query a max count per returned slot (0x1D89). INVENTORY_ guess sorts outside the ITEMDATABASE window; renamed to sort after GET_COMPONENT_ITEM [RDR2 same native: _INVENTORY_GET_INVENTORY_ITEM_COMPATIBLE_S"
 }
 ```

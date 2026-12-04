@@ -1,7 +1,7 @@
 ---
 ns: STREAMING
 aliases: ["_SET_WEATHER_SAMPLE_COORDS"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _SETUP_STREAMING_FOCUS
 
@@ -21,8 +21,6 @@ void _SETUP_STREAMING_FOCUS(Vector3 p0, int p1);
  "calls": 3,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "STREAMING::_SETUP_STREAMING_FOCUS",
- "estimate_confidence": "low",
- "estimate_evidence": "Appends (coords, int) to a fixed-size global array of 0x20-byte entries; shared.cs passes GET_FINAL_RENDERED_CAM_COORD() and points offset from it, always -1. Consumer not read."
+ "evidence": "Appends (coords,int) to a 6-entry queue in the streaming focus struct 14ab56f20 (_IS_FOCUS_SET reads it); 140885da0 flushes it into the focus list (1427600d0) and resets. shared.cs feeds the rendered cam coord, -1. _SET_WORLD_OBJECT_STATE < x < _SHIELD_*."
 }
 ```

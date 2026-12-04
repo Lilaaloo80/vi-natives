@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xED88418E78E0E0C3
-BOOL _SYNC_GET_DATA_LIST(int p0, int p1, Any* p2, Any p3);
+BOOL _SYNC_GET_DATA_LIST(Hash p0, int p1, Any* p2, Any* p3);
 ```
 
 ## Parameters
@@ -25,8 +25,6 @@ BOOL _SYNC_GET_DATA_LIST(int p0, int p1, Any* p2, Any p3);
  "calls": 3,
  "arg_cells": 4,
  "return_cells": 1,
- "estimate": "SCRIPT::_SYNC_GET_DATA_LIST",
- "estimate_confidence": "low",
- "estimate_evidence": "14447aff0 -> 142b247a0: hash-map lookup then binary search by key; writes an 8-byte value and a {ptr, count, stride 8} array view to the outs; returns found. Scripts zero both outs first. Placeholder family for order."
+ "evidence": "LOW: 14447aff0 -> 142b247a0: record by hash (1414d9d20, as _SYNC_GET_INFO_BY_HASH), binary search by key; writes an 8-byte value and a {ptr, count, stride 8} view; scripts zero both outs. Placeholder family noun kept"
 }
 ```

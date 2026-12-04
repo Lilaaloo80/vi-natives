@@ -22,8 +22,6 @@ BOOL _IS_ALERTED(Ped p0);
  "calls": 11,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "PED::_IS_ALERTED",
- "estimate_confidence": "low",
- "estimate_evidence": "ped ECS component (index 0x4c) byte +0x18 bit 5, the same function 143ea0360 as 0x1DBE; scripts test tagged barbers/guards and escapes from the law with it; 'alerted' is a guess (bit 4 is 0xAF04)"
+ "evidence": "LOW: law/witness ped component 0x4c (shared with _MAKE_PED_REPORT_CRIME, _GET_WITNESS_INFO_FOR_PED) +0x18 bit 5; same impl 143ea0360 as _IS_PED_ALERTED. Scripts make the ped report a crime only when false. Sits _INVENTORY_VALIDATE_ITEM_LIST<x<IS_AREA_OCCUPIED."
 }
 ```

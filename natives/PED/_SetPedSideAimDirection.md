@@ -21,8 +21,6 @@ void _SET_PED_SIDE_AIM_DIRECTION(Ped p0, int p1);
  "calls": 7,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "PED::_SET_PED_SIDE_AIM_DIRECTION",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_1444eda30: ped component FUN_144da6540 +0x1098 pointer, int +0x420 = value; antiquechase passes 22 for right and 20 for left, -1 to reset; noun a guess"
+ "evidence": "LOW: writes the int at ped comp 0x33 (+0x1098 record) +0x420; antiquechase passes 22 when the target is on the right, 20 on the left, with config flag 757; -1 resets. Consumer untraced; noun a guess. Window SET_PED_DESIRED_MOVE_BLEND_RATIO..SET_RADAR_ZOOM."
 }
 ```

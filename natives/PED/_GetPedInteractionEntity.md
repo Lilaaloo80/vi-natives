@@ -1,6 +1,6 @@
 ---
 ns: PED
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _GET_PED_INTERACTION_ENTITY
 
@@ -21,8 +21,6 @@ Entity _GET_PED_INTERACTION_ENTITY(Ped p0);
  "calls": 2,
  "arg_cells": 2,
  "return_cells": 2,
- "estimate": "PED::_GET_PED_INTERACTION_ENTITY",
- "estimate_confidence": "low",
- "estimate_evidence": "Ped: checks flag +0x15 & 0x40, finds task 0x44 in the ped's task tree and returns that task's entity (vfunc +0x4d8) as a handle. Scripts toggle SET_ENTITY_VISIBLE on the ped and then on the returned entity."
+ "evidence": "0x03C0BF10->0x03C2E150->0x14300a050: checks ped comp 0x144eda820 +0x15&0x40, finds task 0x44 in tree +0x660 (shared with _CAN_PED_ENTER_MOBILE_PHONE_STATE), returns vfunc +0x4d8 entity; photo mode toggles visibility. Not GET_PED_MOTION_FOCUS_ENTITY (144d9f7c0)."
 }
 ```

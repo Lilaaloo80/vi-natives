@@ -1,13 +1,13 @@
 ---
 ns: MISC
 aliases: ["_UNLOCK_POI_FOR_CHARACTER"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _TRY_REMOVE_LOCATION_STATUS
 
 ```c
 // 0x05A39E4AC2EB3F37
-BOOL _TRY_REMOVE_LOCATION_STATUS(int p0, int p1);
+BOOL _TRY_REMOVE_LOCATION_STATUS(Hash p0, Hash p1);
 ```
 
 ## Parameters
@@ -23,8 +23,6 @@ BOOL _TRY_REMOVE_LOCATION_STATUS(int p0, int p1);
  "calls": 19,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "MISC::_TRY_REMOVE_LOCATION_STATUS",
- "estimate_confidence": "low",
- "estimate_evidence": "Removes entries for the id from map 0x1498F8030 (all statuses when 0, else the (id,hash) key) - the map 0x3F78 inserts into - and notifies; scripts call it with 0 for locations they release at mission cleanup."
+ "evidence": "Erases entries of map 0x1498F8030 (which _TRY_ADD_LOCATION_STATUS fills): all of the location's when status is 0, else the hashed (id,status) key, then notifies; scripts pass 0 for locations released at cleanup."
 }
 ```

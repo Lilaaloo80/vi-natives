@@ -19,8 +19,6 @@ void _SET_MISSION_HUD_PHASE(int p0);
  "calls": 2,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "HUD::_SET_MISSION_HUD_PHASE",
- "estimate_confidence": "low",
- "estimate_evidence": "gated mission-HUD model setter on DAT_149e24de0 (only when +0x1bc==1 and +0x1b8==0), writes int +0x180; script mirror f_A0, set from a config int at init and on a stage-change event; meaning guessed"
+ "evidence": "LOW: gated mission HUD model setter, int +0x180; script mirror f_A0 set from config int at init and on stage-change event. Run order PAGE_INDEX<x<PRIMARY_COUNTDOWN_VISIBLE."
 }
 ```

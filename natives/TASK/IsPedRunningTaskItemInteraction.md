@@ -21,6 +21,7 @@ BOOL IS_PED_RUNNING_TASK_ITEM_INTERACTION(Ped p0, BOOL p1);
  "rva": "0x044C08D0",
  "calls": 121,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xEC7E480FF8BD0BED (IS_PED_RUNNING_TASK_ITEM_INTERACTION)"
 }
 ```

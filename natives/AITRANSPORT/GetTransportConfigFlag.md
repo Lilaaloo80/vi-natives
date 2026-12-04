@@ -41,6 +41,7 @@ print(('flag 77: vehicle %s, ped %s'):format(tostring(vehicleFlag), tostring(ped
  "rva": "0x04BF4F60",
  "calls": 42,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xF382C92CCC1CCDBC (GET_TRANSPORT_CONFIG_FLAG)"
 }
 ```

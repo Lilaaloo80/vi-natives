@@ -20,6 +20,7 @@ void GET_MODEL_DIMENSIONS(Hash p0, Vector3* p1, Vector3* p2);
  "rva": "0x03E867B0",
  "calls": 777,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xDCB8DDD5D054A7E7 (GET_MODEL_DIMENSIONS)"
 }
 ```

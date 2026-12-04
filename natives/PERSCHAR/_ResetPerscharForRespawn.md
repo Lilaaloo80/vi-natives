@@ -1,13 +1,13 @@
 ---
 ns: PERSCHAR
 aliases: ["_RESET_PERSCHAR_FOR_HASH"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _RESET_PERSCHAR_FOR_RESPAWN
 
 ```c
 // 0x0AAD7B58C8BA092A
-void _RESET_PERSCHAR_FOR_RESPAWN(int p0);
+void _RESET_PERSCHAR_FOR_RESPAWN(Hash p0);
 ```
 
 ## Parameters
@@ -20,8 +20,6 @@ void _RESET_PERSCHAR_FOR_RESPAWN(int p0);
  "calls": 5,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "PERSCHAR::_RESET_PERSCHAR_FOR_RESPAWN",
- "estimate_confidence": "low",
- "estimate_evidence": "(perschar key) -> 141110f60: if spawned (145168730) resets the instance (142857bc0), else resets the table record +0x158 (zeroes +0x18); scripts call it right after _RESET_PERSCHAR_SCHEDULE with the same value"
+ "evidence": "0x04BD5280->FUN_144be42f0 (FUN_141110f60, looped by _RESET_PERSCHAR_GROUP) resets live perschar instance or table record +0x158 (zeroes +0x18). Called right after _RESET_PERSCHAR_SCHEDULE (0x04BD53C0) in conveniencestoregator/drivethrumeltdown."
 }
 ```

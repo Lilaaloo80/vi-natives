@@ -20,8 +20,6 @@ void _SET_MISSION_HUD_ITEM_STRIKE_THROUGH(BOOL p0);
  "calls": 3,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "HUD::_SET_MISSION_HUD_ITEM_STRIKE_THROUGH",
- "estimate_confidence": "low",
- "estimate_evidence": "(bool) -> 1444cf400 -> 1423961d0 mission HUD model byte +0x189 (binding +0x20); scripts clear it beside 0xE7D9(0) in HUD teardown. Meaning guessed; name keeps order before _SET_MISSION_HUD_ITEM_TEXT_STRING."
+ "evidence": "LOW: gated mission HUD model byte +0x191 with notify; set from a generic field setter (case 9) and cleared with _SET_MISSION_HUD_ITEM_VISIBLE(0) in HUD teardown. Meaning guessed; sorts before _ITEM_SUBTITLE_STRING."
 }
 ```

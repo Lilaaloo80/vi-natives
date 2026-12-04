@@ -1,6 +1,6 @@
 ---
 ns: ITEMDATABASE
-confidence: rage.tools listing
+confidence: rage.tools hash-proven
 ---
 ## ITEMDATABASE_FILLOUT_ITEM_BY_NAME
 
@@ -22,6 +22,7 @@ BOOL ITEMDATABASE_FILLOUT_ITEM_BY_NAME(Hash p0, Any* p1, int p2);
  "rva": "0x03E8CE50",
  "calls": 40,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x2A610BEE7D341CC4 (ITEMDATABASE_FILLOUT_ITEM_BY_NAME)"
 }
 ```

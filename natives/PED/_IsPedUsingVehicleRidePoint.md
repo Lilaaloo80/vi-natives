@@ -1,7 +1,7 @@
 ---
 ns: PED
 aliases: ["_IS_PED_USING_VEHICLE"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _IS_PED_USING_VEHICLE_RIDE_POINT
 
@@ -23,8 +23,6 @@ BOOL _IS_PED_USING_VEHICLE_RIDE_POINT(Ped p0, BOOL p1);
  "calls": 14,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "PED::_IS_PED_USING_VEHICLE_RIDE_POINT",
- "estimate_confidence": "low",
- "estimate_evidence": "142146410: walks the ped's attach-parent chain (+0x9c, type 2 = vehicle; with bool, via scenario point) to a vehicle whose model has flag 144fc6490/64b0; scripts use it instead of seat != -1 when the ped has no vehicle"
+ "evidence": "0x04BF6570/0x02146410 (3/1): resolves ped + BOOL (not string, ruling out IS_PED_USING_SCENARIO); walks scenario/attach-parent chain to vehicle (+0x30==2) with platform model flag 0x144fc6490/64b0; compoundkoltworkvangarage.cs uses as fallback when not seated."
 }
 ```

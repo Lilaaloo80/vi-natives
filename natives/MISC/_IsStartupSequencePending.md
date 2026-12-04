@@ -18,8 +18,6 @@ BOOL _IS_STARTUP_SEQUENCE_PENDING();
  "calls": 4,
  "arg_cells": 0,
  "return_cells": 1,
- "estimate": "MISC::_IS_STARTUP_SEQUENCE_PENDING",
- "estimate_confidence": "low",
- "estimate_evidence": "Returns the byte 0x1498F84AA, set while a startup state machine waits in step 1 and cleared at step 2; scripts skip their work while it is true."
+ "evidence": "LOW: returns byte 0x1498F84AA; static writers show a 3-step state machine (0x1471275F8) setting it 1 while step 1 waits and 0 at step 2/reset; scripts bail out while true. Window IS_INTERIOR_ENTITY_SET_ACTIVE..SET_INTERIOR_ACTIVE; noun a guess"
 }
 ```

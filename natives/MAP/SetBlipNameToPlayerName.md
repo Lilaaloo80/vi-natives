@@ -19,6 +19,7 @@ void SET_BLIP_NAME_TO_PLAYER_NAME(Blip p0, int p1);
  "rva": "0x044C2970",
  "calls": 1,
  "arg_cells": 2,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x093DD5A31BC2B459 (SET_BLIP_NAME_TO_PLAYER_NAME)"
 }
 ```

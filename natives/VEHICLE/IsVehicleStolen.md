@@ -20,8 +20,6 @@ BOOL IS_VEHICLE_STOLEN(Vehicle p0);
  "rva": "0x04A8A8A0",
  "calls": 9,
  "arg_cells": 2,
- "return_cells": 1,
- "scripthook_vi_guess": "IS_VEHICLE_STOLEN",
- "scripthook_vi_confidence": "inferred-medium"
+ "return_cells": 1
 }
 ```

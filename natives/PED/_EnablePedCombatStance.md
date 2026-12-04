@@ -1,7 +1,7 @@
 ---
 ns: PED
 aliases: ["_ENABLE_PED_COMBAT_BEHAVIOUR_FLAG"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _ENABLE_PED_COMBAT_STANCE
 
@@ -21,8 +21,6 @@ void _ENABLE_PED_COMBAT_STANCE(Ped p0, BOOL p1);
  "calls": 202,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "PED::_ENABLE_PED_COMBAT_STANCE",
- "estimate_confidence": "low",
- "estimate_evidence": "Sets override bit 0x10 at +0x756 of ped component 0x47 and writes the bool into bit 0x10 of +0x758; set with combat attributes 28/61 before TASK_COMBAT_HATED_TARGETS, restored from the saved value."
+ "evidence": "(ped,bool): sets override bit 0x10 at comp 0x47 +0x756 and the bool in bit 0x10 of +0x758; _CLEAR_PED_COMBAT_STANCE clears the same override bit; scripts save/restore it with combat attributes 28/61; sorts after _DOES_PED_HAVE_COMBAT_STANCE"
 }
 ```

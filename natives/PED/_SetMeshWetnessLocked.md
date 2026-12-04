@@ -46,8 +46,6 @@ SetMeshWetnessLocked(ped, false)
  "calls": 12,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "PED::_SET_MESH_WETNESS_LOCKED",
- "estimate_confidence": "low",
- "estimate_evidence": "143e96040 resolves the ped and writes the bool to byte +0x3b9 of component slot 7 (140fe83b0); only ufoseeker calls it, on its companion ped for modes 1-3; meaning unread"
+ "evidence": "LOW: resolves ped, writes bool to byte +0x3b9 of its outfit/kit component (same accessor as 0xA222's +0x3ba); ufoseeker sets 1 on companion ped for modes 1-3 and on spawn, 0 otherwise. Wetness noun rests only on a shared-callee label."
 }
 ```

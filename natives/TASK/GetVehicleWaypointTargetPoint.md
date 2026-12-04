@@ -20,6 +20,7 @@ int GET_VEHICLE_WAYPOINT_TARGET_POINT(Vehicle p0);
  "rva": "0x04A873E0",
  "calls": 10,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x416B62AC8B9E5BBD (GET_VEHICLE_WAYPOINT_TARGET_POINT)"
 }
 ```

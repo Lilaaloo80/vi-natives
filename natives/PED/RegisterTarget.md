@@ -20,6 +20,7 @@ void REGISTER_TARGET(Ped p0, Ped p1, BOOL p2);
  "rva": "0x03CD5B20",
  "calls": 1545,
  "arg_cells": 5,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x2F25D9AEFA34FBA2 (REGISTER_TARGET)"
 }
 ```

@@ -15,6 +15,7 @@ void CLEAR_CONVERSATION_HISTORY();
  "rva": "0x04BF2900",
  "calls": 13,
  "arg_cells": 0,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x33D51F801CB16E4F (CLEAR_CONVERSATION_HISTORY)"
 }
 ```

@@ -19,6 +19,7 @@ void TASK_RELOAD_WEAPON(Ped p0, BOOL p1);
  "rva": "0x044C7F90",
  "calls": 2,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x62D2916F56B9CD2D (TASK_RELOAD_WEAPON)"
 }
 ```

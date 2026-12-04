@@ -19,6 +19,7 @@ void SET_FORCE_VEHICLE_ENGINE_DAMAGE_BY_BULLET(Vehicle p0, BOOL p1);
  "rva": "0x04A8F7F0",
  "calls": 17,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x7F8E2B131E1DCA6C (SET_FORCE_VEHICLE_ENGINE_DAMAGE_BY_BULLET)"
 }
 ```

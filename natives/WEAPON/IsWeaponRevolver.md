@@ -20,6 +20,7 @@ BOOL IS_WEAPON_REVOLVER(Hash p0);
  "rva": "0x04A8B610",
  "calls": 11,
  "arg_cells": 1,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xC212F1D05A8232BB (IS_WEAPON_REVOLVER)"
 }
 ```

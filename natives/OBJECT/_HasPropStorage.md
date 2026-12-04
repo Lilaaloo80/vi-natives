@@ -1,6 +1,6 @@
 ---
 ns: OBJECT
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _HAS_PROP_STORAGE
 
@@ -21,8 +21,6 @@ BOOL _HAS_PROP_STORAGE(Entity p0);
  "calls": 24,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "OBJECT::_HAS_PROP_STORAGE",
- "estimate_confidence": "low",
- "estimate_evidence": "Entity -> per-type component lookup (140d23460) != 0; scripts call it on tagged props/vehicles before 0x4CE7 (array of the component's entities) and 0xFEF0 (component occupied)."
+ "evidence": "0x04C13FB0->0x144c1eb10 checks entity component slot 0x14abbf41b != 0 (shared with _GET_STORED_ENTITIES_OF_ENTITY & _IS_PROP_STORAGE_BUSY); 24 calls (addictrecoverycenter.cs:123 on tagged props/vehicles); NOT HAS_PICKUP_BEEN_COLLECTED; fits window."
 }
 ```

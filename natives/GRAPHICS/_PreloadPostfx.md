@@ -20,6 +20,6 @@ void _PRELOAD_POSTFX(Hash p0);
  "calls": 35,
  "arg_cells": 1,
  "return_cells": 0,
- "evidence": "(postfx hash) -> 145b13c40 = 141d4bd50(hash, 0x14), same 0x14 slot as _PLAY_POSTFX and _RELEASE_POSTFX; programs match DF7A (shared, gamemodes, dronerace, hightechfishing); RDR2 ANIMPOSTFX_PRELOAD_POSTFX operation; sorts after A501, before PROCESS_ENTITY_ATTACHMENTS"
+ "evidence": "(postfx hash) -> 145b13c40 = 141d4bd50(hash, 0x14), same 0x14 slot as _PLAY_POSTFX and _RELEASE_POSTFX; programs match DF7A (shared, gamemodes, dronerace, hightechfishing); RDR2 ANIMPOSTFX_PRELOAD_POSTFX operation; sorts after A501, before PROCESS_ENTITY_ATTACHMENTS [RDR2 same native: _ANIMPOSTFX_PRELOAD_POSTFX_BY_STAC"
 }
 ```

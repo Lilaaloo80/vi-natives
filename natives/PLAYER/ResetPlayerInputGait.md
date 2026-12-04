@@ -18,6 +18,7 @@ void RESET_PLAYER_INPUT_GAIT(int p0);
  "rva": "0x04505C00",
  "calls": 7,
  "arg_cells": 1,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x61A2EECAB274829B (RESET_PLAYER_INPUT_GAIT)"
 }
 ```

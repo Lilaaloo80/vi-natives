@@ -1,7 +1,7 @@
 ---
 ns: ENTITY
 aliases: ["_SET_PROP_CAN_BE_CARRIED"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _SET_PORTABLE_ENTITY_CARRY_ENABLED
 
@@ -21,8 +21,6 @@ void _SET_PORTABLE_ENTITY_CARRY_ENABLED(Entity p0, BOOL p1);
  "calls": 1,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "ENTITY::_SET_PORTABLE_ENTITY_CARRY_ENABLED",
- "estimate_confidence": "low",
- "estimate_evidence": "component id 0x2f (140adfbd0, carriable family) flags +0x10 bit 5, notifies its listener with 5 on change; set to 1 together with 4A65/CA83/0AFE on a carried prop"
+ "evidence": "0x03C15B90->143c24650 looks up comp 0x2f (140adfbd0) without creating, sets bit 5 of +0x10 and notifies listener(comp+0x18,5); overpassidiots.cs sets 1 beside 0x4A65/0xCA83/0x0AFE and _SET_ENTITY_CARRYING_FLAG; not SET_PICK_UP_BY_CARGOBOB_DISABLED."
 }
 ```

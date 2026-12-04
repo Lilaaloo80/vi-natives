@@ -34,6 +34,7 @@ print(('Game time is %02d:%02d'):format(hours, minutes))
  "rva": "0x03CD0E60",
  "calls": 337,
  "arg_cells": 0,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x4E162231B823DBBF (GET_CLOCK_MINUTES)"
 }
 ```

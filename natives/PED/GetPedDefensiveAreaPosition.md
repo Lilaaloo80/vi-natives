@@ -21,6 +21,7 @@ Vector3 GET_PED_DEFENSIVE_AREA_POSITION(Ped p0, BOOL p1);
  "rva": "0x03CDA120",
  "calls": 88,
  "arg_cells": 3,
- "return_cells": 2
+ "return_cells": 2,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x3C06B8786DD94CD1 (GET_PED_DEFENSIVE_AREA_POSITION)"
 }
 ```

@@ -20,6 +20,7 @@ int GET_WANTED_SCORE(Ped p0);
  "rva": "0x03E88620",
  "calls": 56,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xDD5FD601481F648B (GET_WANTED_SCORE)"
 }
 ```

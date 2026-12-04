@@ -20,6 +20,7 @@ Hash GET_PED_TIME_OF_DEATH(Ped p0);
  "rva": "0x04BCD9C0",
  "calls": 6,
  "arg_cells": 2,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x1E98817B311AE98A (GET_PED_TIME_OF_DEATH)"
 }
 ```

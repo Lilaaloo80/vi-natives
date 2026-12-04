@@ -1,13 +1,13 @@
 ---
 ns: MAP
 aliases: ["_CLEAR_BLIPS_FOR_REGION"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _SET_REGION_BLIP_DISABLED
 
 ```c
 // 0x5B5F6F49EEC1A08B
-void _SET_REGION_BLIP_DISABLED(Hash p0);
+void _SET_REGION_BLIP_DISABLED(int p0);
 ```
 
 ## Parameters
@@ -20,8 +20,6 @@ void _SET_REGION_BLIP_DISABLED(Hash p0);
  "calls": 34,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "MAP::_SET_REGION_BLIP_DISABLED",
- "estimate_confidence": "low",
- "estimate_evidence": "swiss-table lookup by int id in the manager shared with MAP_ENABLE_REGION_BLIP (+0xa8 count, +0xb0 slots); scripts pass ids like 97400 then call their own clean-up with the same id"
+ "evidence": "Erases the id from the region-blip map (+0xa8/+0xb0) that MAP_ENABLE_REGION_BLIP fills; B63FE7D7 adds ids via MAP_ENABLE_REGION_BLIP(id,color_objective) and removes each with this. Verb fixed by window SET_ENTITIES_IN_AREA_RESET..STOP_*"
 }
 ```

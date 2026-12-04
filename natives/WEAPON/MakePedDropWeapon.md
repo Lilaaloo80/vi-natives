@@ -24,6 +24,7 @@ Entity MAKE_PED_DROP_WEAPON(Ped p0, BOOL p1, int p2, BOOL p3, BOOL p4);
  "rva": "0x04A8BCE0",
  "calls": 65,
  "arg_cells": 6,
- "return_cells": 2
+ "return_cells": 2,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xCEF4C65DE502D367 (MAKE_PED_DROP_WEAPON)"
 }
 ```

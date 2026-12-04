@@ -20,8 +20,6 @@ void _SUPPRESS_LAW_REACTIONS_TO_PED(Ped p0, BOOL p1);
  "calls": 69,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "LAW::_SUPPRESS_LAW_REACTIONS_TO_PED",
- "estimate_confidence": "low",
- "estimate_evidence": "Resolves the ped, gets its law component (shared with CLEAR_CRIME_RECORD_FOR_PED path) and sets/clears bit 22 of +0x10; scripts toggle it with STOP_PED_SPEAKING, DISABLE_PED_PAIN_AUDIO and 0x6966 on scripted peds."
+ "evidence": "LOW: sets bit 22 of ped law component +0x10; one of the bit 22-25 _SUPPRESS_*_FOR_PED group (23 detection, 24 0x6966, 25 witnesses), called before 0x6966 with the same toggle. Sorts _SUPPRESS_LAW_DETECTION_FOR_PED < x < 0x6966."
 }
 ```

@@ -1,6 +1,6 @@
 ---
 ns: PLAYER
-confidence: rage.tools estimate low
+confidence: rage.tools iter1-medium
 ---
 ## _HOLD_INTERACTION_CLEAR
 
@@ -19,8 +19,6 @@ void _HOLD_INTERACTION_CLEAR(int p0);
  "calls": 98,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "PLAYER::_HOLD_INTERACTION_CLEAR",
- "estimate_confidence": "low",
- "estimate_evidence": "(interaction) -> clears bit 2 (&0xFB) of +0x8C of the interaction (class 0xD5CBB7E8); counterpart of 0x5CFF right after, which sets it; called before func_030D64 on slot 2/3/12. Meaning of bit 2 unknown."
+ "evidence": "0x045027F0->FUN_145e53e30: FUN_1409e4c30 resolves class 0xD5CBB7E8 interaction and clears bit 2 (&0xFB) of +0x8C; counterpart of 0x5CFF2D77BF7C43F5 (sets bit 2); 98 calls (e.g. 0xE42C3B22 after _GET_HAS_INTERACTION_BEEN_COMPLETED). Not jump suppression."
 }
 ```

@@ -21,8 +21,6 @@ void _SET_SCRIPTED_VEHICLE_CHASE_PARAMS(Vehicle p0, int p1, float p2);
  "calls": 1,
  "arg_cells": 4,
  "return_cells": 0,
- "estimate": "TASK::_SET_SCRIPTED_VEHICLE_CHASE_PARAMS",
- "estimate_confidence": "low",
- "estimate_evidence": "FUN_1444ed8d0: finds vehicle task 0x1f1 and stores int and float; one call passes 2500 and 30.0 right after SET_TASK_VEHICLE_CHASE_IDEAL_PURSUIT_DISTANCE"
+ "evidence": "LOW: vehicle's task 0x1f1 (the chase task _SET_PED_VEHICLE_CHASE_IDEAL_PURSUIT_DISTANCE writes) gets flag 0x2000, int +0x920 (if !=0) and float +0x924 (if >0). Called (veh,2500,30.0) beside chase/racing setters."
 }
 ```

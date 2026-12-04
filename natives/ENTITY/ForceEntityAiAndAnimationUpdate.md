@@ -19,6 +19,7 @@ void FORCE_ENTITY_AI_AND_ANIMATION_UPDATE(Entity p0, BOOL p1);
  "rva": "0x03C08850",
  "calls": 9,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x4C9E96473D4F1A88 (FORCE_ENTITY_AI_AND_ANIMATION_UPDATE)"
 }
 ```

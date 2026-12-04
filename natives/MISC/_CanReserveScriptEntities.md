@@ -21,8 +21,6 @@ BOOL _CAN_RESERVE_SCRIPT_ENTITIES(int p0);
  "calls": 1,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "MISC::_CAN_RESERVE_SCRIPT_ENTITIES",
- "estimate_confidence": "low",
- "estimate_evidence": "(int count) -> bool: FUN_141642a70 returns count + DAT_14a922f10->+0x64 + DAT_14a4aca50 < 101, a capacity check against a limit of 100; worldevents calls it with an item count before allocating that many entries; pool identity guessed"
+ "evidence": "LOW: count + pending async-create map count ([0x14a922f10]+0x64, also used by _CREATE_VEHICLE_FROM_SETUP_ASYNC) + counter 0x14a4aca50 < 101; worldevents calls it before allocating count entries. Twin of 0x1F6B (+1 form). Sorts CanPlayer..<x<Cancel.."
 }
 ```

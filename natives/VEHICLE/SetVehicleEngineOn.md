@@ -21,6 +21,7 @@ void SET_VEHICLE_ENGINE_ON(Vehicle p0, BOOL p1, BOOL p2, BOOL p3);
  "rva": "0x04A93160",
  "calls": 1474,
  "arg_cells": 5,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0xB64CFA14CB9A2E78 (SET_VEHICLE_ENGINE_ON)"
 }
 ```

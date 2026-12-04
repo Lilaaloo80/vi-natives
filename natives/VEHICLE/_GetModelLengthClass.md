@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xE3E90628DBA65261
-BOOL _GET_MODEL_LENGTH_CLASS(Any p0);
+int _GET_MODEL_LENGTH_CLASS(Hash p0);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ BOOL _GET_MODEL_LENGTH_CLASS(Any p0);
  "calls": 1,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "VEHICLE::_GET_MODEL_LENGTH_CLASS",
- "estimate_confidence": "low",
- "estimate_evidence": "(model)->0..3: model info lookup 1400bf810, only for model type 5 (vehicle) with vehicle type +0x1dc == 9, bbox max.z-min.z against two float thresholds gives 3/2/1; native.cs wraps it beside 0D47/16B2/CB82"
+ "evidence": "LOW: model info 1400bf810; only vehicle models of vehicle type 9: bbox max.y-min.y (+0x44/+0x34) against two estate thresholds 147bd5b40/44 gives 3/2/1, else 0. native.cs wraps it beside _IS_LARGE_VEHICLE_MODEL_PRIMARY"
 }
 ```

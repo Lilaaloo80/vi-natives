@@ -38,8 +38,6 @@ print(('wetness level: %.2f'):format(GetPedWetnessLevel(ped)))
  "calls": 10,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "PED::_SET_OUTFIT_WETNESS_LEVEL",
- "estimate_confidence": "low",
- "estimate_evidence": "(ped,float): FUN_144be2720 stores the float at +0x3a8 of the sweat/wetness component (shared with _CLEAR_PED_SWEAT, CLEAR_PED_WETNESS, PERSCHAR dirt natives); scripts set 0 or 0.2 beside 0x93CA in grooming sequences."
+ "evidence": "LOW: writes the float to +0x3a8 of the wetness comp (+0x3a4 is _SET_PED_WETNESS_FADE_TARGET); motel scripts zero it beside _SET_OUTFIT_DIRT_LEVEL and _SET_PED_WETNESS_FADE_TARGET. Sorts _SET_OUTFIT_DIRT_LEVEL < x < _SET_PED_ACCEPTS_*."
 }
 ```

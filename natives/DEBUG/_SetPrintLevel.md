@@ -20,8 +20,6 @@ void _SET_PRINT_LEVEL(int level);
  "calls": 0,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "DEBUG::_SET_PRINT_LEVEL",
- "estimate_confidence": "low",
- "estimate_evidence": "Stores the int into a field (+0x28) of the debug print stream object 0x147450d20; follows PRINTSTRING; exact meaning of the field unknown"
+ "evidence": "LOW: (int) 143ce98f0 stores it at 0x147450d48 (+0x28 of the debug print stream 0x147450d20 the PRINT* natives write); reader of the field not traced; follows _PRINTSTRING, subblock boundary."
 }
 ```

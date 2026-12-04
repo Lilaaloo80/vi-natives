@@ -1,6 +1,6 @@
 ---
 ns: PERSCHAR
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _PERSCHAR_FREEZE_SCHEDULE
 
@@ -19,8 +19,6 @@ void _PERSCHAR_FREEZE_SCHEDULE(Entity p0);
  "calls": 44,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "PERSCHAR::_PERSCHAR_FREEZE_SCHEDULE",
- "estimate_confidence": "low",
- "estimate_evidence": "perschar index via resolver 140445600; rec+0x28: if +0x48->+0x18 set, +0x41=1 and +0x44=+0x10 (snapshot); 0x2C60 clears +0x41; scripts call it on _TAG_GET_PERSCHAR_INDEX when taking a perschar over"
+ "evidence": "Perschar record +0x28 (whose +0x48 is the schedule _GET_PERSCHAR_SCHEDULE reads): if a schedule is set, +0x41 = 1 and +0x44 = +0x10 snapshot; 0x2C60 clears +0x41. Scripts pass _QUERY_PERSCHAR_INDEX_FROM_HASH. Sorts before its UNFREEZE twin."
 }
 ```

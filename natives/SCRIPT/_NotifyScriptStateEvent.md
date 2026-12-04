@@ -16,8 +16,6 @@ void _NOTIFY_SCRIPT_STATE_EVENT();
  "calls": 1,
  "arg_cells": 0,
  "return_cells": 0,
- "estimate": "SCRIPT::_NOTIFY_SCRIPT_STATE_EVENT",
- "estimate_confidence": "low",
- "estimate_evidence": "If object 14aad4500 exists with state +0x20 == 1, queues event 0x4b2 (state 1) on it, the same event list SET_STREAMING/SET_NO_LOADING_SCREEN use; one call at the end of a gamemodes flow; meaning unknown"
+ "evidence": "LOW: if manager 0x14aad4500 is ready (+0x20==1) sets its request 0x4b2 to 1 (id/value list SET_STREAMING, SET_NO_LOADING_SCREEN and 0xC314's 0x4b1 use) and flags it dirty; one call at the end of a gamemodes flow. Subblock start."
 }
 ```

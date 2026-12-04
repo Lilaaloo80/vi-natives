@@ -21,6 +21,7 @@ BOOL CAN_START_ITEM_INTERACTION(Ped p0, Any* p1);
  "rva": "0x044BCD60",
  "calls": 6,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x2D19BC4DF626CBE7 (CAN_START_ITEM_INTERACTION)"
 }
 ```

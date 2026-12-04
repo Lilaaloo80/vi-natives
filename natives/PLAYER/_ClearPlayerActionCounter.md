@@ -17,8 +17,6 @@ void _CLEAR_PLAYER_ACTION_COUNTER();
  "calls": 2,
  "arg_cells": 0,
  "return_cells": 0,
- "estimate": "PLAYER::_CLEAR_PLAYER_ACTION_COUNTER",
- "estimate_confidence": "low",
- "estimate_evidence": "(): finds active player action named 0x047008ED in library +0xB0 (SharedBy22) and zeroes its u16 +0x981; gamemodes picks it or 0xFCD4 on a flag; field meaning guessed"
+ "evidence": "LOW: finds component 0x047008ED in action library 0x14a9b3e18 and zeroes the u16 at +0x981 (maybe two byte flags). Called on cleanup after resetting 8 wheel items; _CLEAR_PLAYER_ACTION_FLAGS (0xFCD4) is used instead for the other two components."
 }
 ```

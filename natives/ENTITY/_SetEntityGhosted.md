@@ -20,8 +20,6 @@ void _SET_ENTITY_GHOSTED(Entity p0, BOOL p1);
  "calls": 219,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "ENTITY::_SET_ENTITY_GHOSTED",
- "estimate_confidence": "low",
- "estimate_evidence": "(entity, BOOL): sets/clears bit 0x100000 of entity +0x34; 208 sites set it on mission props, vehicles and peds and clear it on a persistent ped. Window holds SET_ENTITY_GHOSTED_FOR_GHOST_PLAYERS, unconfirmed."
+ "evidence": "LOW: any entity +0x34 bit 0x100000 set/clear (same word door-state packing reads). 219 calls on key mission peds, vehicles, props, player ped; swapped old->new entity. GAMEPLAY_CRITICAL also fits; window _SET_ENTITY_FULLY_LOOTED..HAS_GRAVITY."
 }
 ```

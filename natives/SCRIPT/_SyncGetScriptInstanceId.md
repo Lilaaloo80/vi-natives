@@ -22,8 +22,6 @@ BOOL _SYNC_GET_SCRIPT_INSTANCE_ID(Any* p0);
  "calls": 1,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "SCRIPT::_SYNC_GET_SCRIPT_INSTANCE_ID",
- "estimate_confidence": "low",
- "estimate_evidence": "14447af80: resolves the current script context (144f61e80/144f61f30) and returns +0x2e8 when +0x2e0 == 0. Callers combine the value with GET_HASH_OF_THIS_SCRIPT_NAME into an identity hash, zeroing it on false."
+ "evidence": "LOW: current script thread context (144f61e80/144f61f30): out = +0x2e8 when +0x2e0 == 0, returns that test. Callers hash it with GET_HASH_OF_THIS_SCRIPT_NAME and the type handle into an identity, zeroing on false"
 }
 ```

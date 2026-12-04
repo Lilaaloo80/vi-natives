@@ -1,7 +1,7 @@
 ---
 ns: STREAMING
 aliases: ["_CLEAR_HANDOFF_FLAG_D"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _CLEAR_HALT_PAN
 
@@ -17,8 +17,6 @@ void _CLEAR_HALT_PAN();
  "calls": 6,
  "arg_cells": 0,
  "return_cells": 0,
- "estimate": "STREAMING::_CLEAR_HALT_PAN",
- "estimate_confidence": "low",
- "estimate_evidence": "if a switch is in progress and the long-switch manager is active clears bit 0x20 of halt flags 1476d4a90; called when IS_PLAYER_SWITCH_IN_PROGRESS and GET_PLAYER_SWITCH_TYPE()==1 (long)"
+ "evidence": "Long switch active: clears flag 0x20 of 1476d4a90, mapped from script flag 4 (PAUSE_BEFORE_PAN) and blocking entry to pan states 9/10 (V ALLOW_PLAYER_SWITCH_PAN); called when GET_PLAYER_SWITCH_TYPE()==1 and before _CLEAR_HALT_DESCENT"
 }
 ```

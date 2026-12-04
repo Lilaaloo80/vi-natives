@@ -21,6 +21,7 @@ int GET_PED_BONE_INDEX(Ped p0, int p1);
  "rva": "0x04BCBFF0",
  "calls": 266,
  "arg_cells": 3,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x3F428D08BE5AAE31 (GET_PED_BONE_INDEX)"
 }
 ```

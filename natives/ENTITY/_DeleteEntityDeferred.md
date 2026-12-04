@@ -20,6 +20,6 @@ void _DELETE_ENTITY_DEFERRED(Entity p0);
  "calls": 0,
  "arg_cells": 2,
  "return_cells": 0,
- "evidence": "Resolves entity ref, checks calling script like DELETE_ENTITY, then deletes per entity type (+0x30: 2 queued into a ring buffer, 3/4 freed directly); DELETE_ENTITY uses a different generic path; sits just before DELETE_ENTITY | blind second reading: _DELETE_DEFERRED_ENTITY"
+ "evidence": "Resolves entity ref, checks calling script like DELETE_ENTITY, then deletes per entity type (+0x30: 2 queued into a ring buffer, 3/4 freed directly); DELETE_ENTITY uses a different generic path; sits just before DELETE_ENTITY | blind second reading: _DELETE_DEFERRED_ENTITY [RDR2 same native: _DELETE_ENTITY_2] [RDR2 sam"
 }
 ```

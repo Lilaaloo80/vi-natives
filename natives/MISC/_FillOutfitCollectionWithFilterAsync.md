@@ -50,8 +50,6 @@ The task that the script awaits. Its result is -1 when the fill failed.
  "calls": 7,
  "arg_cells": 6,
  "return_cells": 1,
- "estimate": "MISC::_FILL_OUTFIT_COLLECTION_WITH_FILTER_ASYNC",
- "estimate_confidence": "low",
- "estimate_evidence": "(collection from _REQUEST_OUTFIT_COLLECTION, item hash array, one filter array, bool, token, task type) -> awaited Task; sibling of 28C0 with one filter array; heist/finale scripts then _ADD_INVENTORY_ITEM_TO_PED and release the collections."
+ "evidence": "LOW: same core as 0x28C0 with one CharacterAppearanceHandle[] array; (collection from _REQUEST_OUTFIT_COLLECTION, handles, appearances, bool, token, type) -> Task; finale scripts then _ADD_INVENTORY_ITEM_TO_PED and release."
 }
 ```

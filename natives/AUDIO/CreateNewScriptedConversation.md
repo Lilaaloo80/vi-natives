@@ -1,6 +1,6 @@
 ---
 ns: AUDIO
-confidence: rage.tools listing
+confidence: rage.tools hash-proven
 ---
 ## CREATE_NEW_SCRIPTED_CONVERSATION
 
@@ -20,6 +20,7 @@ BOOL CREATE_NEW_SCRIPTED_CONVERSATION(int p0);
  "rva": "0x04BF3360",
  "calls": 307,
  "arg_cells": 1,
- "return_cells": 1
+ "return_cells": 1,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0xD2C91A0B572AAE56 (CREATE_NEW_SCRIPTED_CONVERSATION)"
 }
 ```

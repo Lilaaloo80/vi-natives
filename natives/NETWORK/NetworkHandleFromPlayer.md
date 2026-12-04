@@ -19,6 +19,7 @@ void NETWORK_HANDLE_FROM_PLAYER(Any p0, Any* p1);
  "rva": "0x04C14DB0",
  "calls": 12,
  "arg_cells": 2,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x388EB2B86C73B6B3 (NETWORK_HANDLE_FROM_PLAYER)"
 }
 ```

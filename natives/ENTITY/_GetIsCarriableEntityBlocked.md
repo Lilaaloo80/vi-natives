@@ -23,8 +23,6 @@ BOOL _GET_IS_CARRIABLE_ENTITY_BLOCKED(Entity p0, BOOL p1);
  "calls": 6,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "ENTITY::_GET_IS_CARRIABLE_ENTITY_BLOCKED",
- "estimate_confidence": "low",
- "estimate_evidence": "Dynamic entity -> component (1450da490) flags +0x10: true if bit 22 set, or bit 23 when the bool is set. Scripts pass 0 beside GET_CARRIABLE_ENTITY_STATE/_GET_CARRIABLE_ENTITY_CARRY_TYPE and treat the entity as carriable only when it returns false."
+ "evidence": "LOW: carriable comp 0x21 flags +0x10: bit 22, or bit 23 when the BOOL is set. gamemodes treats the entity as carriable only when false, beside GET_CARRIABLE_ENTITY_STATE/_CARRY_TYPE; sorts _GET_IS_BIRD..._GET_IS_CARRYING_ENTITY."
 }
 ```

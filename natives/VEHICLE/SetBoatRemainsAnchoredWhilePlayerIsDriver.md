@@ -20,6 +20,7 @@ void SET_BOAT_REMAINS_ANCHORED_WHILE_PLAYER_IS_DRIVER(Vehicle p0, BOOL p1, BOOL 
  "rva": "0x04A8E7A0",
  "calls": 33,
  "arg_cells": 4,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted rdr3 hash 0x286771F3059A37A7 (SET_BOAT_REMAINS_ANCHORED_WHILE_PLAYER_IS_DRIVER)"
 }
 ```

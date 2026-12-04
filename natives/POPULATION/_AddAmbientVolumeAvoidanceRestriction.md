@@ -27,6 +27,6 @@ void _ADD_AMBIENT_VOLUME_AVOIDANCE_RESTRICTION(Volume p0, Hash p1, int p2, Hash 
  "calls": 136,
  "arg_cells": 8,
  "return_cells": 0,
- "evidence": "shares 7 engine paths only with ADD_AMBIENT_SPAWN_RESTRICTION; creates a restriction over a volume with population mask 0x1FFFFE00, type 4; scripts call it beside _CLEAR_VOLUME_AREA; old AVOIDANCE name sorts before SPAWN, but it sits after"
+ "evidence": "shares 7 engine paths only with ADD_AMBIENT_SPAWN_RESTRICTION; creates a restriction over a volume with population mask 0x1FFFFE00, type 4; scripts call it beside _CLEAR_VOLUME_AREA; old AVOIDANCE name sorts before SPAWN, but it sits after [RDR2 same native: _ADD_AMBIENT_AVOIDANCE_RESTRICTION] [RDR2 same native: _ADD_A"
 }
 ```

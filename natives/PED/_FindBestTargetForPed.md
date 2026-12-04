@@ -1,7 +1,7 @@
 ---
 ns: PED
 aliases: ["_FIND_CLOSEST_ENTITY_FOR_PED"]
-confidence: rage.tools estimate low
+confidence: rage.tools iter2-medium
 ---
 ## _FIND_BEST_TARGET_FOR_PED
 
@@ -23,8 +23,6 @@ Entity _FIND_BEST_TARGET_FOR_PED(Ped p0, BOOL p1);
  "calls": 1,
  "arg_cells": 3,
  "return_cells": 2,
- "estimate": "PED::_FIND_BEST_TARGET_FOR_PED",
- "estimate_confidence": "low",
- "estimate_evidence": "Either reads the ped's list at component +0x10A0 or scans nearby entities and returns the best one as a 2-cell handle; script calls it on PLAYER_PED_ID and checks IS_ENTITY_OCCLUDED on the result."
+ "evidence": "Player branch reads targeting list (ped comp +0x10a0, 0xc0 entries); else gathers in-range entities (14096ac80) and takes first of 5 rated 1 by the target evaluator (14096adb0 returns 4/0xc0 out-of-range codes). Bool keeps type-2 (vehicle) only."
 }
 ```

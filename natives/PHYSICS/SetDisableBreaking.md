@@ -19,6 +19,7 @@ void SET_DISABLE_BREAKING(Object p0, BOOL p1);
  "rva": "0x0450B820",
  "calls": 88,
  "arg_cells": 3,
- "return_cells": 0
+ "return_cells": 0,
+ "evidence": "hash identity: GTA VI hash = swapped+inverted gta5 hash 0x5CEC1A84620E7D5B (SET_DISABLE_BREAKING)"
 }
 ```

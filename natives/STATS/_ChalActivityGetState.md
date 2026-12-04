@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x2C61FA994B5D7377
-BOOL _CHAL_ACTIVITY_GET_STATE(int p0);
+int _CHAL_ACTIVITY_GET_STATE(Hash p0);
 ```
 
 ## Parameters
@@ -22,8 +22,6 @@ BOOL _CHAL_ACTIVITY_GET_STATE(int p0);
  "calls": 5,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "STATS::_CHAL_ACTIVITY_GET_STATE",
- "estimate_confidence": "low",
- "estimate_evidence": "143ceab40 -> 14292e740 on manager 0x1499aa6b8 (shared with _CHAL_ADD_GOAL_PROGRESS_FLOAT) looks the hash up and returns a 0..5 state; scripts test > 1 and Hash(specialedition) < 5."
+ "evidence": "LOW: Hash -> byte state 0..5 via 14292e740 on manager 0x1499aa6b8 (also read by _SC_INBOX_CAN_CLAIM_REWARD). gamemodes tests >1 and Hash(specialedition) <5. Sorts _CAMERA_SET_SCRIPT_CONTROLLED_VIEW < x < CHAL_ADD_GOAL_PROGRESS_FLOAT_BY_SCORE_ID."
 }
 ```
