@@ -1,25 +1,53 @@
 ---
 ns: LAW
 aliases: ["_GET_RECOGNITION_OF_KIT_BY_LAW"]
-confidence: rage.tools exe-ghidra-medium
+confidence: verified-medium
 ---
 ## _GET_RECOGNITION_VALUE_FOR_PED_KIT
 
 ```c
 // 0xC89881405AB31556
-float _GET_RECOGNITION_VALUE_FOR_PED_KIT(Ped p0, int kit, int lawFaction, BOOL incidentActive, BOOL p4, BOOL p5, BOOL p6);
+float _GET_RECOGNITION_VALUE_FOR_PED_KIT(Ped ped, int kit, int lawFaction, BOOL incidentActive, BOOL p4, BOOL p5, BOOL p6);
 ```
 
+Returns how well a law faction recognises a ped by one clothing kit, as a value from 0 to 1; 0 when the faction has no record of that kit on that ped.
+
+### Arguments
+
+`kit` is a kit hash (a clothing item such as the tank top `0x18CD978D`); a kit the game does not know gives 0. `lawFaction` is a faction hash such as `joaat('law')`; 0 uses the faction of the ped's current law jurisdiction. Game scripts pass `IS_LAW_INCIDENT_ACTIVE(ped, 0, 0)` as `incidentActive`: when true the faction's own incident record is also considered. `p4` is ignored.
+
+### Result
+
+The value is the highest score found over the faction's knowledge records of the ped (the incident record when `incidentActive`, the records held by the ped itself and a linked record). The records only exist once the law has witnessed the ped in a crime, so a player the law knows nothing about gets 0.0 for every kit, worn or not.
+
+Scripts use it as a test: a value above 0 means the faction has noted that kit on the ped. One script loops over the kits an outfit expands to (`IncludedKit[]`) and returns true as soon as any of them is above 0.
+
+### Flags
+
+`p5` and `p6` are passed on to the record lookup, as in `_GET_RECOGNITION_STATE_FOR_PED_WITH_OUTFIT_BY_LAW`; scripts pass `(0, 1)`.
+
 ## Parameters
-* **p0**:
-* **kit**:
-* **lawFaction**:
-* **incidentActive**:
-* **p4**:
-* **p5**:
-* **p6**:
+* **ped**: The ped whose kit is checked, usually the player.
+* **kit**: Hash of the clothing kit to look up.
+* **lawFaction**: Hash of the law faction doing the recognising, for example joaat('law'); 0 for the faction of the ped's current jurisdiction.
+* **incidentActive**: Whether a law incident is active for the ped, from IS_LAW_INCIDENT_ACTIVE; when true the faction's incident record is considered too.
+* **p4**: Not used.
+* **p5**: Option forwarded to the record lookup.
+* **p6**: Option forwarded to the record lookup.
 
 ## Return value
+A value from 0.0 to 1.0: how strongly the faction recognises the ped by this kit; 0.0 when it has no record.
+
+## Examples
+Read how well the law knows the player's tank top
+
+```lua
+local ped = PlayerPedId()
+local tankTop = 0x18CD978D
+local incident = IsLawIncidentActive(ped, 0, 0)
+local value = GetRecognitionValueForPedKit(ped, tankTop, 0, incident, true, false, true)
+print(('The law knows this kit at %.2f'):format(value))
+```
 
 ## Research
 ```json
