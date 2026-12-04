@@ -36,7 +36,7 @@ Release a collection and check that its handle is dead
 ```lua
 local collection = RequestOutfitCollection()
 InsertOutfitCollectionItem(collection, 0xDC09F658 | (joaat('base') << 32))
-local out = NativeBuffer(8)
+local out = NativeBuffer(32)
 local before = GetElementsOfOutfit(collection, out, 0)
 ReleaseOutfitCollection(collection)
 local after = GetElementsOfOutfit(collection, out, 0)
