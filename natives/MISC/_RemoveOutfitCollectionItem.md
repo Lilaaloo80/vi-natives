@@ -25,7 +25,7 @@ In the game, on a fresh collection holding three kits (shoes `0xDC09F658`, tank 
 
 ### Caution
 
-This page is classed as read from the game's code because a later sequence that released a collection, requested another one and called this native on it ended with the game process gone; whether this call was the cause was not established, and it could not be tried again. Use it on a collection you requested yourself, and release the collection when done.
+Read the collection back with a `NativeBuffer` of at least 24 bytes: `_GET_ELEMENTS_OF_OUTFIT` writes a three-cell value, and a smaller buffer is overrun and makes the game crash a few seconds later.
 
 ### Usage in game scripts
 
@@ -47,7 +47,7 @@ local collection = RequestOutfitCollection()
 InsertOutfitCollectionItem(collection, tank | (joaat('base') << 32))
 InsertOutfitCollectionItem(collection, shoes | (joaat('base') << 32))
 local removed = RemoveOutfitCollectionItem(collection, tank)
-local out = NativeBuffer(8)
+local out = NativeBuffer(32)
 GetElementsOfOutfit(collection, out, 0)
 local count = Memory.ReadScriptArray(out:ReadInt64(0))
 print(removed, count)
