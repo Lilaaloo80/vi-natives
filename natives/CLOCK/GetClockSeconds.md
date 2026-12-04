@@ -9,7 +9,22 @@ confidence: verified-high
 int GET_CLOCK_SECONDS();
 ```
 
+Returns the second of the current in-game minute, from 0 to 59.
+
+The in-game clock runs fast: at the default clock rate it advances about 24 in-game seconds per real second (measured with `GET_GAME_TIMER` over one real second), so the value changes by roughly 24 from one second to the next and wraps from 59 to 0 about every 2.5 real seconds. Each wrap increments `GET_CLOCK_MINUTES` by one (checked over 4.5 s of per-frame sampling, 2 wraps, no inconsistency).
+
+Scripts read it together with `GET_CLOCK_MINUTES` and `GET_CLOCK_HOURS` to build a full time of day, for example to store a timestamp. Its behaviour while the clock is paused was not tested.
+
 ## Return value
+The current second, an integer from 0 to 59.
+
+## Examples
+Read the seconds of the in-game clock
+
+```lua
+local seconds = GetClockSeconds()
+print(('Seconds on the in-game clock: %d'):format(seconds))
+```
 
 ## Research
 ```json
