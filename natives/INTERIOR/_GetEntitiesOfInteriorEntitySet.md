@@ -7,14 +7,36 @@ confidence: rage.tools exe-ghidra-medium
 
 ```c
 // 0xE981890A1D04A3A6
-Any _GET_ENTITIES_OF_INTERIOR_ENTITY_SET(int interior, Hash entitySetName);
+Any _GET_ENTITIES_OF_INTERIOR_ENTITY_SET(int interior, Hash entitySetHash);
 ```
 
+Returns the entities that belong to an active entity set of an interior, as a script array of entity handles, or 0 when the set is not active in that interior.
+
+### Notes
+- Scripts pass the interior from `GetInteriorAtCoords` and an entity set hash, often right after `ActivateInteriorEntitySet` or `IsInteriorEntitySetActive` with the same hash.
+- Scripts test the result with `== 0` and `.Length == 0`, then iterate it with a foreach whose elements are two cells wide (an entity handle).
+- Code: the handler takes the native lock, checks that the interior handle is positive and refers to a live interior, and looks the hash up in the interior's list of entity sets (the same list `IsInteriorEntitySetActive` searches). If it is absent the result is 0. Otherwise the interior's entities for that set are collected into a newly allocated script array and its address is returned. The handler does not read the current script thread.
+
+### Not verified
+The array result was never observed. In the game, interior 580865 at the player's position had none of the hashes 0xB6942B0C, 0xE882B940 and 0x2E283378 active, so each call returned 0.
+
 ## Parameters
-* **interior**:
-* **entitySetName**:
+* **interior**: Interior handle, as returned by GetInteriorAtCoords.
+* **entitySetHash**: Hash of the entity set whose entities are wanted.
 
 ## Return value
+A script array of entity handles, or 0 if the set is not active in the interior.
+
+## Examples
+Check whether an entity set has any entities
+
+```lua
+local interior = GetInteriorAtCoords(GetEntityCoords(PlayerPedId(), false))
+local entities = GetEntitiesOfInteriorEntitySet(interior, 0xB6942B0C)
+if entities == 0 then
+    print('Entity set is not active')
+end
+```
 
 ## Research
 ```json
