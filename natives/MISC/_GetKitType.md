@@ -43,7 +43,7 @@ List the garments of a persistent outfit
 
 ```lua
 local handle = GetHandleOfPerscharOutfit('player_lucia', 0x9D26590D)
-local buffer = NativeBuffer(16)
+local buffer = NativeBuffer(32)
 GetElementsOfOutfit(handle, buffer, 0)
 local count, first, size = Memory.ReadScriptArray(buffer:ReadInt64(0))
 local types = {}
