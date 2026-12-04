@@ -9,7 +9,21 @@ confidence: verified-high
 int GET_CLOCK_HOURS();
 ```
 
+Returns the hour of the in-game clock, from 0 to 23.
+
+Scripts often combine it with `GET_CLOCK_MINUTES` as `hours * 60 + minutes` to compare the time of day with a window in minutes since midnight.
+
 ## Return value
+The current hour, an integer from 0 to 23.
+
+## Examples
+Tell whether it is night in game:
+
+```lua
+local hour = GetClockHours()
+local night = hour >= 21 or hour < 6
+print(('%02d:00, %s'):format(hour, night and 'night' or 'day'))
+```
 
 ## Research
 ```json
