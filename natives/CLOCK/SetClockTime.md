@@ -6,14 +6,26 @@ confidence: verified-high
 
 ```c
 // 0x04D21127C5AD3A60
-void SET_CLOCK_TIME(int p0, int p1, int p2, BOOL p3);
+void SET_CLOCK_TIME(int hour, int minute, int second, BOOL p3);
 ```
 
+Sets the in-game clock to an hour, minute and second. The time changes at once and keeps running from there.
+
+Lighting follows on the next frames, but the camera's exposure adapts over a few seconds: right after a jump from night to midday the picture is overexposed for a moment.
+
 ## Parameters
-* **p0**:
-* **p1**:
-* **p2**:
-* **p3**:
+* **hour**: Hour, 0 to 23.
+* **minute**: Minute, 0 to 59.
+* **second**: Second, 0 to 59.
+* **p3**: Always false in the game's scripts. true also sets the time at once; no difference was seen.
+
+## Examples
+Jump to half past three in the morning:
+
+```lua
+SetClockTime(3, 30, 0, false)
+print(('Clock set to %02d:%02d'):format(GetClockHours(), GetClockMinutes()))
+```
 
 ## Research
 ```json
