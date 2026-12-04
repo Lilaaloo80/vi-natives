@@ -38,7 +38,7 @@ Fill a collection with a named outfit for Lucia
 local lucia = 0x6B13B6B43F959856
 local collection = RequestOutfitCollection()
 print(InsertOutfitCollectionNamedItem(collection, 0xAE903C7C, lucia))
-local buffer = NativeBuffer(16)
+local buffer = NativeBuffer(32)
 GetElementsOfOutfit(collection, buffer, 1)
 local count = Memory.ReadScriptArray(buffer:ReadInt64(0))
 print(('%d items in the collection'):format(count))
