@@ -61,7 +61,7 @@ zones:WriteInt(0x10, 4)
 zones:WriteInt(0x28, joaat('headzone') - (1 << 32))
 RemoveConflictingOutfitCollectionItems(collection, zones.address)
 
-local out = NativeBuffer(8)
+local out = NativeBuffer(32)
 GetElementsOfOutfit(collection, out, 1)
 local count, first = Memory.ReadScriptArray(out:ReadInt64(0))
 print(('%d item(s) left, first kit 0x%08X'):format(count, Memory.ReadInt(first) & 0xFFFFFFFF))
