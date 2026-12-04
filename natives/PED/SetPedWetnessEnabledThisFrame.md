@@ -1,16 +1,31 @@
 ---
 ns: PED
-confidence: corroborated
+confidence: verified-medium
 ---
 ## SET_PED_WETNESS_ENABLED_THIS_FRAME
 
 ```c
 // 0xF84ACFE64AB7A1B6
-void SET_PED_WETNESS_ENABLED_THIS_FRAME(Ped p0);
+void SET_PED_WETNESS_ENABLED_THIS_FRAME(Ped ped);
 ```
 
+Does nothing in this build: the handler only resolves the ped it is given and returns.
+
+A script calls it every frame while it keeps a character soaked (the crop-dusting mission does), but here the handler converts the ped handle and discards the result, without touching the ped's wetness data. Calling it on the player for 60 frames changed nothing in that data and left the ped untouched. Use `_SET_PED_WETNESS_AMOUNT` and `SET_PED_WETNESS_HEIGHT` to wet a ped.
+
 ## Parameters
-* **p0**:
+* **ped**: The ped. It is looked up and ignored.
+
+## Examples
+Call it every frame, as the game's scripts do
+
+```lua
+local ped = PlayerPedId()
+for _ = 1, 60 do
+    SetPedWetnessEnabledThisFrame(ped)
+    Wait(0)
+end
+```
 
 ## Research
 ```json
