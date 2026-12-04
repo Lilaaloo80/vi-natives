@@ -42,7 +42,7 @@ local shorts = 0xDAF6AC13 | (base << 32)
 local head = 0x144E6EE3 | (base << 32)
 print(InsertOutfitCollectionItem(collection, shorts), InsertOutfitCollectionItem(collection, head))
 for flags = 0, 1 do
-    local buffer = NativeBuffer(16)
+    local buffer = NativeBuffer(32)
     GetElementsOfOutfit(collection, buffer, flags)
     local count, first, size = Memory.ReadScriptArray(buffer:ReadInt64(0))
     print(('flags %d: %d item(s)'):format(flags, count or 0))
