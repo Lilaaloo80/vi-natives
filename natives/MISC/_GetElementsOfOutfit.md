@@ -29,6 +29,10 @@ The native returns `true` when the array holds at least one kit, and `false` for
 
 Scripts feed it a handle from `_GET_HANDLE_OF_PERSCHAR_OUTFIT(perschar, outfit)` with the hash from `_GET_ACTIVE_PERSCHAR_OUTFIT_HASH` to list what a character wears, or a collection filled with `_COPY_PED_OUTFIT_TO_COLLECTION`, then copy the kits into another collection with `_INSERT_OUTFIT_COLLECTION_ITEM`.
 
+### Buffer size
+
+The second argument receives a three-cell value (24 bytes), not a single pointer. A `NativeBuffer` smaller than 24 bytes is overrun: the game keeps running for a few seconds, then crashes. With 32 bytes, thirty reads in a row leave the game running, and the listing is complete.
+
 ## Parameters
 * **outfit**: Handle of an outfit collection, from `_REQUEST_OUTFIT_COLLECTION` or `_GET_HANDLE_OF_PERSCHAR_OUTFIT`.
 * **outArray**: Receives the address of a script array of 8-byte elements (kit hash and state hash). Pass a `NativeBuffer` of at least 24 bytes.
