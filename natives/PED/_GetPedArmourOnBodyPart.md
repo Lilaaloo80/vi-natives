@@ -29,7 +29,7 @@ An index above 5 gives -1.0, like a part without armour. Do not pass a negative 
 - A ped that wears no armour (the player without a protective outfit, the player's partner) gives -1.0 for all six parts, while `_GET_PED_TOTAL_ARMOUR` gives 0.
 - -1.0 means there is no armour piece on that part, which is different from a piece whose value has dropped to 0.0.
 - The value is read from the piece itself. A script that takes damage on a part reads it, subtracts the damage, clamps at 0 and writes it back with `_FORCE_SET_PED_ARMOUR_ON_BODY_PART`; that setter does nothing on a part that has no armour piece.
-- Only the case without armour was observed in the game; the value of a worn piece is taken from the game's code and from the scripts.
+- Tested in the game (build 1.0.2.1): the player without an armour piece gave -1.0 for all six parts. With a Body Armor kit worn, the type set with `_SET_PED_ARMOUR_TYPE` and a refill, the torso gave 20.0 for `light_armour` and 150.0 for `standard_player_armour`. The other five parts gave -1.0.
 
 ## Parameters
 * **ped**: The ped whose armour is read.
