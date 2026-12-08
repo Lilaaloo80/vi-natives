@@ -24,7 +24,7 @@ The part index runs from 0 to 5: 0 head, 1 torso, 2 left arm, 3 right arm, 4 lef
 
 ### Not observed in the game
 
-No ped available during testing had armour on any body part (the player, the partner and nearby peds all read -1 for parts 0 to 5), and the ways tried to give one armour (`SetPedArmour`, `SetPedAlertness` with an armour profile, per-zone armour health) did not create any. The behaviour above comes from the game code, not from an observed change.
+This native was not called on a ped with armour. The player, the partner and nearby peds all read -1 for parts 0 to 5 during testing. A ped gets an armour record on a part by wearing an armour piece there: see `_SET_PED_ARMOUR_TYPE`. The behaviour above comes from the game code, not from an observed change.
 
 ## Parameters
 * **ped**: The ped whose armour record is changed.
